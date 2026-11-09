@@ -24,6 +24,7 @@ import com.android.internal.util.lunaris.PixelDeviceRepository
 import com.android.settings.R
 import com.android.settings.SettingsPreferenceFragment
 import java.nio.charset.StandardCharsets
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -464,11 +465,15 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                     }
                     .setNegativeButton(android.R.string.cancel, null)
                     .show()
+            } catch (e: CancellationException) {
+                throw e
             } catch (e: Exception) {
-                toast(getString(R.string.pif_failed, e.message ?: ""))
+                if (isAdded) toast(getString(R.string.pif_failed, e.message ?: ""))
             } finally {
-                fetchPref.summary = getString(R.string.pif_fetch_pixel_beta_summary)
-                fetchPref.isEnabled = true
+                if (isAdded) {
+                    fetchPref.summary = getString(R.string.pif_fetch_pixel_beta_summary)
+                    fetchPref.isEnabled = true
+                }
             }
         }
     }
@@ -501,11 +506,15 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                     toast(getString(R.string.pif_fetched_model, profile.model))
                     refreshStatus()
                 }
+            } catch (e: CancellationException) {
+                throw e
             } catch (e: Exception) {
-                toast(getString(R.string.pif_failed, e.message ?: ""))
+                if (isAdded) toast(getString(R.string.pif_failed, e.message ?: ""))
             } finally {
-                fetchPref?.summary = getString(R.string.pif_fetch_pixel_beta_summary)
-                fetchPref?.isEnabled = true
+                if (isAdded) {
+                    fetchPref?.summary = getString(R.string.pif_fetch_pixel_beta_summary)
+                    fetchPref?.isEnabled = true
+                }
             }
         }
     }
@@ -588,7 +597,8 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
     }
 
     private fun toast(msg: String) {
-        Toast.makeText(requireContext(), msg, Toast.LENGTH_SHORT).show()
+        val ctx = context ?: return
+        Toast.makeText(ctx, msg, Toast.LENGTH_SHORT).show()
     }
 
     override fun getMetricsCategory(): Int = MetricsProto.MetricsEvent.LUNARIS
