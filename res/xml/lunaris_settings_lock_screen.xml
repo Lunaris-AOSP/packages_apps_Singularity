@@ -7,18 +7,6 @@
     android:title="@string/lock_screen_title">
 
     <PreferenceCategory
-        android:key="lockscreen_clock_category"
-        android:title="@string/qs_clock_title">
-
-        <Preference
-            android:key="clock_styles_settings"
-            android:title="@string/ls_clock_title"
-            android:summary="@string/ls_clock_summary"
-            android:fragment="org.lunaris.settings.fragments.lockscreen.ClockStyles" />
-
-    </PreferenceCategory>
-
-    <PreferenceCategory
         android:key="lockscreen_interface_category"
         android:title="@string/lockscreen_interface_category">
 
