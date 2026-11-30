@@ -1213,6 +1213,8 @@
     <string name="volume_panel_category">Volume panel</string>
     <string name="volume_dialog_timeout_title">Volume panel timeout</string>
     <string name="volume_panel_on_left_title">Volume panel on left</string>
+    <string name="volume_panel_vertical_position_title">Volume panel vertical position</string>
+    <string name="volume_panel_vertical_position_summary">Lower values move the panel up. Higher values move it down.</string>
     <string name="volume_dialog_haptic_feedback_title">Volume panel haptics</string>
 
     <!-- Face Unlock -->
