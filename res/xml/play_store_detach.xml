@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/play_store_detach_title">
+
+    <lineageos.preference.GlobalSettingMainSwitchPreference
+        android:key="play_store_detach_enabled"
+        android:title="@string/play_store_detach_enable"
+        android:defaultValue="false" />
+
+    <PreferenceCategory
+        android:key="play_store_detach_apps_category"
+        android:title="@string/play_store_detach_apps"
+        android:dependency="play_store_detach_enabled" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="play_store_detach_footer"
+        android:title="@string/play_store_detach_footer"
+        android:selectable="false" />
+</PreferenceScreen>

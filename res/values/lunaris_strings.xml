@@ -3218,4 +3218,15 @@
     <string name="hybrid_rendering_apps_summary">Other apps use OpenGL</string>
     <string name="hybrid_rendering_footer">Changing a selection closes the affected running app. SystemUI restarts automatically. Other apps use the new setting the next time they open. Apps use OpenGL if Vulkan is unavailable. To retry Vulkan after a startup crash, turn Hybrid Rendering off and back on.</string>
     <string name="hybrid_rendering_save_failed">Could not save app selection</string>
+
+    <!-- Play Store detach -->
+    <string name="play_store_detach_title">Detach from Play Store</string>
+    <string name="play_store_detach_summary">Hide selected apps from Google Play Store to prevent updates</string>
+    <string name="play_store_detach_enable">Detach apps from Play Store</string>
+    <string name="play_store_detach_apps">Detached apps</string>
+    <string name="play_store_detach_apps_count">Detached apps (%1$d)</string>
+    <string name="play_store_detach_loading">Loading apps…</string>
+    <string name="play_store_detach_no_apps">No apps found</string>
+    <string name="play_store_detach_footer">Selected apps are hidden from Google Play Store so they will not appear in updates or auto-update. Reopen Play Store if it is already running for changes to take effect.</string>
+    <string name="play_store_detach_save_failed">Could not save app selection</string>
 </resources>

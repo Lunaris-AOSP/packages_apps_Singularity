@@ -83,6 +83,11 @@ public class Miscellaneous extends SettingsPreferenceFragment implements
         if (sensorBlock != null) {
             sensorBlock.loadValue();
         }
+        GlobalSettingPrimarySwitchPreference playStoreDetach =
+                findPreference("play_store_detach_enabled");
+        if (playStoreDetach != null) {
+            playStoreDetach.loadValue();
+        }
     }
 
     private ListPreference initList(String key, Action value) {
