@@ -3216,6 +3216,8 @@
         <item quantity="other">%1$d apps selected · %2$s</item>
     </plurals>
     <string name="hybrid_rendering_apps_summary">Other apps use OpenGL</string>
+    <string name="hybrid_rendering_vulkan_composition">Use Vulkan for system composition</string>
+    <string name="hybrid_rendering_vulkan_composition_summary">May improve frame pacing with background blur on supported devices. Restart to apply changes.</string>
     <string name="hybrid_rendering_footer">Changing a selection closes the affected running app. SystemUI restarts automatically. Other apps use the new setting the next time they open. Apps use OpenGL if Vulkan is unavailable. To retry Vulkan after a startup crash, turn Hybrid Rendering off and back on.</string>
     <string name="hybrid_rendering_save_failed">Could not save app selection</string>
 

@@ -15,6 +15,7 @@ import android.provider.Settings.Global
 import android.widget.Toast
 import androidx.preference.Preference
 import com.android.internal.logging.nano.MetricsProto.MetricsEvent
+import com.android.internal.util.lunaris.SystemRestartUtils
 import com.android.settings.R
 import com.android.settings.SettingsPreferenceFragment
 import com.android.settings.search.BaseSearchIndexProvider
@@ -33,6 +34,10 @@ class HybridRenderingSettings : SettingsPreferenceFragment() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         addPreferencesFromResource(R.xml.hybrid_rendering)
+        findPreference<Preference>(KEY_VULKAN_COMPOSITION)!!.setOnPreferenceChangeListener { _, _ ->
+            SystemRestartUtils.showSystemRestartDialog(requireContext())
+            true
+        }
         appsPreference = findPreference<Preference>(Global.HYBRID_RENDERING_APPS)!!
         appsPreference.setOnPreferenceClickListener {
             pickApps()
@@ -105,6 +110,8 @@ class HybridRenderingSettings : SettingsPreferenceFragment() {
     override fun getMetricsCategory() = MetricsEvent.LUNARIS
 
     companion object {
+        private const val KEY_VULKAN_COMPOSITION = "persist.sys.sf.force_vulkan"
+
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER = BaseSearchIndexProvider(R.xml.hybrid_rendering)
     }

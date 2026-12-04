@@ -35,6 +35,12 @@
         android:persistent="false"
         android:dependency="hybrid_rendering" />
 
+    <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+        android:key="persist.sys.sf.force_vulkan"
+        android:title="@string/hybrid_rendering_vulkan_composition"
+        android:summary="@string/hybrid_rendering_vulkan_composition_summary"
+        android:defaultValue="false" />
+
     <com.android.settingslib.widget.FooterPreference
         android:key="hybrid_rendering_footer"
         android:title="@string/hybrid_rendering_footer"
