@@ -195,13 +195,27 @@ class CutoutProgressSettingsFragment : SettingsPreferenceFragment(),
 
         val dialog = CutoutProgressColorPickerDialogFragment.newInstance(
             title = title,
-            colorHex = currentHex
+            colorHex = currentHex,
+            key = key
         )
+        attachColorListener(dialog, key)
+        dialog.show(parentFragmentManager, CutoutProgressColorPickerDialogFragment.TAG)
+    }
+
+    private fun attachColorListener(dialog: CutoutProgressColorPickerDialogFragment, key: String) {
         dialog.setOnColorSelectedListener { color: Color ->
             writeSecureInt(key, color.toArgb())
             refreshColorSummaries()
         }
-        dialog.show(parentFragmentManager, CutoutProgressColorPickerDialogFragment.TAG)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        (parentFragmentManager.findFragmentByTag(CutoutProgressColorPickerDialogFragment.TAG)
+                as? CutoutProgressColorPickerDialogFragment)?.let { dialog ->
+            dialog.settingKey?.let { attachColorListener(dialog, it) }
+        }
+        refreshColorSummaries()
     }
 
     private fun refreshColorSummaries() {

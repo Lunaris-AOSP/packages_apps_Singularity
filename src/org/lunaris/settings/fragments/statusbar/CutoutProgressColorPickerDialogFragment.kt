@@ -81,17 +81,26 @@ class CutoutProgressColorPickerDialogFragment : DialogFragment() {
         onColorSelected = listener
     }
 
+    val settingKey: String?
+        get() = arguments?.getString(ARG_KEY)
+
     companion object {
         const val TAG = "CutoutProgressColorPickerDialogFragment"
 
         private const val ARG_COLOR_HEX = "color_hex"
         private const val ARG_TITLE = "dialog_title"
+        private const val ARG_KEY = "setting_key"
 
-        fun newInstance(title: String, colorHex: String): CutoutProgressColorPickerDialogFragment {
+        fun newInstance(
+            title: String,
+            colorHex: String,
+            key: String? = null
+        ): CutoutProgressColorPickerDialogFragment {
             return CutoutProgressColorPickerDialogFragment().apply {
                 arguments = Bundle().apply {
                     putString(ARG_TITLE, title)
                     putString(ARG_COLOR_HEX, colorHex)
+                    putString(ARG_KEY, key)
                 }
             }
         }
