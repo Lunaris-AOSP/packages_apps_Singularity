@@ -90,6 +90,34 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="doze_brightness_category"
+        android:title="@string/doze_brightness_category_title">
+
+        <org.lunaris.settings.preferences.SystemSettingSeekBarPreference
+            android:key="doze_brightness"
+            android:title="@string/doze_brightness_title"
+            android:defaultValue="0"
+            settings:defaultValueText="@string/default_value"
+            android:max="255"
+            settings:min="0" />
+
+        <org.lunaris.settings.preferences.SystemSettingSeekBarPreference
+            android:key="pulse_brightness"
+            android:title="@string/pulse_brightness_title"
+            android:defaultValue="0"
+            settings:defaultValueText="@string/default_value"
+            android:max="255"
+            settings:min="0" />
+
+        <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+            android:key="doze_brightness_force"
+            android:title="@string/doze_brightness_force_title"
+            android:summary="@string/doze_brightness_force_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="doze_sensor"
         android:title="@string/doze_sensor_title" >
 

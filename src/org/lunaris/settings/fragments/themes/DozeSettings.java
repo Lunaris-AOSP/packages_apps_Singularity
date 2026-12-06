@@ -74,6 +74,11 @@ public class DozeSettings extends SettingsPreferenceFragment implements
     private static final String KEY_RAISE_TO_WAKE_GESTURE = "raise_to_wake_gesture";
     private static final String KEY_DOZE_GESTURE_VIBRATE = "doze_gesture_vibrate";
 
+    private static final String CATEG_DOZE_BRIGHTNESS = "doze_brightness_category";
+    private static final String KEY_DOZE_BRIGHTNESS = "doze_brightness";
+    private static final String KEY_PULSE_BRIGHTNESS = "pulse_brightness";
+    private static final String KEY_DOZE_BRIGHTNESS_FORCE = "doze_brightness_force";
+
     private SwitchPreferenceCompat mDozeEnabledPreference;
     private SwitchPreferenceCompat mDozeAlwaysOnPreference;
     private SwitchPreferenceCompat mDozeFpOnlyPreference;
@@ -86,6 +91,9 @@ public class DozeSettings extends SettingsPreferenceFragment implements
     private SwitchPreferenceCompat mPocketPreference;
     private SwitchPreferenceCompat mRaiseToWakePreference;
     private SecureSettingSeekBarPreference mDozeVibratePreference;
+    private Preference mDozeBrightnessPreference;
+    private Preference mPulseBrightnessPreference;
+    private Preference mDozeBrightnessForcePreference;
 
     private Preference mDozeAlwaysOnSchedulePreference;
 
@@ -111,6 +119,10 @@ public class DozeSettings extends SettingsPreferenceFragment implements
         mDozePeekPreference = findPreference(KEY_DOZE_PEEK);
         mDozePeekDurationPreference = findPreference(KEY_DOZE_PEEK_DURATION);
         mAmbientDisplayCategory = findPreference("ambient_display_category");
+        mDozeBrightnessPreference = findPreference(KEY_DOZE_BRIGHTNESS);
+        mPulseBrightnessPreference = findPreference(KEY_PULSE_BRIGHTNESS);
+        mDozeBrightnessForcePreference = findPreference(KEY_DOZE_BRIGHTNESS_FORCE);
+        mPulseBrightnessPreference.setOnPreferenceChangeListener(this);
 
         if (new AmbientDisplayConfiguration(context).ambientDisplayAvailable()) {
             mDozePeekPreference.setOnPreferenceChangeListener(this);
@@ -162,10 +174,17 @@ public class DozeSettings extends SettingsPreferenceFragment implements
         if (!Utils.isDozeAlwaysOnAvailable(context)) {
             getPreferenceScreen().removePreference(mDozeAlwaysOnPreference);
             getPreferenceScreen().removePreference(mDozeAlwaysOnSchedulePreference);
+            PreferenceCategory brightnessCategory = findPreference(CATEG_DOZE_BRIGHTNESS);
+            brightnessCategory.removePreference(mDozeBrightnessPreference);
+            mDozeBrightnessPreference = null;
         } else {
             mDozeAlwaysOnPreference.setChecked(Utils.isDozeAlwaysOnEnabled(context));
             mDozeAlwaysOnPreference.setOnPreferenceChangeListener(this);
+            mDozeBrightnessPreference.setOnPreferenceChangeListener(this);
         }
+
+        updateDozeBrightnessForce(getBrightnessSetting(KEY_DOZE_BRIGHTNESS),
+                getBrightnessSetting(KEY_PULSE_BRIGHTNESS));
     }
 
     @Override
@@ -190,6 +209,18 @@ public class DozeSettings extends SettingsPreferenceFragment implements
             }
         }
         return false;
+    }
+
+    private int getBrightnessSetting(String key) {
+        return Settings.System.getIntForUser(getContext().getContentResolver(),
+                key, 0, UserHandle.USER_CURRENT);
+    }
+
+    private void updateDozeBrightnessForce(int dozeBrightness, int pulseBrightness) {
+        boolean customDoze = mDozeBrightnessPreference != null && dozeBrightness > 0;
+        boolean customPulse = pulseBrightness > 0 || getResources().getInteger(
+                com.android.internal.R.integer.config_screenBrightnessPulse) > 0;
+        mDozeBrightnessForcePreference.setEnabled(customDoze || customPulse);
     }
 
     private void updateAodPreferences() {
@@ -223,6 +254,14 @@ public class DozeSettings extends SettingsPreferenceFragment implements
             Settings.Secure.putIntForUser(resolver, preference.getKey(),
                     (Boolean) newValue ? 1 : 0, UserHandle.USER_CURRENT);
             updateAodPreferences();
+            return true;
+        } else if (preference == mDozeBrightnessPreference) {
+            updateDozeBrightnessForce((Integer) newValue,
+                    getBrightnessSetting(KEY_PULSE_BRIGHTNESS));
+            return true;
+        } else if (preference == mPulseBrightnessPreference) {
+            updateDozeBrightnessForce(getBrightnessSetting(KEY_DOZE_BRIGHTNESS),
+                    (Integer) newValue);
             return true;
         } else if (preference == mTiltPreference) {
             boolean value = (Boolean) newValue;
@@ -324,6 +363,7 @@ public class DozeSettings extends SettingsPreferenceFragment implements
                     if (!Utils.isDozeAlwaysOnAvailable(context)) {
                         keys.add(KEY_DOZE_ALWAYS_ON);
                         keys.add(KEY_DOZE_ALWAYS_ON_SCHEDULE);
+                        keys.add(KEY_DOZE_BRIGHTNESS);
                     }
 
                     keys.add(KEY_DOZE_GESTURE_VIBRATE);

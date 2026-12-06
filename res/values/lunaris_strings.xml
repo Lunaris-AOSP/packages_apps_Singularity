@@ -1631,6 +1631,13 @@
     <string name="doze_on_charge_title">Always show when charging</string>
     <string name="doze_on_charge_summary">Display info when device is charging</string>
 
+    <!-- Doze brightness -->
+    <string name="doze_brightness_category_title">Brightness</string>
+    <string name="doze_brightness_title">Always on display</string>
+    <string name="pulse_brightness_title">Ambient pulse</string>
+    <string name="doze_brightness_force_title">Force brightness values</string>
+    <string name="doze_brightness_force_summary">Use custom brightness values even if they are brighter than the screen brightness</string>
+
     <!-- Volume link notification -->
     <string name="volume_link_notification_title">Link ring &amp; notification volumes</string>
 
