@@ -900,6 +900,25 @@
     <string name="less_boring_heads_up_title">Less boring</string>
     <string name="less_boring_heads_up_summary">Display popup notifications only for alarm, dialer and messaging app</string>
 
+    <string name="heads_up_liquid_island_title">Liquid island</string>
+    <string name="heads_up_liquid_island_summary">Show heads up notifications as a pill that flows out of the camera cutout</string>
+    <string name="heads_up_liquid_island_main_switch_title">Use liquid island</string>
+    <string name="heads_up_liquid_island_style_title">Background</string>
+    <string name="heads_up_liquid_island_style_blur">Blur View</string>
+    <string name="heads_up_liquid_island_style_dark">Surface dark</string>
+    <string name="heads_up_liquid_island_style_app_icon">App icon color</string>
+    <string name="heads_up_liquid_island_timeout_title">Auto hide</string>
+    <string name="heads_up_liquid_island_timeout_default">Default</string>
+    <string name="heads_up_liquid_island_timeout_2">2 seconds</string>
+    <string name="heads_up_liquid_island_timeout_3">3 seconds</string>
+    <string name="heads_up_liquid_island_timeout_5">5 seconds</string>
+    <string name="heads_up_liquid_island_timeout_7">7 seconds</string>
+    <string name="heads_up_liquid_island_timeout_10">10 seconds</string>
+    <string name="heads_up_liquid_island_timeout_never">Never</string>
+    <string name="heads_up_liquid_island_hide_gaming_title">Hide in GameSpace</string>
+    <string name="heads_up_liquid_island_hide_gaming_summary">Use regular heads up notifications while a GameSpace session is active</string>
+    <string name="heads_up_liquid_island_footer">Tap the pill to expand it, long press to open the app. Drag down to expand, drag up to send it back into the cutout, or swipe the expanded card sideways to hide it. Hiding the island keeps the notification in the shade.</string>
+
     <!-- Notifications while screen on -->
     <string name="notification_sound_vib_screen_on_title">Noisy notifications</string>
     <string name="notification_sound_vib_screen_on_summary">Play sound and vibration for notifications when screen is on</string>

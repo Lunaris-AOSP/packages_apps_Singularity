@@ -40,6 +40,7 @@ import com.android.internal.util.lunaris.Utils;
 import com.android.internal.util.lunaris.VibrationUtils;
 
 import org.lunaris.settings.preferences.CustomSeekBarPreference;
+import org.lunaris.settings.preferences.SystemSettingPrimarySwitchPreference;
 
 import java.util.List;
 
@@ -57,6 +58,7 @@ public class Notifications extends SettingsPreferenceFragment implements
     private static final String FLASHLIGHT_DND_PREF = "flashlight_on_call_ignore_dnd";
     private static final String FLASHLIGHT_RATE_PREF = "flashlight_on_call_rate";
     private static final String HEADS_UP_TIMEOUT_PREF = "heads_up_timeout";
+    private static final String LIQUID_ISLAND_PREF = "heads_up_liquid_island";
 
     private Preference mAlertSlider;
     private Preference mBatLights;
@@ -119,6 +121,15 @@ public class Notifications extends SettingsPreferenceFragment implements
 
             mFlashOnCallIgnoreDND.setEnabled(value > 1);
             mFlashOnCallRate.setEnabled(value > 0);
+        }
+    }
+
+    @Override
+    public void onResume() {
+        super.onResume();
+        SystemSettingPrimarySwitchPreference liquidIsland = findPreference(LIQUID_ISLAND_PREF);
+        if (liquidIsland != null) {
+            liquidIsland.loadValue();
         }
     }
 

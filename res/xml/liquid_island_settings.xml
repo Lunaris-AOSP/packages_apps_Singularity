@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Lunaris AOSP
+     SPDX-License-Identifier: Apache-2.0 -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:title="@string/heads_up_liquid_island_title">
+
+    <lineageos.preference.SystemSettingMainSwitchPreference
+        android:key="heads_up_liquid_island"
+        android:title="@string/heads_up_liquid_island_main_switch_title"
+        android:defaultValue="false" />
+
+    <org.lunaris.settings.preferences.SystemSettingListPreference
+        android:key="heads_up_liquid_island_style"
+        android:title="@string/heads_up_liquid_island_style_title"
+        android:summary="%s"
+        android:entries="@array/heads_up_liquid_island_style_entries"
+        android:entryValues="@array/heads_up_liquid_island_style_values"
+        android:defaultValue="0"
+        android:dependency="heads_up_liquid_island" />
+
+    <org.lunaris.settings.preferences.SystemSettingListPreference
+        android:key="heads_up_liquid_island_timeout"
+        android:title="@string/heads_up_liquid_island_timeout_title"
+        android:summary="%s"
+        android:entries="@array/heads_up_liquid_island_timeout_entries"
+        android:entryValues="@array/heads_up_liquid_island_timeout_values"
+        android:defaultValue="0"
+        android:dependency="heads_up_liquid_island" />
+
+    <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+        android:key="heads_up_liquid_island_hide_gaming"
+        android:title="@string/heads_up_liquid_island_hide_gaming_title"
+        android:summary="@string/heads_up_liquid_island_hide_gaming_summary"
+        android:defaultValue="true"
+        android:dependency="heads_up_liquid_island" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="heads_up_liquid_island_footer"
+        android:title="@string/heads_up_liquid_island_footer"
+        android:selectable="false"
+        settings:searchable="false" />
+</PreferenceScreen>

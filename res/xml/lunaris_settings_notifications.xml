@@ -137,6 +137,14 @@
             android:max="10"
             android:dependency="heads_up_notifications_enabled" />
 
+        <org.lunaris.settings.preferences.SystemSettingPrimarySwitchPreference
+            android:key="heads_up_liquid_island"
+            android:title="@string/heads_up_liquid_island_title"
+            android:summary="@string/heads_up_liquid_island_summary"
+            android:defaultValue="false"
+            android:dependency="heads_up_notifications_enabled"
+            android:fragment="org.lunaris.settings.fragments.notifications.LiquidIslandSettings" />
+
         <org.lunaris.settings.preferences.SystemSettingSwitchPreference
             android:key="small_landscape_notification"
             android:title="@string/small_landscape_notification_title"

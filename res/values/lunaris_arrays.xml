@@ -2124,4 +2124,36 @@
         <item>1</item>
     </string-array>
 
+    <string-array name="heads_up_liquid_island_style_entries" translatable="false">
+        <item>@string/heads_up_liquid_island_style_blur</item>
+        <item>@string/heads_up_liquid_island_style_dark</item>
+        <item>@string/heads_up_liquid_island_style_app_icon</item>
+    </string-array>
+
+    <string-array name="heads_up_liquid_island_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <string-array name="heads_up_liquid_island_timeout_entries" translatable="false">
+        <item>@string/heads_up_liquid_island_timeout_default</item>
+        <item>@string/heads_up_liquid_island_timeout_2</item>
+        <item>@string/heads_up_liquid_island_timeout_3</item>
+        <item>@string/heads_up_liquid_island_timeout_5</item>
+        <item>@string/heads_up_liquid_island_timeout_7</item>
+        <item>@string/heads_up_liquid_island_timeout_10</item>
+        <item>@string/heads_up_liquid_island_timeout_never</item>
+    </string-array>
+
+    <string-array name="heads_up_liquid_island_timeout_values" translatable="false">
+        <item>0</item>
+        <item>2</item>
+        <item>3</item>
+        <item>5</item>
+        <item>7</item>
+        <item>10</item>
+        <item>-1</item>
+    </string-array>
+
 </resources>
