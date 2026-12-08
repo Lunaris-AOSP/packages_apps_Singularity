@@ -169,13 +169,6 @@
             android:summary="@string/wallpaper_zoom_summary"
             android:defaultValue="true" />
 
-        <org.lunaris.settings.preferences.SystemSettingPrimarySwitchPreference
-            android:key="lock_glymps_enabled"
-            android:title="@string/lock_glymps_title"
-            android:summary="@string/lock_glymps_enable_summary"
-            android:defaultValue="false"
-            android:fragment="org.lunaris.settings.fragments.themes.LockGlympsSettings" />
-
         <Preference
             android:key="video_wallpaper"
             android:title="@string/video_wallpaper_category_title"

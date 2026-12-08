@@ -1736,54 +1736,6 @@
     <string name="video_wallpaper_processing">正在处理壁纸…</string>
     <string name="video_wallpaper_saved">壁纸已保存。点按“预览并应用”以选择应用位置。</string>
 
-    <!-- Wallpaper Glymps -->
-    <string name="lock_glymps_title">壁纸快览</string>
-    <string name="lock_glymps_enable_title">启用壁纸快览</string>
-    <string name="lock_glymps_enable_summary">每次屏幕亮起时更换壁纸</string>
-    <string name="lock_glymps_wallpaper_target_title">壁纸应用至</string>
-    <string name="lock_glymps_source_category">壁纸来源</string>
-    <string name="lock_glymps_source_title">壁纸来源</string>
-    <string name="lock_glymps_source_summary">选择壁纸获取来源</string>
-
-    <string name="lock_glymps_custom_urls_title">管理自定义 URL</string>
-    <string name="lock_glymps_custom_urls_summary">添加或移除自定义壁纸 URL</string>
-
-    <string name="lock_glymps_folder_title">本地文件夹</string>
-    <string name="lock_glymps_folder_summary">查看文件夹位置和壁纸数量（最多 10 张）</string>
-
-    <string name="lock_glymps_download_category">下载设置</string>
-    <string name="lock_glymps_wifi_only_title">仅限 WiFi</string>
-    <string name="lock_glymps_wifi_only_summary">仅在连接 WiFi 时下载壁纸</string>
-
-    <string name="lock_glymps_cache_size_title">缓存大小</string>
-    <string name="lock_glymps_cache_size_summary">预下载的壁纸数量</string>
-
-    <string name="lock_glymps_advanced_category">高级</string>
-    <string name="lock_glymps_clear_cache_title">清除缓存</string>
-    <string name="lock_glymps_clear_cache_summary">移除所有缓存的壁纸</string>
-
-    <string name="lock_glymps_behavior_category">行为</string>
-    <string name="lock_glymps_change_on_title">更换壁纸时机</string>
-    <string name="lock_glymps_change_on_summary">何时更换屏幕壁纸</string>
-
-    <string name="lock_glymps_timer_interval_title">定时间隔</string>
-    <string name="lock_glymps_timer_interval_summary">自动更换壁纸的频率</string>
-
-    <!-- 页脚 -->
-    <string name="lock_glymps_footer_title">重要信息</string>
-    <string name="lock_glymps_footer_text">📁 本地文件夹：/sdcard/LunarisGlymps\n\n⚠️ 低端设备可能会出现轻微卡顿\n\n🎨 提示：在 Monet 设置中使用自定义强调色以获得稳定的颜色</string>
-
-    <!-- Preview strings -->
-    <string name="lock_glymps_preview_category">当前壁纸</string>
-    <string name="lock_glymps_preview_title">壁纸预览</string>
-    <string name="lock_glymps_preview_summary">当前锁屏和主屏幕壁纸</string>
-    <string name="lock_glymps_lock_screen">锁屏</string>
-    <string name="lock_glymps_home_screen">主屏幕</string>
-    <string name="lock_glymps_apply_now">应用新壁纸</string>
-    <string name="lock_glymps_applying">应用中…</string>
-    <string name="lock_glymps_lock_preview_desc">锁屏壁纸预览</string>
-    <string name="lock_glymps_home_preview_desc">主屏幕壁纸预览</string>
-
     <!-- Font styles -->
     <string name="font_styles_title">字体样式</string>
     <string name="font_styles_summary">更改系统字体样式</string>
