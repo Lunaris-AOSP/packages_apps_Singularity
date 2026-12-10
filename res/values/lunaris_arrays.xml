@@ -618,6 +618,8 @@
         <item>@string/screen_off_animation_desaturate</item>
         <item>@string/screen_off_animation_shutter</item>
         <item>@string/screen_off_animation_blackhole</item>
+        <item>@string/screen_off_animation_burn</item>
+        <item>@string/screen_off_animation_particle</item>
     </string-array>
 
     <string-array name="screen_off_animation_values" translatable="false">
@@ -628,6 +630,8 @@
         <item>4</item>
         <item>5</item>
         <item>6</item>
+        <item>7</item>
+        <item>8</item>
     </string-array>
 
     <!-- Face Unlock -->

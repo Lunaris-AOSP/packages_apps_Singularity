@@ -969,6 +969,8 @@
     <string name="screen_off_animation_desaturate">Desaturate</string>
     <string name="screen_off_animation_shutter">Shutter</string>
     <string name="screen_off_animation_blackhole">Blackhole</string>
+    <string name="screen_off_animation_burn">Burn</string>
+    <string name="screen_off_animation_particle">Particle</string>
 
     <!-- Fingerprint authentication vibration -->
     <string name="fp_success_vibrate_title">Fingerprint authentication vibration</string>
