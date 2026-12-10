@@ -62,7 +62,6 @@ class TrickyStore : SettingsPreferenceFragment() {
     private var currentRevocationStatus: RevocationStatus = RevocationStatus.UNKNOWN
     private var currentRevocationReason: String = ""   // e.g. "KEY_COMPROMISE"
     private var isCheckInProgress = false
-    private var rkpController: DuckRkpPreferenceController? = null
 
     // ---- Trust anchors (SHA-256 of DER-encoded cert) ------------------------
 
@@ -197,15 +196,6 @@ class TrickyStore : SettingsPreferenceFragment() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         addPreferencesFromResource(R.xml.tricky_store)
-        rkpController = DuckRkpPreferenceController(this) {
-            if (Settings.Secure.getLong(requireContext().contentResolver,
-                    LAST_REVOCATION_CHECK_KEY, 0L) == 0L) {
-                currentRevocationStatus = RevocationStatus.UNKNOWN
-                currentRevocationReason = ""
-                if (isTrickyStoreEnabled) checkKeyboxRevocation()
-            }
-            refreshStatus()
-        }.also { it.start() }
         findPreference<Preference>("ts_import_keybox")?.isEnabled =
             UserHandle.myUserId() == UserHandle.USER_SYSTEM
 
@@ -277,18 +267,15 @@ class TrickyStore : SettingsPreferenceFragment() {
     // ---- UI refresh ---------------------------------------------------------
 
     private fun refreshStatus() {
-        val keyboxExists = !activeKeybox().isNullOrEmpty() || rkpController?.hasKeybox == true
+        val keyboxExists = !activeKeybox().isNullOrEmpty()
 
         val targetContent = Settings.Secure.getString(
             requireContext().contentResolver, TARGET_KEY)
         val targetCount = targetContent?.lines()?.count { it.isNotBlank() } ?: 0
 
         findPreference<Preference>("ts_import_keybox")?.summary =
-            when {
-                rkpController?.hasGeneratedKeybox == true -> getString(R.string.ts_rkp_keybox_stored)
-                keyboxExists -> getString(R.string.ts_keybox_installed)
-                else -> getString(R.string.ts_no_keybox)
-            }
+            if (keyboxExists) getString(R.string.ts_keybox_installed)
+            else getString(R.string.ts_no_keybox)
 
         findPreference<Preference>("ts_delete_keybox")?.isEnabled =
             keyboxExists && UserHandle.myUserId() == UserHandle.USER_SYSTEM
@@ -368,9 +355,8 @@ class TrickyStore : SettingsPreferenceFragment() {
 
     // ---- Revocation check ---------------------------------------------------
 
-    private fun activeKeybox(): String? = runCatching {
-        ActivityManager.getService().spoofTrickyStoreKeyBox
-    }.getOrNull() ?: Settings.Secure.getString(requireContext().contentResolver, KEYBOX_KEY)
+    private fun activeKeybox(): String? =
+        Settings.Secure.getString(requireContext().contentResolver, KEYBOX_KEY)
 
     private fun checkKeyboxRevocation() {
         if (isCheckInProgress) return
