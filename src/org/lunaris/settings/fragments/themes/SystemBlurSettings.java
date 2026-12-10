@@ -10,7 +10,6 @@ import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.ContentResolver;
 import android.content.Context;
-import android.content.res.Configuration;
 import android.database.ContentObserver;
 import android.graphics.Color;
 import android.os.Bundle;
@@ -18,12 +17,8 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemProperties;
 import android.provider.Settings;
-import android.view.Gravity;
-import android.view.LayoutInflater;
 import android.view.View;
-import android.view.ViewGroup;
 import android.widget.Button;
-import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -37,6 +32,7 @@ import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.search.SearchIndexable;
+import com.android.settingslib.widget.LayoutPreference;
 
 import org.lunaris.settings.preferences.CustomSeekBarPreference;
 import org.lunaris.settings.preferences.colorpicker.ColorPickerPreference;
@@ -115,35 +111,9 @@ public class SystemBlurSettings extends SettingsPreferenceFragment {
     }
 
     @Override
-    public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
-            @Nullable Bundle savedInstanceState) {
-        final View prefsView = super.onCreateView(inflater, container, savedInstanceState);
-        if (prefsView == null) return null;
-
-        final Context context = requireContext();
-        final boolean landscape = getResources().getConfiguration().orientation
-                == Configuration.ORIENTATION_LANDSCAPE;
-
-        final LinearLayout root = new LinearLayout(context);
-        root.setOrientation(landscape ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
-        root.setLayoutParams(new ViewGroup.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-
-        final View previewContainer = inflater.inflate(R.layout.system_blur_preview, root, false);
-        if (landscape) {
-            final LinearLayout.LayoutParams previewParams = new LinearLayout.LayoutParams(
-                    0, ViewGroup.LayoutParams.WRAP_CONTENT, 0.44f);
-            previewParams.gravity = Gravity.CENTER_VERTICAL;
-            root.addView(previewContainer, previewParams);
-            root.addView(prefsView, new LinearLayout.LayoutParams(
-                    0, ViewGroup.LayoutParams.MATCH_PARENT, 0.56f));
-        } else {
-            root.addView(previewContainer, new LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-            root.addView(prefsView, new LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
-        }
-
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+        final LayoutPreference previewContainer = findPreference("system_blur_preview");
         mPreviewView = previewContainer.findViewById(R.id.system_blur_preview_view);
         mHeaderSummary = previewContainer.findViewById(R.id.system_blur_preview_header_summary);
         mValuesSummary = previewContainer.findViewById(R.id.system_blur_preview_values);
@@ -164,7 +134,6 @@ public class SystemBlurSettings extends SettingsPreferenceFragment {
         detailsButton.setOnClickListener(v -> showValuesDialog());
 
         refreshPreview();
-        return root;
     }
 
     @Override
@@ -249,8 +218,8 @@ public class SystemBlurSettings extends SettingsPreferenceFragment {
     private void updateBackdropToggleLabel() {
         if (mBackdropToggle == null) return;
         mBackdropToggle.setText(mLightBackdrop
-                ? R.string.system_blur_preview_backdrop_light
-                : R.string.system_blur_preview_backdrop_dark);
+                ? R.string.system_blur_preview_use_dark_backdrop
+                : R.string.system_blur_preview_use_light_backdrop);
     }
 
     private void refreshPreview() {

@@ -4,6 +4,12 @@
     xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:title="@string/system_blur_settings_title">
 
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="system_blur_preview"
+        android:layout="@layout/system_blur_preview"
+        android:selectable="false"
+        settings:searchable="false" />
+
     <org.lunaris.settings.preferences.SystemSettingSwitchPreference
         android:key="dialog_blur_enabled"
         android:title="@string/dialog_blur_title"
