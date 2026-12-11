@@ -63,7 +63,6 @@ public class Themes extends SettingsPreferenceFragment implements
     private static final String KEY_QUICKSWITCH = "quickswitch";
     private static final String KEY_SHOW_VOLUME_PERCENTAGE = "show_volume_percentage";
     private static final String KEY_AXION_VOLUME_STYLE = "compose_volume_style";
-    private static final String KEY_LOCK_GLYMPS = "lock_glymps_enabled";
     private static final String KEY_UNLOCK_ANIMATION = "lockscreen_unlock_animation";
     private static final String KEY_UNLOCK_EFFECT_HFR = "lockscreen_unlock_effect_hfr";
     private static final String KEY_WATER_RIPPLE_FULLSCREEN = "lockscreen_water_ripple_fullscreen";
@@ -89,8 +88,6 @@ public class Themes extends SettingsPreferenceFragment implements
 
         final int unlockAnimation = getCurrentUnlockAnimation();
         addPreferencesFromResource(R.xml.lunaris_settings_themes);
-
-        findPreference(KEY_LOCK_GLYMPS).setOnPreferenceChangeListener(this);
 
         Context mContext = getActivity().getApplicationContext();
         final PreferenceScreen prefScreen = getPreferenceScreen();
@@ -135,7 +132,7 @@ public class Themes extends SettingsPreferenceFragment implements
     public void onResume() {
         super.onResume();
         for (String key : new String[] {
-                "edge_aurora_enabled", "edge_light_enabled", KEY_LOCK_GLYMPS }) {
+                "edge_aurora_enabled", "edge_light_enabled" }) {
             SystemSettingPrimarySwitchPreference preference = findPreference(key);
             if (preference != null) {
                 preference.loadValue();
@@ -196,10 +193,7 @@ public class Themes extends SettingsPreferenceFragment implements
         final Context context = getContext();
         final ContentResolver resolver = context.getContentResolver();
 
-        if (KEY_LOCK_GLYMPS.equals(preference.getKey())) {
-            LockGlympsSettings.onEnabledChanged(context, (Boolean) newValue);
-            return true;
-        } else if (preference == mUnlockAnimation) {
+        if (preference == mUnlockAnimation) {
             updateUnlockRelatedVisibility(Integer.parseInt((String) newValue));
             return true;
         } else if (preference == mVolumeDialogType) {

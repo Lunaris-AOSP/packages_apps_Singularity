@@ -26,9 +26,10 @@
     <string name="system_blur_rim_glass_edge_pow_summary">Higher values concentrate the specular highlight closer to the outer edge</string>
 
     <!-- System blur live preview and current values UI -->
+    <string name="system_blur_preview_title">Blur preview</string>
     <string name="system_blur_preview_description">Live preview of system blur, tint and glass rim</string>
-    <string name="system_blur_preview_backdrop_dark">Dark</string>
-    <string name="system_blur_preview_backdrop_light">Light</string>
+    <string name="system_blur_preview_use_light_backdrop">Use light backdrop</string>
+    <string name="system_blur_preview_use_dark_backdrop">Use dark backdrop</string>
     <string name="system_blur_preview_values_button">Values &amp; test</string>
     <string name="system_blur_preview_dialog_title">Current blur values</string>
     <string name="system_blur_preview_copy">Copy</string>
