@@ -165,6 +165,12 @@ public class SystemBlurSettings extends SettingsPreferenceFragment {
             resolver.registerContentObserver(
                     Settings.System.getUriFor(Settings.System.DIALOG_BLUR_ENABLED),
                     false, mExtraSettingsObserver);
+            resolver.registerContentObserver(
+                    Settings.System.getUriFor(Settings.System.TOAST_BLUR_ENABLED),
+                    false, mExtraSettingsObserver);
+            resolver.registerContentObserver(
+                    Settings.System.getUriFor(Settings.System.POWER_MENU_BLUR_ENABLED),
+                    false, mExtraSettingsObserver);
         }
         refreshPreview();
     }
@@ -334,6 +340,10 @@ public class SystemBlurSettings extends SettingsPreferenceFragment {
         final AxBlurCustomization.State state = mCustomization.getState();
         final boolean dialogBlur = Settings.System.getInt(
                 resolver, Settings.System.DIALOG_BLUR_ENABLED, 1) != 0;
+        final boolean toastBlur = Settings.System.getInt(
+                resolver, Settings.System.TOAST_BLUR_ENABLED, 1) != 0;
+        final boolean powerMenuBlur = Settings.System.getInt(
+                resolver, Settings.System.POWER_MENU_BLUR_ENABLED, 1) != 0;
         final boolean blurDisabled = isGlobalWindowBlurDisabled(context);
         final float density = context.getResources().getDisplayMetrics().density;
         final float defaultRadiusDp = readDefaultSystemBlurRadiusPx(context) / density;
@@ -343,6 +353,10 @@ public class SystemBlurSettings extends SettingsPreferenceFragment {
         final StringBuilder sb = new StringBuilder();
         sb.append(getString(R.string.dialog_blur_title)).append(": ")
                 .append(dialogBlur ? on : off).append('\n');
+        sb.append(getString(R.string.toast_blur_title)).append(": ")
+                .append(toastBlur ? on : off).append('\n');
+        sb.append(getString(R.string.power_menu_blur_title)).append(": ")
+                .append(powerMenuBlur ? on : off).append('\n');
         sb.append(getString(R.string.system_blur_radius_category)).append(": ");
         if (blurDisabled) {
             sb.append(getString(R.string.system_blur_preview_disabled_label));
