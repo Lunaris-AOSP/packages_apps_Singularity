@@ -2245,6 +2245,10 @@
     <!-- Single tap for keyguard affordance -->
     <string name="keyguard_affordance_single_tap_title">Keyguard affordance single tap</string>
     <string name="keyguard_affordance_single_tap_summary">Toggle keyguard affordances with a single tap</string>
+    <string name="keyguard_affordance_gesture_title">Keyguard affordance gesture</string>
+    <string name="keyguard_affordance_gesture_hold">Hold</string>
+    <string name="keyguard_affordance_gesture_single_tap">Single tap</string>
+    <string name="keyguard_affordance_gesture_swipe">Swipe</string>
 
     <!-- Small landscape notifications -->
     <string name="small_landscape_notification_title">Small landscape notifications</string>

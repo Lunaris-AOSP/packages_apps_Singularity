@@ -2101,4 +2101,16 @@
         <item>-1</item>
     </string-array>
 
+    <string-array name="keyguard_affordance_gesture_entries" translatable="false">
+        <item>@string/keyguard_affordance_gesture_hold</item>
+        <item>@string/keyguard_affordance_gesture_single_tap</item>
+        <item>@string/keyguard_affordance_gesture_swipe</item>
+    </string-array>
+
+    <string-array name="keyguard_affordance_gesture_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
 </resources>

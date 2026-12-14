@@ -111,11 +111,12 @@
             android:defaultValue="true" />
 
         <!-- Shortcuts -->
-        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+        <org.lunaris.settings.preferences.SecureSettingListPreference
             android:key="keyguard_affordance_single_tap"
-            android:title="@string/keyguard_affordance_single_tap_title"
-            android:summary="@string/keyguard_affordance_single_tap_summary"
-            android:defaultValue="false" />
+            android:title="@string/keyguard_affordance_gesture_title"
+            android:entries="@array/keyguard_affordance_gesture_entries"
+            android:entryValues="@array/keyguard_affordance_gesture_values"
+            android:defaultValue="0" />
 
         <!-- Keyguard user switcher -->
 	    <org.lunaris.settings.preferences.SystemSettingSwitchPreference
