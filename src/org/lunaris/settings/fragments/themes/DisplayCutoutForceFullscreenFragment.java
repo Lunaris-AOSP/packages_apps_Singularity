@@ -28,10 +28,8 @@ import android.text.TextUtils;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.BaseAdapter;
 import android.widget.CompoundButton;
 import android.widget.ImageView;
-import android.widget.ListView;
 import android.widget.SectionIndexer;
 import android.widget.TextView;
 
@@ -47,7 +45,9 @@ import com.android.settings.R;
 
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 import com.android.internal.util.crdroid.cutout.CutoutFullscreenController;
 
@@ -77,13 +77,18 @@ public class DisplayCutoutForceFullscreenFragment extends PreferenceFragmentComp
                 Context.ACTIVITY_SERVICE);
         mActivityFilter = new ActivityFilter(mPackageManager);
         mAllPackagesAdapter = new AllPackagesAdapter(context);
-        mCutoutForceFullscreenSettings = new CutoutFullscreenController(context);
+        mCutoutForceFullscreenSettings = new CutoutFullscreenController(
+                context.getApplicationContext());
     }
 
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
                              Bundle savedInstanceState) {
-        getActivity().getActionBar().setTitle(R.string.display_cutout_force_fullscreen_title);
+        if (getActivity().getActionBar() != null) {
+            getActivity().getActionBar().setTitle(R.string.display_cutout_force_fullscreen_title);
+        } else {
+            getActivity().setTitle(R.string.display_cutout_force_fullscreen_title);
+        }
         return inflater.inflate(R.layout.cutout_force_fullscreen_layout, container, false);
     }
 
@@ -110,11 +115,15 @@ public class DisplayCutoutForceFullscreenFragment extends PreferenceFragmentComp
     public void onDestroyView() {
         super.onDestroyView();
         mAppsRecyclerView.setAdapter(null);
+        mAppsRecyclerView = null;
     }
 
     @Override
     public void onDestroy() {
         super.onDestroy();
+        if (mCutoutForceFullscreenSettings != null) {
+            mCutoutForceFullscreenSettings.unregister();
+        }
         mSession.onPause();
         mSession.onDestroy();
     }
@@ -129,7 +138,6 @@ public class DisplayCutoutForceFullscreenFragment extends PreferenceFragmentComp
     public void onRebuildComplete(ArrayList<ApplicationsState.AppEntry> entries) {
         if (entries != null) {
             handleAppEntries(entries);
-            mAllPackagesAdapter.notifyDataSetChanged();
         }
     }
 
@@ -160,8 +168,9 @@ public class DisplayCutoutForceFullscreenFragment extends PreferenceFragmentComp
         int offset = 0;
 
         for (int i = 0; i < entries.size(); i++) {
-            final ApplicationInfo info = entries.get(i).info;
-            final String label = (String) info.loadLabel(mPackageManager);
+            final ApplicationsState.AppEntry entry = entries.get(i);
+            final ApplicationInfo info = entry.info;
+            final String label = entry.label;
             final String sectionIndex;
 
             if (!info.enabled) {
@@ -193,8 +202,26 @@ public class DisplayCutoutForceFullscreenFragment extends PreferenceFragmentComp
             implements SectionIndexer {
 
         private List<ApplicationsState.AppEntry> mEntries = new ArrayList<>();
-        private String[] mSections;
-        private int[] mPositions;
+        private String[] mSections = new String[0];
+        private int[] mPositions = new int[0];
+        private final CompoundButton.OnCheckedChangeListener mOnCheckedChangeListener =
+                (buttonView, isChecked) -> {
+                    final ApplicationsState.AppEntry appEntry =
+                            (ApplicationsState.AppEntry) buttonView.getTag();
+                    if (appEntry == null) {
+                        return;
+                    }
+
+                    if (isChecked) {
+                        mCutoutForceFullscreenSettings.addApp(appEntry.info.packageName);
+                    } else {
+                        mCutoutForceFullscreenSettings.removeApp(appEntry.info.packageName);
+                    }
+                    try {
+                        mActivityManager.forceStopPackage(appEntry.info.packageName);
+                    } catch (Exception ignored) {
+                    }
+                };
 
         public AllPackagesAdapter(Context context) {
             if (mActivityFilter == null) {
@@ -228,25 +255,13 @@ public class DisplayCutoutForceFullscreenFragment extends PreferenceFragmentComp
             }
 
             holder.title.setText(entry.label);
-            holder.title.setOnClickListener(v -> holder.state.performClick());
             mApplicationsState.ensureIcon(entry);
-            holder.icon.setImageDrawable(entry.info.loadIcon(mPackageManager));
+            holder.icon.setImageDrawable(entry.icon);
+            holder.state.setOnCheckedChangeListener(null);
             holder.state.setTag(entry);
-            holder.state.setChecked(mCutoutForceFullscreenSettings.shouldForceCutoutFullscreen(entry.info.packageName));
-            holder.state.setOnCheckedChangeListener((buttonView, isChecked) -> {
-                final ApplicationsState.AppEntry appEntry =
-                        (ApplicationsState.AppEntry) buttonView.getTag();
-
-                if (isChecked) {
-                    mCutoutForceFullscreenSettings.addApp(appEntry.info.packageName);
-                } else {
-                    mCutoutForceFullscreenSettings.removeApp(appEntry.info.packageName);
-                }
-                try{
-                    mActivityManager.forceStopPackage(appEntry.info.packageName);
-                } catch (Exception ignored) {
-                }
-            });
+            holder.state.setChecked(mCutoutForceFullscreenSettings.shouldForceCutoutFullscreen(
+                    entry.info.packageName));
+            holder.state.setOnCheckedChangeListener(mOnCheckedChangeListener);
         }
 
         private void setEntries(List<ApplicationsState.AppEntry> entries,
@@ -306,6 +321,7 @@ public class DisplayCutoutForceFullscreenFragment extends PreferenceFragmentComp
             this.icon = view.findViewById(R.id.app_icon);
             this.state = view.findViewById(R.id.state);
             this.rootView = view;
+            this.rootView.setOnClickListener(v -> this.state.performClick());
 
             view.setTag(this);
         }
@@ -314,7 +330,7 @@ public class DisplayCutoutForceFullscreenFragment extends PreferenceFragmentComp
     private class ActivityFilter implements ApplicationsState.AppFilter {
 
         private final PackageManager mPackageManager;
-        private final List<String> mLauncherResolveInfoList = new ArrayList<String>();
+        private final Set<String> mLauncherResolveInfoList = new HashSet<>();
 
         private ActivityFilter(PackageManager packageManager) {
             this.mPackageManager = packageManager;
@@ -340,13 +356,10 @@ public class DisplayCutoutForceFullscreenFragment extends PreferenceFragmentComp
 
         @Override
         public boolean filterApp(ApplicationsState.AppEntry entry) {
-            boolean show = !mAllPackagesAdapter.mEntries.contains(entry.info.packageName);
-            if (show) {
-                synchronized (mLauncherResolveInfoList) {
-                    show = mLauncherResolveInfoList.contains(entry.info.packageName) && !entry.info.isSystemApp();
-                }
+            synchronized (mLauncherResolveInfoList) {
+                return mLauncherResolveInfoList.contains(entry.info.packageName)
+                        && !entry.info.isSystemApp();
             }
-            return show;
         }
     }
 }
