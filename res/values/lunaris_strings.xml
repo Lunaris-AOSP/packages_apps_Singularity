@@ -1968,6 +1968,8 @@
     <string name="notifications_above_clock_summary">Allow notifications to overlap custom or dynamic clocks. Bottom alignment still follows your chosen position.</string>
 
     <!-- Ambient Wallpaper -->
+    <string name="doze_wallpaper_liquid_glass_title">Liquid glass wake animation</string>
+    <string name="doze_wallpaper_liquid_glass_summary">Keep Ambient Display black and reveal the wallpaper as liquid glass from where you tap or the power button</string>
     <string name="doze_always_on_wallpaper_title">Ambient wallpaper</string>
     <string name="doze_always_on_wallpaper_summary">Show lockscreen wallpaper on Ambient Display</string>
     <string name="doze_always_on_wallpaper_blur_title">Blur ambient wallpaper</string>

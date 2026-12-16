@@ -79,12 +79,20 @@
             android:summary="@string/doze_display_summary"
             android:fragment="org.lunaris.settings.fragments.themes.DozeSettings" />
 
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="doze_wallpaper_liquid_glass_enabled"
+            android:title="@string/doze_wallpaper_liquid_glass_title"
+            android:summary="@string/doze_wallpaper_liquid_glass_summary"
+            android:defaultValue="false"
+            android:disableDependentsState="true" />
+
         <!-- Ambient Wallpaper -->
         <org.lunaris.settings.preferences.SecureSettingSwitchPreference
             android:key="doze_always_on_wallpaper_enabled"
             android:title="@string/doze_always_on_wallpaper_title"
             android:summary="@string/doze_always_on_wallpaper_summary"
-            android:defaultValue="@*android:bool/config_dozeSupportsAodWallpaper" />
+            android:defaultValue="@*android:bool/config_dozeSupportsAodWallpaper"
+            android:dependency="doze_wallpaper_liquid_glass_enabled" />
 
         <org.lunaris.settings.preferences.SecureSettingSwitchPreference
             android:key="doze_always_on_wallpaper_blur_enabled"
