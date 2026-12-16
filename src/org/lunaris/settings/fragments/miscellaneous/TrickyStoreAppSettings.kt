@@ -187,16 +187,15 @@ private fun TrickyStoreAppSettingsContent(
         ) ?: return result
         content.lines().forEach { line ->
             val trimmed = line.trim()
-            if (trimmed.isNotBlank()) {
-                when {
-                    trimmed.endsWith("?") ->
-                        result[trimmed.dropLast(1)] = TargetMode.LEAF_HACK
-                    trimmed.endsWith("!") ->
-                        result[trimmed.dropLast(1)] = TargetMode.CERT_GEN
-                    trimmed.endsWith("-") ->
-                        result[trimmed.dropLast(1)] = TargetMode.SKIP
-                    else ->
-                        result[trimmed] = TargetMode.AUTO
+            if (trimmed.isNotBlank() && !trimmed.startsWith("#")) {
+                val (pkg, mode) = when {
+                    trimmed.endsWith("?") -> trimmed.dropLast(1).trim() to TargetMode.LEAF_HACK
+                    trimmed.endsWith("!") -> trimmed.dropLast(1).trim() to TargetMode.CERT_GEN
+                    trimmed.endsWith("-") -> trimmed.dropLast(1).trim() to TargetMode.SKIP
+                    else -> trimmed to TargetMode.AUTO
+                }
+                if (pkg.isNotEmpty()) {
+                    result[pkg] = mode
                 }
             }
         }
@@ -220,7 +219,7 @@ private fun TrickyStoreAppSettingsContent(
             // Seed defaults on first run if key is empty
             val existing = Settings.Secure.getString(
                 context.contentResolver, TrickyStoreAppSettings.TARGET_KEY)
-            if (existing.isNullOrEmpty()) {
+            if (existing == null) {
                 Settings.Secure.putString(
                     context.contentResolver,
                     TrickyStoreAppSettings.TARGET_KEY,
@@ -249,7 +248,9 @@ private fun TrickyStoreAppSettingsContent(
             // Prune stale entries (uninstalled apps), keeping protected defaults
             val installedPackages = installed.map { it.packageName }.toSet()
             val cleanedTargetMap = targetMap.filterKeys {
-                it in installedPackages || it in TrickyStoreAppSettings.DEFAULT_TARGETS
+                it in installedPackages
+                    || it in TrickyStoreAppSettings.DEFAULT_TARGETS
+                    || it in TrickyStoreAppSettings.DEFAULT_TARGET_MODES
             }
             if (cleanedTargetMap.size != targetMap.size) {
                 val lines = cleanedTargetMap.map { (pkg, mode) -> pkg + mode.symbol }
@@ -292,7 +293,7 @@ private fun TrickyStoreAppSettingsContent(
         }
     }
 
-    val activeCount = allApps.count { it.entry.isSelected }
+    val activeCount = allApps.count { it.entry.isSelected && it.mode != TargetMode.SKIP }
 
     Scaffold(containerColor = Color.Transparent) { innerPadding ->
         Column(
@@ -415,23 +416,13 @@ private fun TrickyStoreAppSettingsContent(
                             // Re-use the already-loaded allApps list: non-system apps
                             // are those whose isSystem flag is false. No redundant PM
                             // query needed.
-                            val teeBroken = runCatching {
-                                android.security.trickystore
-                                    .TrickyStoreService.getInstance().isTeeBroken()
-                            }.getOrDefault(false)
-
                             var addedCount = 0
                             withContext(Dispatchers.Main) {
                                 allApps.indices.forEach { i ->
                                     val state = allApps[i]
                                     if (!state.entry.isSelected && !state.entry.isSystem) {
-                                        val mode = when {
-                                            TrickyStoreAppSettings.DEFAULT_TARGET_MODES
-                                                .containsKey(state.entry.packageName) ->
-                                                TrickyStoreAppSettings.DEFAULT_TARGET_MODES[state.entry.packageName]!!
-                                            teeBroken -> TargetMode.LEAF_HACK
-                                            else -> TargetMode.AUTO
-                                        }
+                                        val mode = TrickyStoreAppSettings.DEFAULT_TARGET_MODES[
+                                            state.entry.packageName] ?: TargetMode.AUTO
                                         allApps[i] = state.copy(
                                             entry = state.entry.copy(isSelected = true),
                                             mode = mode,
@@ -493,14 +484,11 @@ private fun TrickyStoreAppSettingsContent(
                                 val i = allApps.indexOfFirst {
                                     it.entry.packageName == state.entry.packageName }
                                 if (i >= 0) {
-                                    val teeBroken = runCatching {
-                                        android.security.trickystore
-                                            .TrickyStoreService.getInstance().isTeeBroken()
-                                    }.getOrDefault(false)
-                                    val defaultMode = when {
-                                        !nowEnabled -> allApps[i].mode
-                                        teeBroken -> TargetMode.LEAF_HACK
-                                        else -> allApps[i].mode
+                                    val defaultMode = if (nowEnabled) {
+                                        TrickyStoreAppSettings.DEFAULT_TARGET_MODES[
+                                            state.entry.packageName] ?: allApps[i].mode
+                                    } else {
+                                        allApps[i].mode
                                     }
                                     allApps[i] = allApps[i].copy(
                                         entry = allApps[i].entry.copy(isSelected = nowEnabled),

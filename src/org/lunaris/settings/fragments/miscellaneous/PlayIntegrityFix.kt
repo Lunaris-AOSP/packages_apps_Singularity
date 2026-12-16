@@ -227,9 +227,6 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                     toSave.toString(2)
                 )
                 updatePatchDateIfSimple(requireContext().contentResolver, matched.securityPatch)
-                // Background auto-fetch shouldn't interrupt with a dialog — stop GMS
-                // only, skip the Play Store data wipe prompt.
-                stopGmsPackages()
                 refreshStatus()
             } catch (_: Exception) {}
         }
@@ -308,7 +305,6 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                         .forEach { json.remove(it) }
                     Settings.Secure.putString(
                         requireContext().contentResolver, PIF_CONFIG_KEY, json.toString(2))
-                    stopGmsPackages()
                     refreshStatus()
                 } catch (e: Exception) {
                     toast(getString(R.string.pif_failed, e.message ?: ""))
@@ -529,7 +525,6 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             if (key == "SECURITY_PATCH") {
                 updatePatchDateIfSimple(requireContext().contentResolver, value)
             }
-            stopGmsPackages()
             refreshStatus()
         } catch (e: Exception) {
             toast(getString(R.string.pif_failed, e.message ?: ""))
@@ -697,7 +692,13 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                 val trimmed = content.trim()
                 if (trimmed.startsWith("{")) {
                     val json = JSONObject(trimmed)
-                    json.keys().forEach { key -> result[key] = json.optString(key, "") }
+                    json.keys().forEach { key ->
+                        val v = json.opt(key)
+                        if (v != null && v != JSONObject.NULL
+                                && v !is JSONObject && v !is org.json.JSONArray) {
+                            result[key] = v.toString()
+                        }
+                    }
                 } else {
                     trimmed.lines().forEach { line ->
                         val l = line.trim()
