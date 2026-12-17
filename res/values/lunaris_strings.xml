@@ -3091,7 +3091,7 @@
     <string name="pif_spoof_build_title">Spoof build fields</string>
     <string name="pif_spoof_build_summary">Present the fingerprint\'s Build fields (model, device, fingerprint, ...) to DroidGuard</string>
     <string name="pif_spoof_props_title">Spoof system properties</string>
-    <string name="pif_spoof_props_summary">Present the fingerprint\'s build id, security patch, API level and product identity to DroidGuard</string>
+    <string name="pif_spoof_props_summary">Present the fingerprint\'s build identity, security patch, API level and product identity to DroidGuard</string>
     <string name="pif_spoof_provider_title">Spoof keystore provider</string>
     <string name="pif_spoof_provider_summary">Make DroidGuard\'s certificate chain request fail. This bypasses keybox attestation, so keep it off when a keybox is in use</string>
     <string name="pif_spoof_signature_title">Spoof ROM signature</string>
