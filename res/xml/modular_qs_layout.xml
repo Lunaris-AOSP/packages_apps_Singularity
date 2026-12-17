@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 Lunaris AOSP
+    SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:title="@string/modular_qs_layout_title">
+
+    <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+        android:key="lunaris_qs_independent_landscape_layout"
+        android:title="@string/modular_qs_independent_landscape"
+        android:summary="@string/modular_qs_independent_landscape_summary"
+        android:defaultValue="true" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="modular_qs_layout_footer"
+        android:title="@string/modular_qs_layout_hint"
+        android:selectable="false"
+        android:order="1000"
+        settings:searchable="false" />
+</PreferenceScreen>

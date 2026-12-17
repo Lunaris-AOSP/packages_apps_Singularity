@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 Lunaris AOSP
+    SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:title="@string/modular_qs_rim_title">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="modular_qs_preview"
+        android:layout="@layout/modular_qs_preview"
+        android:selectable="false"
+        app:allowDividerBelow="false"
+        settings:searchable="false" />
+
+    <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+        android:key="ax_qs_tile_rim_enabled"
+        android:title="@string/modular_qs_rim_enabled"
+        android:defaultValue="false" />
+
+    <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+        android:key="ax_qs_tile_rim_notifications"
+        android:title="@string/modular_qs_rim_notifications"
+        android:summary="@string/modular_qs_rim_notifications_summary"
+        android:defaultValue="false" />
+
+    <PreferenceCategory
+        android:key="modular_qs_rim_shape_category"
+        android:title="@string/modular_qs_rim_shape_category">
+
+        <org.lunaris.settings.fragments.quicksettings.modular.ModularQsTenthSeekBarPreference
+            android:key="ax_qs_tile_rim_thickness_tenths"
+            android:title="@string/modular_qs_rim_thickness"
+            settings:min="0"
+            android:max="240"
+            android:defaultValue="8"
+            settings:units="dp"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.fragments.quicksettings.modular.ModularQsTenthSeekBarPreference
+            android:key="ax_qs_tile_rim_glow_depth_tenths"
+            android:title="@string/modular_qs_rim_glow_depth"
+            settings:min="0"
+            android:max="320"
+            android:defaultValue="125"
+            settings:units="dp"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_glow_opacity"
+            android:title="@string/modular_qs_rim_glow_opacity"
+            settings:min="0"
+            android:max="100"
+            android:defaultValue="30"
+            settings:units="%"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_top_opacity"
+            android:title="@string/modular_qs_rim_top_opacity"
+            settings:min="0"
+            android:max="100"
+            android:defaultValue="14"
+            settings:units="%"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_bottom_opacity"
+            android:title="@string/modular_qs_rim_bottom_opacity"
+            settings:min="0"
+            android:max="100"
+            android:defaultValue="50"
+            settings:units="%"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_side_opacity"
+            android:title="@string/modular_qs_rim_side_opacity"
+            settings:min="0"
+            android:max="100"
+            android:defaultValue="0"
+            settings:units="%"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_corner_width"
+            android:title="@string/modular_qs_rim_corner_width"
+            settings:min="0"
+            android:max="100"
+            android:defaultValue="100"
+            settings:units="%"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_corner_opacity"
+            android:title="@string/modular_qs_rim_corner_opacity"
+            settings:min="0"
+            android:max="100"
+            android:defaultValue="80"
+            settings:units="%"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.fragments.quicksettings.modular.ModularQsTenthSeekBarPreference
+            android:key="ax_qs_tile_rim_corner_taper_tenths"
+            android:title="@string/modular_qs_rim_corner_taper"
+            settings:min="1"
+            android:max="100"
+            android:defaultValue="68"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.fragments.quicksettings.modular.ModularQsTenthSeekBarPreference
+            android:key="ax_qs_tile_rim_inset_tenths"
+            android:title="@string/modular_qs_rim_inset"
+            settings:min="0"
+            android:max="240"
+            android:defaultValue="0"
+            settings:units="dp"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_radius"
+            android:title="@string/modular_qs_rim_radius"
+            settings:min="-1"
+            android:max="64"
+            android:defaultValue="-1"
+            settings:units="dp"
+            settings:defaultValueText="@string/modular_qs_rim_match_surface"
+            settings:continuousUpdates="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="modular_qs_rim_light_category"
+        android:title="@string/modular_qs_rim_light_category">
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_intensity"
+            android:title="@string/modular_qs_rim_intensity"
+            settings:min="0"
+            android:max="100"
+            android:defaultValue="75"
+            settings:units="%"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_spread"
+            android:title="@string/modular_qs_rim_spread"
+            settings:min="1"
+            android:max="360"
+            android:defaultValue="360"
+            settings:units="°"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_direction"
+            android:title="@string/modular_qs_rim_direction"
+            settings:min="0"
+            android:max="360"
+            android:defaultValue="0"
+            settings:units="°"
+            settings:continuousUpdates="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="modular_qs_rim_color_category"
+        android:title="@string/modular_qs_rim_color_category">
+
+        <org.lunaris.settings.preferences.SecureSettingListPreference
+            android:key="ax_qs_tile_rim_color_mode"
+            android:title="@string/modular_qs_rim_color_mode"
+            android:entries="@array/modular_qs_rim_color_mode_entries"
+            android:entryValues="@array/modular_qs_three_values"
+            android:summary="%s"
+            android:defaultValue="0" />
+
+        <org.lunaris.settings.fragments.quicksettings.modular.ModularQsColorPreference
+            android:key="ax_qs_tile_rim_start_color"
+            android:title="@string/modular_qs_rim_color" />
+
+        <org.lunaris.settings.fragments.quicksettings.modular.ModularQsColorPreference
+            android:key="ax_qs_tile_rim_end_color"
+            android:title="@string/modular_qs_gradient_end_color" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_gradient_direction"
+            android:title="@string/modular_qs_gradient_rotation"
+            settings:min="0"
+            android:max="360"
+            android:defaultValue="0"
+            settings:units="°"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_rim_gradient_midpoint"
+            android:title="@string/modular_qs_rim_midpoint"
+            settings:min="1"
+            android:max="99"
+            android:defaultValue="50"
+            settings:units="%"
+            settings:continuousUpdates="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

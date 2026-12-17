@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 Lunaris AOSP
+    SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:title="@string/modular_qs_active_gradient_title">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="modular_qs_preview"
+        android:layout="@layout/modular_qs_preview"
+        android:selectable="false"
+        app:allowDividerBelow="false"
+        settings:searchable="false" />
+
+    <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+        android:key="ax_qs_gradient_enabled"
+        android:title="@string/modular_qs_gradient_enabled"
+        android:summary="@string/modular_qs_gradient_enabled_summary"
+        android:defaultValue="false" />
+
+    <org.lunaris.settings.preferences.SecureSettingListPreference
+        android:key="ax_qs_gradient_slider_only"
+        android:title="@string/modular_qs_gradient_scope"
+        android:entries="@array/modular_qs_gradient_scope_entries"
+        android:entryValues="@array/modular_qs_two_values"
+        android:summary="%s"
+        android:defaultValue="0" />
+
+    <org.lunaris.settings.preferences.SecureSettingListPreference
+        android:key="ax_qs_gradient_color_mode"
+        android:title="@string/modular_qs_gradient_mode"
+        android:entries="@array/modular_qs_gradient_mode_entries"
+        android:entryValues="@array/modular_qs_two_values"
+        android:summary="%s"
+        android:defaultValue="0" />
+
+    <org.lunaris.settings.preferences.SecureSettingListPreference
+        android:key="ax_qs_gradient_auto_style"
+        android:title="@string/modular_qs_gradient_auto_style"
+        android:entries="@array/modular_qs_gradient_auto_style_entries"
+        android:entryValues="@array/modular_qs_two_values"
+        android:summary="%s"
+        android:defaultValue="0" />
+
+    <org.lunaris.settings.fragments.quicksettings.modular.ModularQsColorPreference
+        android:key="ax_qs_gradient_start_color"
+        android:title="@string/modular_qs_gradient_start_color" />
+
+    <org.lunaris.settings.fragments.quicksettings.modular.ModularQsColorPreference
+        android:key="ax_qs_gradient_end_color"
+        android:title="@string/modular_qs_gradient_end_color" />
+
+    <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+        android:key="ax_qs_gradient_rotation"
+        android:title="@string/modular_qs_gradient_rotation"
+        android:summary="@string/modular_qs_gradient_rotation_summary"
+        settings:min="0"
+        android:max="360"
+        android:defaultValue="0"
+        settings:units="°"
+        settings:continuousUpdates="true" />
+</PreferenceScreen>

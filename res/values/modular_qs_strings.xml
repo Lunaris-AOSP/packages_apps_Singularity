@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 Lunaris AOSP
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="modular_qs_title">Modular QS panel</string>
+    <string name="modular_qs_summary">Tile shape, colors, rim, spacing and layout of the modular Quick Settings panel</string>
+    <string name="modular_qs_preview_description">Preview of the modular Quick Settings panel</string>
+    <string name="modular_qs_color_reset">Reset to default</string>
+
+    <string name="modular_qs_preview_flashlight">Flashlight</string>
+    <string name="modular_qs_preview_internet">Internet</string>
+    <string name="modular_qs_preview_bluetooth">Bluetooth</string>
+    <string name="modular_qs_preview_connected">Connected</string>
+    <string name="modular_qs_preview_data_usage">Connected · 1.2 GB</string>
+    <string name="modular_qs_preview_on">On</string>
+    <string name="modular_qs_preview_off">Off</string>
+    <string name="modular_qs_preview_carrier">Carrier</string>
+    <string name="modular_qs_preview_weather">☀ 22°</string>
+
+    <string name="modular_qs_appearance_title">Appearance</string>
+    <string name="modular_qs_appearance_summary">Header, tile shape, media player and stroke styles</string>
+    <string name="modular_qs_active_gradient_title">Active color gradient</string>
+    <string name="modular_qs_active_gradient_summary">Gradient for active tiles and slider fills</string>
+    <string name="modular_qs_tile_bg_title">Tile background gradient</string>
+    <string name="modular_qs_tile_bg_summary">Gradient for tile, header button and notification backgrounds</string>
+    <string name="modular_qs_rim_title">Tile rim</string>
+    <string name="modular_qs_rim_summary">Edge highlight, glow, corners and rim color</string>
+    <string name="modular_qs_behavior_title">Panel behavior</string>
+    <string name="modular_qs_behavior_summary">Split panels, pages, animations and gestures</string>
+    <string name="modular_qs_spacing_title">Spacing</string>
+    <string name="modular_qs_spacing_summary">Tile gap, side padding and header spacing</string>
+    <string name="modular_qs_layout_title">Panel layout</string>
+    <string name="modular_qs_layout_summary">Columns, rows, slider styles and labels for each layout</string>
+
+    <string name="modular_qs_header_category">Header</string>
+    <string name="modular_qs_sliders_category">Sliders</string>
+    <string name="modular_qs_tiles_category">Tiles</string>
+    <string name="modular_qs_media_category">Media</string>
+    <string name="modular_qs_strokes_category">Strokes and backgrounds</string>
+    <string name="modular_qs_compact_style">Compact header and footer</string>
+    <string name="modular_qs_compact_style_summary">Use a smaller clock and date header, with active apps, settings, edit, user switch, and power controls at the bottom. Available when Split Quick Settings is off.</string>
+    <string name="modular_qs_weather">Show weather</string>
+    <string name="modular_qs_weather_summary">Show your configured weather provider in the QS header</string>
+    <string name="modular_qs_show_carrier_label">Show carrier label</string>
+    <string name="modular_qs_custom_carrier_label">Custom carrier label</string>
+    <string name="modular_qs_default_carrier_label">Use network name</string>
+    <string name="modular_qs_custom_carrier_label_hint">Leave blank to use the network name.</string>
+    <string name="modular_qs_data_usage">Show data usage</string>
+    <string name="modular_qs_data_usage_summary">Show today’s usage on 1×2 and 2×2 Wi-Fi, Data, and Internet tiles</string>
+    <string name="modular_qs_percentages">Show slider percentages</string>
+    <string name="modular_qs_percentages_summary">Show values on brightness, volume, and flashlight sliders</string>
+    <string name="modular_qs_step_based_volume">Step-based volume adjustment</string>
+    <string name="modular_qs_step_based_volume_summary">Turn off to slide smoothly between volume levels</string>
+    <string name="modular_qs_fluid_slider_animation">Fluid slider animation</string>
+    <string name="modular_qs_fluid_slider_animation_summary">Animate brightness, volume, and flashlight sliders with a wave-like liquid edge</string>
+    <string name="modular_qs_arc_flashlight">Arc flashlight</string>
+    <string name="modular_qs_arc_flashlight_summary">Use the OnePlus-style arc gesture panel instead of the flashlight strength slider</string>
+    <string name="modular_qs_auto_hide_page_indicator">Auto hide tile page indicator</string>
+    <string name="modular_qs_auto_hide_page_indicator_summary">Keep the page dots hidden until you swipe between tile pages. Hide them again after 3 seconds of inactivity.</string>
+    <string name="modular_qs_tile_shape">Tile shape</string>
+    <string name="modular_qs_bluetooth_tile_style">2×2 Bluetooth tile style</string>
+    <string name="modular_qs_media_style">2×2 media player style</string>
+    <string name="modular_qs_media_wide_style">4×2 media player style</string>
+    <string name="modular_qs_media_motion_art">Motion art</string>
+    <string name="modular_qs_media_motion_art_summary">Animate supported album covers in the Quick Settings tile and notification media player</string>
+    <string name="modular_qs_media_tile_glow">Media tile glow</string>
+    <string name="modular_qs_media_tile_glow_summary">Sweep a glow around the media tile when opening Quick Settings or changing tracks</string>
+    <string name="modular_qs_notification_media_glow">Notification media glow</string>
+    <string name="modular_qs_notification_media_glow_summary">Sweep a glow around the media player when opening the notification panel or changing tracks</string>
+    <string name="modular_qs_dual_target">Dual-target tile style</string>
+    <string name="modular_qs_dual_target_summary">Extend the active tile color across the icon and label</string>
+    <string name="modular_qs_icon_only_active_color">Icon-only active color</string>
+    <string name="modular_qs_icon_only_active_color_summary">Apply the active color only to the icon background in 2×2 and stacked tiles</string>
+    <string name="modular_qs_tile_stroke">Tile stroke</string>
+    <string name="modular_qs_tile_stroke_summary">Show a background rim around active tiles. Excludes folders.</string>
+    <string name="modular_qs_tile_stroke_width">Tile stroke size</string>
+    <string name="modular_qs_slider_stroke">Slider stroke</string>
+    <string name="modular_qs_slider_stroke_summary">Show a background rim around slider fills. Excludes Expressive sliders.</string>
+    <string name="modular_qs_slider_stroke_width">Slider stroke size</string>
+    <string name="modular_qs_cos_tile_bg">Cos tile bg</string>
+    <string name="modular_qs_cos_tile_bg_summary">Use alternate backgrounds with a fine gradient border on active and inactive tiles, shade notifications, and notification footer buttons</string>
+    <string name="modular_qs_cos_override_summary">Overridden while Cos tile bg is enabled</string>
+
+    <string name="modular_qs_gradient_enabled">Enable gradient</string>
+    <string name="modular_qs_gradient_enabled_summary">Apply a gradient to active tile colors and slider fills in modular Quick Settings</string>
+    <string name="modular_qs_gradient_scope">Gradient scope</string>
+    <string name="modular_qs_gradient_mode">Gradient colors</string>
+    <string name="modular_qs_gradient_auto_style">Automatic gradient style</string>
+    <string name="modular_qs_gradient_start_color">Gradient start color</string>
+    <string name="modular_qs_gradient_end_color">Gradient end color</string>
+    <string name="modular_qs_gradient_rotation">Gradient rotation</string>
+    <string name="modular_qs_gradient_rotation_summary">Direction of the gradient from 0 to 360 degrees</string>
+    <string name="modular_qs_tile_bg_enabled">Enable tile background gradient</string>
+    <string name="modular_qs_tile_bg_enabled_summary">Apply a gradient to Quick Settings tiles and header buttons</string>
+    <string name="modular_qs_tile_bg_notifications">Apply gradient to notifications</string>
+    <string name="modular_qs_tile_bg_notifications_summary">Style notification backgrounds and footer buttons in the expanded shade</string>
+
+    <string name="modular_qs_rim_enabled">Enable tile rim</string>
+    <string name="modular_qs_rim_notifications">Apply rim to notifications</string>
+    <string name="modular_qs_rim_notifications_summary">Add a rim to notification backgrounds and footer buttons in the expanded shade</string>
+    <string name="modular_qs_rim_shape_category">Edge and glow</string>
+    <string name="modular_qs_rim_light_category">Light</string>
+    <string name="modular_qs_rim_color_category">Color</string>
+    <string name="modular_qs_rim_thickness">Edge width</string>
+    <string name="modular_qs_rim_glow_depth">Glow depth</string>
+    <string name="modular_qs_rim_glow_opacity">Glow opacity</string>
+    <string name="modular_qs_rim_top_opacity">Top opacity</string>
+    <string name="modular_qs_rim_bottom_opacity">Bottom opacity</string>
+    <string name="modular_qs_rim_side_opacity">Side opacity</string>
+    <string name="modular_qs_rim_corner_width">Corner width scale</string>
+    <string name="modular_qs_rim_corner_opacity">Corner opacity scale</string>
+    <string name="modular_qs_rim_corner_taper">Corner taper power</string>
+    <string name="modular_qs_rim_inset">Inset from edge</string>
+    <string name="modular_qs_rim_radius">Corner radius</string>
+    <string name="modular_qs_rim_match_surface">Match surface</string>
+    <string name="modular_qs_rim_intensity">Intensity</string>
+    <string name="modular_qs_rim_spread">Angular spread</string>
+    <string name="modular_qs_rim_direction">Rim direction</string>
+    <string name="modular_qs_rim_color_mode">Rim color mode</string>
+    <string name="modular_qs_rim_color">Rim color</string>
+    <string name="modular_qs_rim_midpoint">Gradient midpoint</string>
+    <string name="modular_qs_rim_end_position">End color position</string>
+
+    <string name="modular_qs_animation_category">Animations</string>
+    <string name="modular_qs_split_category">Split Quick Settings</string>
+    <string name="modular_qs_miui_animation">MIUI animation for normal QS</string>
+    <string name="modular_qs_miui_animation_summary">Spread tiles, notifications, and header items from the upper-left or upper-right corner, following where your pull starts</string>
+    <string name="modular_qs_miui_split_animation">MIUI animation for split QS</string>
+    <string name="modular_qs_miui_split_animation_summary">Use the same corner spread for split Quick Settings, notifications, and header items</string>
+    <string name="modular_qs_shared_layout">Shared QS layout</string>
+    <string name="modular_qs_shared_layout_summary">In portrait, keep the top tiles in place and reveal more when expanding. Uses the Full QS layout when split panels are off.</string>
+    <string name="modular_qs_shared_qqs_rows">Collapsed QS rows</string>
+    <string name="modular_qs_split">Split Quick Settings</string>
+    <string name="modular_qs_split_summary">Open Quick Settings and notifications separately</string>
+    <string name="modular_qs_two_row_header">Two-row header</string>
+    <string name="modular_qs_two_row_header_summary">Show shortcuts above carrier info in Quick Settings and a large clock above it in notifications.</string>
+    <string name="modular_qs_split_pages">Quick Settings pages</string>
+    <string name="modular_qs_split_pages_summary">Swipe vertically or use the side icons in Split Quick Settings to switch between Main, Media, Network, and Custom pages.</string>
+    <string name="modular_qs_split_page_indicator_position">Page indicator position</string>
+    <string name="modular_qs_panel_swipe">Swipe between panels</string>
+    <string name="modular_qs_panel_swipe_summary">Swipe left for Quick Settings and right for notifications. Tile swipes and sliders keep their own gestures.</string>
+    <string name="modular_qs_notification_media">Media player in notifications</string>
+    <string name="modular_qs_left">Quick Settings on the left</string>
+    <string name="modular_qs_left_summary">Swipe from the left edge to open Quick Settings when split panels are enabled</string>
+
+    <string name="modular_qs_tile_gap">Tile gap</string>
+    <string name="modular_qs_tile_gap_summary">Space between tiles and controls</string>
+    <string name="modular_qs_side_padding">Side padding</string>
+    <string name="modular_qs_side_padding_summary">Space between panel contents and screen edges</string>
+    <string name="modular_qs_header_top_padding">QS top padding</string>
+    <string name="modular_qs_header_top_padding_summary">Adjust space above the clock and status icons. Negative values move the panel up; positive values move it down.</string>
+    <string name="modular_qs_top_padding">Top spacing</string>
+    <string name="modular_qs_top_padding_summary">Space below the clock and status icons</string>
+
+    <string name="modular_qs_independent_landscape">Independent landscape layout</string>
+    <string name="modular_qs_independent_landscape_summary">Arrange landscape separately from portrait in every style, including Split Quick Settings. When off, landscape follows the Full QS layout.</string>
+    <string name="modular_qs_layout_hint">Tile order and sizes are arranged in the Quick Settings editor. Column counts are limited by screen width.</string>
+    <string name="modular_qs_layout_top">Top QS</string>
+    <string name="modular_qs_layout_full">Full QS</string>
+    <string name="modular_qs_layout_network">Network page</string>
+    <string name="modular_qs_layout_custom">Custom page</string>
+    <string name="modular_qs_layout_landscape">Landscape</string>
+    <string name="modular_qs_control_columns">Control columns</string>
+    <string name="modular_qs_tile_columns">Tile columns</string>
+    <string name="modular_qs_tile_rows">Tile rows</string>
+    <string name="modular_qs_brightness_style">Brightness slider style</string>
+    <string name="modular_qs_volume_style">Volume slider style</string>
+    <string name="modular_qs_flashlight_style">Flashlight slider style</string>
+    <string name="modular_qs_tile_labels">Show tile labels</string>
+    <string name="modular_qs_automatic">Automatic</string>
+    <string name="modular_qs_automatic_count">Automatic (%1$d)</string>
+
+    <string-array name="modular_qs_tile_shape_entries" translatable="false">
+        <item>Pill</item>
+        <item>Rounded square</item>
+        <item>Dynamic (pill when active)</item>
+        <item>Dynamic invert (pill when inactive)</item>
+    </string-array>
+    <string-array name="modular_qs_tile_shape_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <string-array name="modular_qs_bluetooth_style_entries" translatable="false">
+        <item>Classic</item>
+        <item>Centered artwork</item>
+    </string-array>
+    <string-array name="modular_qs_two_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+    <string-array name="modular_qs_media_style_entries" translatable="false">
+        <item>Artwork</item>
+        <item>Album cover</item>
+        <item>One UI</item>
+    </string-array>
+    <string-array name="modular_qs_three_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <string-array name="modular_qs_media_wide_style_entries" translatable="false">
+        <item>Artwork</item>
+        <item>Album cover</item>
+        <item>One UI</item>
+        <item>COS</item>
+    </string-array>
+    <string-array name="modular_qs_four_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <string-array name="modular_qs_notification_media_entries" translatable="false">
+        <item>None</item>
+        <item>One UI</item>
+        <item>Album cover</item>
+        <item>Artwork</item>
+        <item>COS</item>
+    </string-array>
+    <string-array name="modular_qs_five_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+
+    <string-array name="modular_qs_slider_style_entries" translatable="false">
+        <item>Expressive</item>
+        <item>Classic</item>
+        <item>Rounded square</item>
+        <item>Pill (flat fill)</item>
+        <item>Rounded square (flat fill)</item>
+    </string-array>
+
+    <string-array name="modular_qs_gradient_scope_entries" translatable="false">
+        <item>Active tiles and QS sliders</item>
+        <item>Sliders only</item>
+    </string-array>
+    <string-array name="modular_qs_gradient_mode_entries" translatable="false">
+        <item>Automatic</item>
+        <item>Manual</item>
+    </string-array>
+    <string-array name="modular_qs_gradient_auto_style_entries" translatable="false">
+        <item>Light primary to deep primary</item>
+        <item>Primary to secondary</item>
+    </string-array>
+    <string-array name="modular_qs_tile_bg_auto_style_entries" translatable="false">
+        <item>Light surface to deep surface</item>
+        <item>Surface to accent tint</item>
+    </string-array>
+
+    <string-array name="modular_qs_rim_color_mode_entries" translatable="false">
+        <item>Solid color</item>
+        <item>Linear gradient</item>
+        <item>Sweep gradient</item>
+    </string-array>
+
+    <string-array name="modular_qs_page_indicator_entries" translatable="false">
+        <item>Right</item>
+        <item>Left</item>
+    </string-array>
+
+    <string-array name="modular_qs_shared_rows_entries" translatable="false">
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+</resources>

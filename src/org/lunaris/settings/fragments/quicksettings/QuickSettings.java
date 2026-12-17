@@ -518,6 +518,11 @@ public class QuickSettings extends SettingsPreferenceFragment implements
                         keys.add(Settings.System.QS_SPLIT_NOTIFICATION);
                     }
 
+                    if (Settings.System.getIntForUser(resolver, KEY_QS_MIST_ENABLED, 0,
+                            UserHandle.USER_CURRENT) != 1) {
+                        keys.add("modular_qs_settings");
+                    }
+
                     boolean automaticAvailable = res.getBoolean(
                             com.android.internal.R.bool.config_automatic_brightness_available);
                     if (!automaticAvailable) {

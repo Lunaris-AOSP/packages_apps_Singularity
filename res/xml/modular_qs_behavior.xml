@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 Lunaris AOSP
+    SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:title="@string/modular_qs_behavior_title">
+
+    <PreferenceCategory android:title="@string/modular_qs_animation_category">
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="lunaris_qs_miui_animation"
+            android:title="@string/modular_qs_miui_animation"
+            android:summary="@string/modular_qs_miui_animation_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="lunaris_qs_miui_split_animation"
+            android:title="@string/modular_qs_miui_split_animation"
+            android:summary="@string/modular_qs_miui_split_animation_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/modular_qs_layout_title">
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="lunaris_qs_shared_layout"
+            android:title="@string/modular_qs_shared_layout"
+            android:summary="@string/modular_qs_shared_layout_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingListPreference
+            android:key="lunaris_qs_shared_qqs_rows"
+            android:title="@string/modular_qs_shared_qqs_rows"
+            android:entries="@array/modular_qs_shared_rows_entries"
+            android:entryValues="@array/modular_qs_shared_rows_entries"
+            android:summary="%s"
+            android:defaultValue="2" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/modular_qs_split_category">
+
+        <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+            android:key="qs_split_shade"
+            android:title="@string/modular_qs_split"
+            android:summary="@string/modular_qs_split_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="lunaris_qs_two_row_header"
+            android:title="@string/modular_qs_two_row_header"
+            android:summary="@string/modular_qs_two_row_header_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="lunaris_qs_split_pages"
+            android:title="@string/modular_qs_split_pages"
+            android:summary="@string/modular_qs_split_pages_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingListPreference
+            android:key="lunaris_qs_split_page_indicator_on_left"
+            android:title="@string/modular_qs_split_page_indicator_position"
+            android:entries="@array/modular_qs_page_indicator_entries"
+            android:entryValues="@array/modular_qs_two_values"
+            android:summary="%s"
+            android:defaultValue="0" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="lunaris_qs_panel_swipe_enabled"
+            android:title="@string/modular_qs_panel_swipe"
+            android:summary="@string/modular_qs_panel_swipe_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingListPreference
+            android:key="ax_qs_show_notification_media"
+            android:title="@string/modular_qs_notification_media"
+            android:entries="@array/modular_qs_notification_media_entries"
+            android:entryValues="@array/modular_qs_five_values"
+            android:summary="%s"
+            android:defaultValue="1" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_quick_panel_on_left"
+            android:title="@string/modular_qs_left"
+            android:summary="@string/modular_qs_left_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

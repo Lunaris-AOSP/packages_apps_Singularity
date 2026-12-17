@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 Lunaris AOSP
+    SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:title="@string/modular_qs_spacing_title">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="modular_qs_preview"
+        android:layout="@layout/modular_qs_preview"
+        android:selectable="false"
+        app:allowDividerBelow="false"
+        settings:searchable="false" />
+
+    <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+        android:key="ax_qs_tile_gap"
+        android:title="@string/modular_qs_tile_gap"
+        android:summary="@string/modular_qs_tile_gap_summary"
+        settings:min="8"
+        android:max="28"
+        android:defaultValue="20"
+        settings:units="dp"
+        settings:continuousUpdates="true" />
+
+    <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+        android:key="ax_qs_side_padding"
+        android:title="@string/modular_qs_side_padding"
+        android:summary="@string/modular_qs_side_padding_summary"
+        settings:min="8"
+        android:max="40"
+        android:defaultValue="24"
+        settings:units="dp"
+        settings:continuousUpdates="true" />
+
+    <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+        android:key="ax_qs_header_top_offset"
+        android:title="@string/modular_qs_header_top_padding"
+        android:summary="@string/modular_qs_header_top_padding_summary"
+        settings:min="-64"
+        android:max="64"
+        android:defaultValue="0"
+        settings:units="dp"
+        settings:showSign="true"
+        settings:continuousUpdates="true" />
+
+    <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+        android:key="ax_qs_top_padding"
+        android:title="@string/modular_qs_top_padding"
+        android:summary="@string/modular_qs_top_padding_summary"
+        settings:min="0"
+        android:max="32"
+        android:defaultValue="8"
+        settings:units="dp"
+        settings:continuousUpdates="true" />
+</PreferenceScreen>
