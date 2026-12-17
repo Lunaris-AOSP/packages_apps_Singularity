@@ -110,8 +110,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         }
 
         findPreference<ListPreference>("pif_spoof_vending_finger")?.apply {
-            val current = activeConfigData["spoofVendingFinger"] ?: "0"
-            value = current
+            value = vendingFingerValue(activeConfigData)
             setOnPreferenceChangeListener { _, newValue ->
                 updateConfigValue("spoofVendingFinger", newValue as String)
                 true
@@ -268,12 +267,9 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             val current = activeConfigData["spoofVendingFinger"].orEmpty()
             // PIFork and the framework also accept a literal FINGERPRINT here. The list can't
             // show one, so leave the stored value alone and say what is set.
-            val isCustom = current.isNotEmpty() && current !in listOf("0", "1", "true", "false")
-            value = when {
-                isCustom -> current
-                current == "1" || current.equals("true", true) -> "1"
-                else -> "0"
-            }
+            val isCustom = current.isNotEmpty() &&
+                current.lowercase() !in listOf("0", "1", "true", "false")
+            value = vendingFingerValue(activeConfigData)
             summary = if (isCustom) getString(R.string.pif_vending_finger_custom_summary, current)
                 else getString(R.string.pif_spoof_vending_finger_summary)
             isEnabled = exists
@@ -612,6 +608,16 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
 
         private fun isFlagOn(value: String?, default: Boolean): Boolean =
             if (value.isNullOrEmpty()) default else value == "1" || value.equals("true", true)
+
+        private fun vendingFingerValue(data: Map<String, String>): String {
+            val finger = data["spoofVendingFinger"].orEmpty()
+            return when {
+                finger.isEmpty() -> if (isFlagOn(data["spoofVendingBuild"], true)) "1" else "0"
+                finger == "1" || finger.equals("true", true) -> "1"
+                finger == "0" || finger.equals("false", true) -> "0"
+                else -> finger
+            }
+        }
 
         /** spoofVendingSdk is a level: 0 off, 1 = SDK 32, N > 1 = SDK N. */
         private fun isVendingSdkOn(value: String?): Boolean =

@@ -61,7 +61,7 @@
             android:summary="@string/pif_spoof_vending_finger_summary"
             android:entries="@array/pif_spoof_vending_finger_entries"
             android:entryValues="@array/pif_spoof_vending_finger_values"
-            android:defaultValue="0" />
+            android:defaultValue="1" />
 
         <SwitchPreferenceCompat
             android:key="pif_spoof_vending_sdk"
