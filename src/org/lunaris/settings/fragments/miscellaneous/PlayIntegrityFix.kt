@@ -184,6 +184,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
 
         if (!PixelDeviceRepository.isRefreshDue(config)) return
 
+        val resolver = requireContext().contentResolver
         markAutoFetchDone()
         scope.launch {
             try {
@@ -202,6 +203,9 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                 )
                 updatePatchDateIfSimple(requireContext().contentResolver, matched.securityPatch)
                 refreshStatus()
+            } catch (e: CancellationException) {
+                Settings.Secure.putLong(resolver, LAST_AUTO_FETCH_KEY, 0L)
+                throw e
             } catch (_: Exception) {}
         }
     }
