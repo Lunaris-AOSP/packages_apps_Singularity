@@ -19,6 +19,8 @@
     <string name="lunaris_bar_coloros">ColorOS</string>
     <string name="lunaris_bar_status_glow">Status glow</string>
     <string name="lunaris_bar_status_glow_description">Glow on bar updates and music changes. Turn off Original expanded music popup for popup glow; Reduce animations disables the effect.</string>
+    <string name="lunaris_bar_progress_glow">Progress glow</string>
+    <string name="lunaris_bar_progress_glow_description">Lights in the app icon\'s color circle the bar and peek chip while something is in progress. Reduce animations disables the effect.</string>
     <string name="lunaris_bar_app_icon">App icon</string>
     <string name="lunaris_bar_app_name">App name</string>
     <string name="lunaris_bar_appearance">Appearance</string>

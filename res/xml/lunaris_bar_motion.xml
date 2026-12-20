@@ -32,6 +32,12 @@
         android:summary="@string/lunaris_bar_status_glow_description" />
 
     <SwitchPreferenceCompat
+        android:key="progress_glow"
+        android:title="@string/lunaris_bar_progress_glow"
+        android:persistent="false"
+        android:summary="@string/lunaris_bar_progress_glow_description" />
+
+    <SwitchPreferenceCompat
         android:key="reduce_motion"
         android:title="@string/lunaris_bar_reduce_motion"
         android:persistent="false" />
