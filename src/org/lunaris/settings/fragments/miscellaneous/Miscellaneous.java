@@ -19,9 +19,12 @@ import android.content.ContentResolver;
 import android.content.Context;
 import android.content.res.Resources;
 import android.os.Bundle;
+import android.os.CountDownTimer;
 import android.os.UserHandle;
 import android.view.View;
+import android.widget.Button;
 
+import androidx.appcompat.app.AlertDialog;
 import androidx.preference.ListPreference;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
@@ -51,9 +54,13 @@ public class Miscellaneous extends SettingsPreferenceFragment implements
 
     private static final String POCKET_JUDGE = "pocket_judge";
     private static final String KEY_THREE_FINGERS_SWIPE = "three_fingers_swipe";
+    private static final String KEY_INSTALL_BYPASS = "install_bypass_settings";
+    private static final long INSTALL_BYPASS_WARNING_DELAY_MS = 4000;
 
     private Preference mPocketJudge;
     private ListPreference mThreeFingersSwipeAction;
+    private AlertDialog mInstallBypassDialog;
+    private CountDownTimer mInstallBypassTimer;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -129,8 +136,64 @@ public class Miscellaneous extends SettingsPreferenceFragment implements
     public boolean onPreferenceTreeClick(Preference preference) {
         if (preference != null && preference.getKey() != null) {
             VibrationUtils.triggerVibration(getContext(), 3);
+            if (KEY_INSTALL_BYPASS.equals(preference.getKey())) {
+                showInstallBypassWarning(preference);
+                return true;
+            }
         }
         return super.onPreferenceTreeClick(preference);
+    }
+
+    private void showInstallBypassWarning(Preference preference) {
+        dismissInstallBypassWarning();
+        mInstallBypassDialog = new AlertDialog.Builder(requireContext())
+                .setTitle(R.string.install_bypass_warning_title)
+                .setMessage(R.string.install_bypass_warning_message)
+                .setPositiveButton(android.R.string.ok,
+                        (dialog, which) -> super.onPreferenceTreeClick(preference))
+                .setNegativeButton(android.R.string.cancel, null)
+                .setOnDismissListener(dialog -> cancelInstallBypassTimer())
+                .show();
+
+        final Button okButton = mInstallBypassDialog.getButton(AlertDialog.BUTTON_POSITIVE);
+        final String okText = getString(android.R.string.ok);
+        okButton.setEnabled(false);
+        mInstallBypassTimer = new CountDownTimer(INSTALL_BYPASS_WARNING_DELAY_MS, 1000) {
+            @Override
+            public void onTick(long millisUntilFinished) {
+                okButton.setText(okButton.getContext().getString(
+                        R.string.install_bypass_warning_countdown, okText,
+                        (int) Math.ceil(millisUntilFinished / 1000.0)));
+            }
+
+            @Override
+            public void onFinish() {
+                okButton.setText(okText);
+                okButton.setEnabled(true);
+            }
+        }.start();
+    }
+
+    private void cancelInstallBypassTimer() {
+        if (mInstallBypassTimer != null) {
+            mInstallBypassTimer.cancel();
+            mInstallBypassTimer = null;
+        }
+    }
+
+    private void dismissInstallBypassWarning() {
+        cancelInstallBypassTimer();
+        if (mInstallBypassDialog != null) {
+            mInstallBypassDialog.setOnDismissListener(null);
+            mInstallBypassDialog.dismiss();
+            mInstallBypassDialog = null;
+        }
+    }
+
+    @Override
+    public void onPause() {
+        dismissInstallBypassWarning();
+        super.onPause();
     }
 
     @Override

@@ -3204,4 +3204,38 @@
     <string name="play_store_detach_no_apps">No apps found</string>
     <string name="play_store_detach_footer">Selected apps are hidden from Google Play Store so they will not appear in updates or auto-update. Reopen Play Store if it is already running for changes to take effect.</string>
     <string name="play_store_detach_save_failed">Could not save app selection</string>
+
+    <!-- Install bypass -->
+    <string name="install_bypass_title">Install bypass</string>
+    <string name="install_bypass_summary">Package manager signature and installation bypass options</string>
+    <string name="install_bypass_category_install">Installation checks</string>
+    <string name="install_bypass_category_signature">Signature checks</string>
+    <string name="install_bypass_category_verification_and_system">Verification &amp; system</string>
+    <string name="install_bypass_bypass_downgrade_title">Bypass downgrade</string>
+    <string name="install_bypass_bypass_downgrade_summary">Allow installing an older version over a newer version. This may cause app crashes and data corruption.</string>
+    <string name="install_bypass_bypass_min_sdk_title">Bypass minimum SDK version check</string>
+    <string name="install_bypass_bypass_min_sdk_summary">Allow installing APKs whose minSdkVersion is higher than the system SDK version</string>
+    <string name="install_bypass_bypass_resource_arsc_title">Bypass resources.arsc alignment restriction</string>
+    <string name="install_bypass_bypass_resource_arsc_summary">Allow installing APKs whose resources.arsc is compressed or not 4-byte aligned</string>
+    <string name="install_bypass_bypass_verification_title">Bypass verification</string>
+    <string name="install_bypass_bypass_verification_summary">Allow installing APKs with invalid or modified signatures</string>
+    <string name="install_bypass_bypass_digest_title">Bypass digest</string>
+    <string name="install_bypass_bypass_digest_summary">Allow reinstalling an app with a different signature</string>
+    <string name="install_bypass_bypass_exact_sig_match_title">Bypass exact signature match</string>
+    <string name="install_bypass_bypass_exact_sig_match_summary">Allow split APKs to use different signatures</string>
+    <string name="install_bypass_use_previous_signatures_title">Use previous signatures</string>
+    <string name="install_bypass_use_previous_signatures_summary">Use the installed app\'s signatures when the APK\'s own signature can\'t be verified</string>
+    <string name="install_bypass_use_previous_signatures_warning">Any APK may overwrite the installed app. Enable only when necessary.</string>
+    <string name="install_bypass_bypass_shared_user_title">Bypass shared user verification</string>
+    <string name="install_bypass_bypass_shared_user_summary">Allow packages with a different shared-user signature</string>
+    <string name="install_bypass_allow_hidden_apis_title">Allow hidden APIs for system apps</string>
+    <string name="install_bypass_allow_hidden_apis_summary">Allow system apps whose signatures do not match the platform signature to use hidden APIs without restriction</string>
+    <string name="install_bypass_disable_verification_agent_title">Disable Package Verification Agent</string>
+    <string name="install_bypass_disable_verification_agent_summary">Skip external verification agents such as Google Play Protect</string>
+    <string name="install_bypass_disable_developer_verification_title">Disable Android developer verification</string>
+    <string name="install_bypass_disable_developer_verification_summary">Skip developer identity verification during installation</string>
+    <string name="install_bypass_footer">Changes take effect immediately without rebooting. Keep signature bypass options disabled when not needed to protect device security.\n\nApps installed with the minimum SDK or shared user bypass may be removed on the next reboot if you turn that option off.</string>
+    <string name="install_bypass_warning_title">Use at your own risk</string>
+    <string name="install_bypass_warning_message">These options weaken Android\'s app installation security. Wrong use can cause app crashes, data loss, security issues or a device that won\'t boot.\n\nThe developer is not responsible for anything that happens to your device or data. Back up your data before you continue.</string>
+    <string name="install_bypass_warning_countdown">%1$s (%2$d)</string>
 </resources>
