@@ -1269,17 +1269,6 @@
         <item>2</item>
     </string-array>
 
-    <!-- UDFPS Icon Type -->
-    <string-array name="udfps_icon_type_entries">
-        <item>Theme store icons</item>
-        <item>Custom icon</item>
-    </string-array>
-
-    <string-array name="udfps_icon_type_values" translatable="false">
-        <item>0</item>
-        <item>1</item>
-    </string-array>
-
     <string-array name="nowplaying_icon_style_entries">
         <item>Disabled</item>
         <item>App icon</item>

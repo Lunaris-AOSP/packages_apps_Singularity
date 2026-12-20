@@ -73,38 +73,6 @@
     <string name="toast_blur_summary">Blur the background of system toasts</string>
     <string name="power_menu_blur_title">Power menu blur</string>
     <string name="power_menu_blur_summary">Blur the background of the power menu</string>
-    <string name="udfps_animation_offset_title">UDFPS animation offset</string>
-    <string name="udfps_animation_offset_summary">Adjust the vertical position of fingerprint animation</string>
-    <string name="udfps_animation_size_title">UDFPS animation size</string>
-    <string name="udfps_animation_size_summary">Adjust the size of fingerprint animation</string>
-
-    <!-- UDFPS settings -->
-    <string name="udfps_cust_title">UDFPS icon and animation</string>
-    <string name="udfps_cust_summary">Customize fingerprint icon and animation</string>
-    <string name="udfps_custom_title">UDFPS customization</string>
-    <string name="udfps_icon_picker_title">UDFPS icons</string>
-    <string name="udfps_icon_picker_summary">Get fingerprint icons from the theme store</string>
-    <string name="udfps_recog_animation_effect_title">UDFPS animations</string>
-    <string name="udfps_recog_animation_effect_summary">Get fingerprint animations from the theme store</string>
-    <string name="udfps_custom_footer_text">A custom icon replaces the one applied from the theme store. Applying an icon in the theme store switches back to it.</string>
-
-    <!-- UDFPS Icon Type -->
-    <string name="udfps_icon_type_title">Icon type</string>
-    
-    <!-- Custom Icon Select -->
-    <string name="udfps_custom_icon_select_title">Select custom icon</string>
-    <string name="udfps_custom_icon_select_summary">Choose an image from gallery</string>
-    <string name="udfps_custom_icon_selected">Custom icon applied</string>
-
-    <!-- UDFPS -->
-    <string name="udfps_icon_aod_title">UDFPS icon AOD</string>
-    <string name="udfps_icon_aod_summary">Use custom UDFPS icon on Always-On Display</string>
-    
-    <!-- Toast Messages -->
-    <string name="udfps_custom_icon_processing">Processing custom icon...</string>
-    <string name="udfps_custom_icon_success">Custom icon applied successfully</string>
-    <string name="udfps_custom_icon_error">Failed to apply custom icon</string>
-    <string name="udfps_custom_icon_picker_error">No gallery app found</string>
 
     <!-- Personalization Categories -->
     <string name="button_title">Buttons</string>

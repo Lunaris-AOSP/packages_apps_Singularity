@@ -231,18 +231,6 @@
     </PreferenceCategory>
 
     <PreferenceCategory
-        android:key="lockscreen_custom_category"
-        android:title="@string/udfps_custom_title">
-
-        <Preference
-            android:key="udfps_cust"
-            android:title="@string/udfps_cust_title"
-            android:summary="@string/udfps_cust_summary"
-            android:fragment="org.lunaris.settings.fragments.lockscreen.UdfpsCust" />
-
-    </PreferenceCategory>
-
-    <PreferenceCategory
         android:key="lockscreen_misc_category"
         android:title="@string/misc_title">
 
