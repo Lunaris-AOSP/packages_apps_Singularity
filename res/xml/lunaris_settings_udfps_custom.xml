@@ -21,8 +21,12 @@
     <Preference
         android:key="udfps_icon_picker"
         android:title="@string/udfps_icon_picker_title"
-        android:summary="@string/udfps_icon_picker_summary"
-        android:fragment="org.lunaris.settings.fragments.lockscreen.UdfpsIconPicker" />
+        android:summary="@string/udfps_icon_picker_summary">
+        <intent
+            android:action="com.android.axion.axthemestore.action.UDFPS_ICONS"
+            android:targetPackage="com.android.axion.axthemestore"
+            android:targetClass="com.android.axion.axthemestore.MainActivity" />
+    </Preference>
 
     <Preference
         android:key="udfps_custom_icon_select"
@@ -32,8 +36,12 @@
     <Preference
         android:key="udfps_recognizing_animation_preview"
         android:title="@string/udfps_recog_animation_effect_title"
-        android:summary="@string/udfps_recog_animation_effect_summary"
-        android:fragment="org.lunaris.settings.fragments.lockscreen.UdfpsAnimation" />
+        android:summary="@string/udfps_recog_animation_effect_summary">
+        <intent
+            android:action="com.android.axion.axthemestore.action.UDFPS_ANIMATIONS"
+            android:targetPackage="com.android.axion.axthemestore"
+            android:targetClass="com.android.axion.axthemestore.MainActivity" />
+    </Preference>
 
     <org.lunaris.settings.preferences.SystemSettingSeekBarPreference
         android:key="udfps_anim_size"

@@ -65,10 +65,6 @@
     <string name="themes_wifi_icon_summary">设置 Wi-Fi 图标样式</string>
     <string name="themes_navigation_bar_icons_title">导航栏图标</string>
     <string name="themes_navigation_bar_icons_summary">设置导航栏图标样式</string>
-    <string name="themes_udfps_icon_title">UDFPS 图标</string>
-    <string name="themes_udfps_icon_summary">设置 UDFPS 图标样式</string>
-    <string name="themes_udfps_animation_title">UDFPS 动画</string>
-    <string name="themes_udfps_animation_summary">设置 UDFPS 动画样式</string>
     <string name="udfps_animation_offset_title">UDFPS 动画偏移</string>
     <string name="udfps_animation_offset_summary">调整指纹动画的垂直位置</string>
     <string name="udfps_animation_size_title">UDFPS 动画大小</string>
@@ -78,11 +74,11 @@
     <string name="udfps_cust_title">UDFPS 图标与动画</string>
     <string name="udfps_cust_summary">自定义指纹图标和动画</string>
     <string name="udfps_custom_title">UDFPS 自定义</string>
-    <string name="udfps_icon_picker_title">UDFPS 预置图标</string>
-    <string name="udfps_icon_picker_summary">选择你喜欢的指纹图标</string>
-    <string name="udfps_recog_animation_effect_title">UDFPS 自定义动画</string>
-    <string name="udfps_recog_animation_effect_summary">选择动画效果</string>
-    <string name="udfps_custom_footer_text">在切换或应用自定义图标前，请先在预置图标中设置任意自定义图标。重启设备后，重启一次系统界面（SystemUI）即可修复自定义图标不可见/空白的问题。</string>
+    <string name="udfps_icon_picker_title">UDFPS 图标</string>
+    <string name="udfps_icon_picker_summary">从主题商店获取指纹图标</string>
+    <string name="udfps_recog_animation_effect_title">UDFPS 动画</string>
+    <string name="udfps_recog_animation_effect_summary">从主题商店获取指纹动画</string>
+    <string name="udfps_custom_footer_text">自定义图标会替换从主题商店应用的图标。在主题商店中应用图标后将切换回该图标。</string>
 
     <!-- UDFPS Icon Type -->
     <string name="udfps_icon_type_title">图标类型</string>

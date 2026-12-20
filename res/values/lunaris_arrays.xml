@@ -1271,7 +1271,7 @@
 
     <!-- UDFPS Icon Type -->
     <string-array name="udfps_icon_type_entries">
-        <item>Prebuilt icons</item>
+        <item>Theme store icons</item>
         <item>Custom icon</item>
     </string-array>
 

@@ -47,53 +47,49 @@ public class UdfpsCust extends SettingsPreferenceFragment implements
     private static final String TAG = "UdfpsCust";
 
     private static final String UDFPS_ICON_TYPE = "udfps_icon_type";
-    private static final String UDFPS_ICON = "udfps_icon";
     private static final String UDFPS_CUSTOM_ICON_SELECT = "udfps_custom_icon_select";
 
     private static final int REQUEST_PICK_UDFPS_ICON = 10003;
-    private static final int ICON_TYPE_PREBUILT = 0;
+    private static final int ICON_TYPE_THEME = 0;
     private static final int ICON_TYPE_CUSTOM = 1;
 
     private ListPreference mUdfpsIconType;
-    private Preference mUdfpsIcon;
     private Preference mUdfpsCustomIconSelect;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         addPreferencesFromResource(R.xml.lunaris_settings_udfps_custom);
+    }
 
-        final ContentResolver resolver = getActivity().getContentResolver();
-        initUdfpsIconPicker(resolver);
+    @Override
+    public void onResume() {
+        super.onResume();
+        // Applying an icon in the theme store resets the icon type.
+        initUdfpsIconPicker(getActivity().getContentResolver());
     }
 
     private void initUdfpsIconPicker(ContentResolver resolver) {
         mUdfpsIconType = findPreference(UDFPS_ICON_TYPE);
         if (mUdfpsIconType != null) {
             int iconType = Settings.System.getIntForUser(resolver,
-                    Settings.System.UDFPS_ICON_TYPE, ICON_TYPE_PREBUILT,
+                    Settings.System.UDFPS_ICON_TYPE, ICON_TYPE_THEME,
                     UserHandle.USER_CURRENT);
             mUdfpsIconType.setValue(String.valueOf(iconType));
             mUdfpsIconType.setSummary(mUdfpsIconType.getEntry());
             mUdfpsIconType.setOnPreferenceChangeListener(this);
         }
 
-        mUdfpsIcon = findPreference(UDFPS_ICON);
         mUdfpsCustomIconSelect = findPreference(UDFPS_CUSTOM_ICON_SELECT);
 
         int currentIconType = Settings.System.getIntForUser(resolver,
-                Settings.System.UDFPS_ICON_TYPE, ICON_TYPE_PREBUILT,
+                Settings.System.UDFPS_ICON_TYPE, ICON_TYPE_THEME,
                 UserHandle.USER_CURRENT);
         updateUdfpsPreferencesForIconType(currentIconType);
     }
 
     private void updateUdfpsPreferencesForIconType(int iconType) {
-        boolean isPrebuilt = iconType == ICON_TYPE_PREBUILT;
         boolean isCustom = iconType == ICON_TYPE_CUSTOM;
-
-        if (mUdfpsIcon != null) {
-            mUdfpsIcon.setEnabled(isPrebuilt);
-        }
 
         if (mUdfpsCustomIconSelect != null) {
             mUdfpsCustomIconSelect.setEnabled(isCustom);

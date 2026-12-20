@@ -67,10 +67,6 @@
     <string name="themes_wifi_icon_summary">Set Wi-Fi icon style</string>
     <string name="themes_navigation_bar_icons_title">Navigation bar icons</string>
     <string name="themes_navigation_bar_icons_summary">Set navigation bar icon style</string>
-    <string name="themes_udfps_icon_title">UDFPS icon</string>
-    <string name="themes_udfps_icon_summary">Set UDFPS icon style</string>
-    <string name="themes_udfps_animation_title">UDFPS animation</string>
-    <string name="themes_udfps_animation_summary">Set UDFPS animation style</string>
     <string name="dialog_blur_title">Dialog blur</string>
     <string name="dialog_blur_summary">Blur the background of system dialogs</string>
     <string name="toast_blur_title">Toast blur</string>
@@ -86,11 +82,11 @@
     <string name="udfps_cust_title">UDFPS icon and animation</string>
     <string name="udfps_cust_summary">Customize fingerprint icon and animation</string>
     <string name="udfps_custom_title">UDFPS customization</string>
-    <string name="udfps_icon_picker_title">UDFPS prebuilt icon</string>
-    <string name="udfps_icon_picker_summary">Choose your favorite fingerprint icon</string>
-    <string name="udfps_recog_animation_effect_title">UDFPS custom animation</string>
-    <string name="udfps_recog_animation_effect_summary">Choose animation effect</string>
-    <string name="udfps_custom_footer_text">Set any custom icon in prebuilt icon before switching or applying custom icon\'s After restart device restart systemui once it will fix invisible/blank custom icon issue </string>
+    <string name="udfps_icon_picker_title">UDFPS icons</string>
+    <string name="udfps_icon_picker_summary">Get fingerprint icons from the theme store</string>
+    <string name="udfps_recog_animation_effect_title">UDFPS animations</string>
+    <string name="udfps_recog_animation_effect_summary">Get fingerprint animations from the theme store</string>
+    <string name="udfps_custom_footer_text">A custom icon replaces the one applied from the theme store. Applying an icon in the theme store switches back to it.</string>
 
     <!-- UDFPS Icon Type -->
     <string name="udfps_icon_type_title">Icon type</string>
