@@ -1351,6 +1351,7 @@
         <item>Rounded Box</item>
         <item>Water ripple</item>
         <item>Glow</item>
+        <item>Ring glow</item>
     </string-array>
 
     <string-array name="ripple_shape_values" translatable="false">
@@ -1358,6 +1359,7 @@
         <item>1</item>
         <item>2</item>
         <item>3</item>
+        <item>4</item>
     </string-array>
 
     <string-array name="ambient_bottom_entries" translatable="false">

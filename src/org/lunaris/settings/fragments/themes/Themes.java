@@ -71,6 +71,7 @@ public class Themes extends SettingsPreferenceFragment implements
     private static final String KEY_CHARGING_DYNAMIC_COLOR = "wireless_charging_dynamic_color";
 
     private static final int CHARGING_RIPPLE_SHAPE_GLOW = 3;
+    private static final int CHARGING_RIPPLE_SHAPE_RING_GLOW = 4;
 
     private static final int VOLUME_TYPE_AXION = 0;
     private static final int VOLUME_TYPE_REDESIGNED = 1;
@@ -139,7 +140,7 @@ public class Themes extends SettingsPreferenceFragment implements
         if (mChargingRippleShape != null) {
             mChargingRippleShape.setOnPreferenceChangeListener(this);
             updateChargingRelatedVisibility(
-                    mChargingRippleShape.getIntValue(CHARGING_RIPPLE_SHAPE_GLOW));
+                    mChargingRippleShape.getIntValue(CHARGING_RIPPLE_SHAPE_RING_GLOW));
         }
     }
 
@@ -185,7 +186,8 @@ public class Themes extends SettingsPreferenceFragment implements
 
     private void updateChargingRelatedVisibility(int shape) {
         if (mChargingDynamicColor != null) {
-            mChargingDynamicColor.setVisible(shape != CHARGING_RIPPLE_SHAPE_GLOW);
+            mChargingDynamicColor.setVisible(shape != CHARGING_RIPPLE_SHAPE_GLOW
+                    && shape != CHARGING_RIPPLE_SHAPE_RING_GLOW);
         }
     }
 
