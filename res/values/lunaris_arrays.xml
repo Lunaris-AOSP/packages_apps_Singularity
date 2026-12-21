@@ -1350,12 +1350,14 @@
         <item>Circle</item>
         <item>Rounded Box</item>
         <item>Water ripple</item>
+        <item>Glow</item>
     </string-array>
 
     <string-array name="ripple_shape_values" translatable="false">
         <item>0</item>
         <item>1</item>
         <item>2</item>
+        <item>3</item>
     </string-array>
 
     <string-array name="ambient_bottom_entries" translatable="false">
