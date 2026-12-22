@@ -126,6 +126,29 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="file_dock_category"
+        android:title="@string/file_dock_title">
+
+        <!-- File Dock -->
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="file_dock_enabled"
+            android:title="@string/file_dock_enabled_title"
+            android:summary="@string/file_dock_enabled_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingListPreference
+            android:key="file_dock_side"
+            android:title="@string/file_dock_side_title"
+            android:dialogTitle="@string/file_dock_side_title"
+            android:entries="@array/file_dock_side_entries"
+            android:entryValues="@array/file_dock_side_values"
+            android:summary="%s"
+            android:defaultValue="0"
+            android:dependency="file_dock_enabled" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:title="@string/extras_category_title">
 
         <Preference

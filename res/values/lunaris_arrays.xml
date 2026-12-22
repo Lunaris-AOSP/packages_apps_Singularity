@@ -2106,4 +2106,14 @@
         <item>2</item>
     </string-array>
 
+    <!-- File Dock -->
+    <string-array name="file_dock_side_entries" translatable="false">
+        <item>@string/file_dock_side_right</item>
+        <item>@string/file_dock_side_left</item>
+    </string-array>
+
+    <string-array name="file_dock_side_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
 </resources>

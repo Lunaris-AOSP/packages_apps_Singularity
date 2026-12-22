@@ -3249,4 +3249,12 @@
     <string name="separate_app_sound_games_only_summary">Turn on when a game starts and off when you leave it</string>
     <string name="separate_app_sound_apps">Apps that play on the speaker</string>
     <string name="separate_app_sound_footer">While Bluetooth audio is connected, the selected apps play on the phone speaker and all other apps keep playing on the Bluetooth device. Both can play at the same time.</string>
+
+    <!-- File Dock -->
+    <string name="file_dock_title">File Dock</string>
+    <string name="file_dock_enabled_title">File Dock</string>
+    <string name="file_dock_enabled_summary">Keep a tray on the screen edge for text, images and files. Drag things onto it, then drag them into any app later</string>
+    <string name="file_dock_side_title">Dock position</string>
+    <string name="file_dock_side_right">Right edge</string>
+    <string name="file_dock_side_left">Left edge</string>
 </resources>
