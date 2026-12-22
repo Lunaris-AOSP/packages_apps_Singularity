@@ -27,6 +27,14 @@
         android:summary="@string/screenshot_shutter_sound_summary"
         android:defaultValue="true" />
 
+    <!-- Multi Audio -->
+    <org.lunaris.settings.preferences.SecureSettingPrimarySwitchPreference
+        android:key="separate_app_sound_enabled"
+        android:title="@string/separate_app_sound_title"
+        android:summary="@string/separate_app_sound_summary"
+        android:defaultValue="false"
+        android:fragment="org.lunaris.settings.fragments.sound.SeparateAppSoundSettings" />
+
     <!-- Volume panel -->
     <PreferenceCategory
         android:key="volume_panel"

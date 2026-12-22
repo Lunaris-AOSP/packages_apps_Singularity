@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Lunaris
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/separate_app_sound_title">
+
+    <lineageos.preference.SecureSettingMainSwitchPreference
+        android:key="separate_app_sound_enabled"
+        android:title="@string/separate_app_sound_enable"
+        android:defaultValue="false" />
+
+    <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+        android:key="separate_app_sound_games_only"
+        android:title="@string/separate_app_sound_games_only_title"
+        android:summary="@string/separate_app_sound_games_only_summary"
+        android:defaultValue="true"
+        android:dependency="separate_app_sound_enabled" />
+
+    <Preference
+        android:key="separate_app_sound_apps"
+        android:title="@string/separate_app_sound_apps"
+        android:persistent="false"
+        android:dependency="separate_app_sound_enabled" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="separate_app_sound_footer"
+        android:title="@string/separate_app_sound_footer"
+        android:selectable="false" />
+</PreferenceScreen>
