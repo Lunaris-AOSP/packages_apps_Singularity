@@ -238,6 +238,12 @@
             android:defaultValue="0"
             android:summary="%s" />
 
+        <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+            android:key="dialog_bounce_animation"
+            android:title="@string/dialog_bounce_animation_title"
+            android:summary="@string/dialog_bounce_animation_summary"
+            android:defaultValue="true" />
+
         <org.lunaris.settings.preferences.GlobalSettingSwitchPreference
             android:key="lunaris_luminous_animations"
             android:title="@string/luminous_animations_title"

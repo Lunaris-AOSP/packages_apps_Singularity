@@ -2891,6 +2891,8 @@
 
     <!-- System Animation styles -->
     <string name="system_animation_style_title">System animation style</string>
+    <string name="dialog_bounce_animation_title">Dialog and toast bounce animation</string>
+    <string name="dialog_bounce_animation_summary">Use a bouncy animation when dialogs and toasts appear. Turn off to use the stock animation.</string>
     <string name="luminous_animations_title">Luminous animations</string>
     <string name="luminous_animations_summary">Improve supported animations in system apps. Takes effect immediately.</string>
     <string name="pie_system_animation_style">Android P</string>
