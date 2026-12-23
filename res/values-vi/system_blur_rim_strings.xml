@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="system_blur_rim_category">Viền kính</string>
+    <string name="system_blur_rim_title">Bật viền kính</string>
+    <string name="system_blur_rim_summary">Thêm hiệu ứng sáng viền nhẹ cho các bề mặt làm mờ của hệ thống và trình khởi chạy</string>
+    <string name="system_blur_rim_style_title">Kiểu viền</string>
+    <string name="system_blur_rim_color_title">Màu viền</string>
+    <string name="system_blur_rim_strength_title">Độ sáng tổng thể</string>
+    <string name="system_blur_rim_top_title">Độ sáng cạnh trên</string>
+    <string name="system_blur_rim_bottom_title">Độ sáng cạnh dưới</string>
+    <string name="system_blur_rim_side_title">Độ sáng cạnh bên</string>
+    <string name="system_blur_rim_width_title">Độ dày viền</string>
+    <string name="system_blur_rim_depth_title">Độ sâu ánh sáng</string>
+    <string name="system_blur_rim_glow_title">Độ sáng quầng sáng</string>
+    <string name="system_blur_rim_corner_width_title">Độ rộng góc</string>
+    <string name="system_blur_rim_corner_width_summary" formatted="false">Giá trị thấp hơn làm góc mảnh hơn; 100% giữ độ rộng đồng đều</string>
+    <string name="system_blur_rim_corner_brightness_title">Độ sáng góc</string>
+    <string name="system_blur_rim_taper_title">Độ vuốt góc</string>
+    <string name="system_blur_rim_taper_summary">Giá trị cao hơn tập trung phần thu hẹp gọn hơn ở các góc</string>
+    <string name="system_blur_rim_light_angle_title">Góc ánh sáng</string>
+    <string name="system_blur_rim_light_intensity_title">Cường độ ánh sáng chính</string>
+    <string name="system_blur_rim_opposite_intensity_title">Phản xạ viền đối diện</string>
+    <string name="system_blur_rim_light_angle_range_title">Độ tỏa ánh sáng</string>
+    <string name="system_blur_rim_glass_edge_width_title">Độ sâu vát kính</string>
+    <string name="system_blur_rim_glass_edge_pow_title">Độ sắc cạnh</string>
+    <string name="system_blur_rim_glass_edge_pow_summary">Giá trị cao hơn tập trung vùng sáng phản chiếu sát mép ngoài hơn</string>
+
+    <!-- System blur live preview and current values UI -->
+    <string name="system_blur_preview_title">Xem trước làm mờ</string>
+    <string name="system_blur_preview_description">Xem trước trực tiếp độ mờ hệ thống, tông màu và viền kính</string>
+    <string name="system_blur_preview_use_light_backdrop">Dùng nền sáng</string>
+    <string name="system_blur_preview_use_dark_backdrop">Dùng nền tối</string>
+    <string name="system_blur_preview_values_button">Giá trị &amp; thử nghiệm</string>
+    <string name="system_blur_preview_dialog_title">Giá trị làm mờ hiện tại</string>
+    <string name="system_blur_preview_copy">Sao chép</string>
+    <string name="system_blur_preview_copied">Đã sao chép giá trị làm mờ vào Clipboard</string>
+    <string name="system_blur_preview_reset_rim">Đặt lại viền</string>
+    <string name="system_blur_preview_rim_reset_done">Đã đặt lại giá trị viền kính về mặc định</string>
+    <string name="system_blur_preview_state_on">Bật</string>
+    <string name="system_blur_preview_state_off">Tắt</string>
+    <string name="system_blur_preview_default_label">Mặc định</string>
+    <string name="system_blur_preview_disabled_label">Đã tắt</string>
+</resources>

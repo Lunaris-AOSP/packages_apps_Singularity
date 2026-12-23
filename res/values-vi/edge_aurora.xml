@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Copyright (C) 2024-2026 Lunaris AOSP --><resources>
+    <string name="edge_aurora_title">Edge Aurora</string>
+    <string name="edge_aurora_enable">Dùng Edge Aurora</string>
+    <string name="edge_aurora_summary">Mỗi ứng dụng phát sáng với màu riêng. Chạm hoặc giữ để xem nhanh.</string>
+    <string name="edge_aurora_instructions">Thêm ứng dụng hoặc nhóm bên dưới. Dùng thao tác chạm hoặc giữ đã chọn để mở bảng thông báo của dải sáng, mở rộng thông báo để đọc và trả lời nếu ứng dụng hỗ trợ. Khi chọn Chạm, giữ dải sáng để di chuyển. Bạn cũng có thể di chuyển dải sáng trong bản xem trước cài đặt. Kéo bảng vào trong hoặc chạm Nổi để tạo bong bóng có thể di chuyển; kéo lại vào dải sáng để gắn lại, hoặc kéo vào Xóa để bỏ thông báo. Edge Aurora có thể chạy song song với Edge Light và tự động tạm dừng khi GameSpace đang hoạt động.</string>
+    <string name="edge_aurora_glows">Dải sáng của bạn</string>
+    <string name="edge_aurora_add">Thêm dải sáng</string>
+    <string name="edge_aurora_add_app">Thêm ứng dụng</string>
+    <string name="edge_aurora_add_group">Nhóm mới</string>
+    <string name="edge_aurora_group_summary">Gom nhiều ứng dụng thành một màu và một vị trí trên cạnh màn hình</string>
+    <string name="edge_aurora_new_group">Nhóm mới</string>
+    <string name="edge_aurora_search">Tìm ứng dụng</string>
+    <string name="edge_aurora_loading">Đang tải ứng dụng…</string>
+    <string name="edge_aurora_no_apps">Không tìm thấy ứng dụng</string>
+    <string name="edge_aurora_no_user_apps">Không có ứng dụng để hiển thị. Bật Hiện ứng dụng hệ thống để xem tất cả.</string>
+    <plurals name="edge_aurora_picker_app_count">
+        <item quantity="one">%d ứng dụng</item>
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <string name="edge_aurora_picker_selected">%1$s · Đã chọn %2$d</string>
+    <string name="edge_aurora_unavailable_app">Ứng dụng không khả dụng</string>
+    <string name="edge_aurora_save_failed">Không thể lưu lựa chọn ứng dụng. Vui lòng thử lại.</string>
+    <string name="edge_aurora_limit">Không thể lưu thêm cài đặt dải sáng. Hãy xóa một dải sáng hoặc nhóm không dùng đến rồi thử lại.</string>
+    <string name="edge_aurora_interaction">Tương tác</string>
+    <string name="edge_aurora_auto_hide">Tự động ẩn dải sáng</string>
+    <string name="edge_aurora_auto_hide_summary">Ẩn dải sáng sau khoảng thời gian đã chọn. Thông báo vẫn giữ trong thanh thông báo.</string>
+    <string name="edge_aurora_auto_hide_timeout">Ẩn sau</string>
+    <string name="edge_aurora_popup_blur">Làm mờ cửa sổ thông báo</string>
+    <string name="edge_aurora_popup_blur_summary">Làm mờ nền phía sau bảng thông báo. Tắt để dùng nền đặc.</string>
+    <string name="edge_aurora_open_action">Mở bảng thông báo</string>
+    <string-array name="edge_aurora_open_action_entries">
+        <item>Chạm vào dải sáng</item>
+        <item>Giữ dải sáng</item>
+    </string-array>
+    <string name="edge_aurora_auto_peek">Mở khi có thông báo đến</string>
+    <string name="edge_aurora_auto_peek_summary">Tự động hiện bảng xem nhanh khi có thông báo mới lúc đã mở khóa</string>
+    <string name="edge_aurora_peek_timeout">Thu gọn sau</string>
+    <string name="edge_aurora_only_edge">Chỉ hiển thị trên cạnh</string>
+    <string name="edge_aurora_only_edge_summary">Thay thế thông báo nổi cho các ứng dụng đã thiết lập khi Edge Aurora đang hiển thị. Âm thanh và thanh thông báo vẫn hoạt động bình thường.</string>
+    <string name="edge_aurora_quiet">Yên lặng khi đang dùng</string>
+    <string name="edge_aurora_quiet_summary">Tạm dừng dải sáng khi ứng dụng đã chọn đang mở. Các thông báo chờ sẽ hiện khi bạn thoát ra.</string>
+    <string name="edge_aurora_screen">Màn hình khóa &amp; khi tắt màn hình</string>
+    <string name="edge_aurora_lock_screen">Phát sáng trên màn hình khóa</string>
+    <string name="edge_aurora_lock_screen_summary">Tuân theo cài đặt hiển thị và quyền riêng tư thông báo trên màn hình khóa</string>
+    <string name="edge_aurora_wake">Phát sáng Ambient Display khi có thông báo</string>
+    <string name="edge_aurora_wake_summary">Hiển thị ngắn dải sáng trên Ambient Display tối và dịu. Giữ màn hình tắt khi cảm biến tiệm cận bị che.</string>
+    <string name="edge_aurora_brightness">Độ sáng Ambient Display</string>
+    <string name="edge_aurora_timeout">Thời lượng phát sáng Ambient Display</string>
+    <string name="edge_aurora_clock">Hiện đồng hồ</string>
+    <string name="edge_aurora_profile_enabled">Bật dải sáng này</string>
+    <string name="edge_aurora_name">Tên nhóm</string>
+    <string name="edge_aurora_members">Ứng dụng trong nhóm này</string>
+    <string name="edge_aurora_drag_hint">Kéo dải sáng trên bản xem trước hoặc chạm cạnh khác. Các dải sáng chồng lấp sẽ chia sẻ không gian khi sáng cùng lúc.</string>
+    <string name="edge_aurora_appearance">Giao diện</string>
+    <string name="edge_aurora_edge">Cạnh</string>
+    <string name="edge_aurora_palette">Bảng màu có sẵn</string>
+    <string name="edge_aurora_color">Màu tùy chỉnh</string>
+    <string name="edge_aurora_recent_colors">Màu tùy chỉnh gần đây</string>
+    <string name="edge_aurora_motion">Hiệu ứng chuyển động</string>
+    <string name="edge_aurora_shape">Hình dạng</string>
+    <string name="edge_aurora_position">Vị trí</string>
+    <string name="edge_aurora_length">Độ dài</string>
+    <string name="edge_aurora_thickness">Độ dày</string>
+    <string name="edge_aurora_bloom">Độ lan sáng</string>
+    <string name="edge_aurora_try">Thử trên thiết bị này</string>
+    <string name="edge_aurora_try_summary">Hiển thị dải sáng này trong sáu giây</string>
+    <string name="edge_aurora_notification_settings">Cài đặt thông báo ứng dụng</string>
+    <string name="edge_aurora_remove">Xóa dải sáng</string>
+    <string name="edge_aurora_preview_description">Xem trước trực tiếp Edge Aurora</string>
+    <string name="edge_aurora_profile_summary">%1$s · %2$s · %3$s</string>
+    <string name="edge_aurora_on">Bật</string>
+    <string name="edge_aurora_off">Tắt</string>
+    <string name="edge_aurora_members_count">%1$d ứng dụng</string>
+    <string-array name="edge_aurora_edges"><item>Trái</item><item>Phải</item><item>Trên</item><item>Dưới</item></string-array>
+    <string-array name="edge_aurora_motions"><item>Hô hấp</item><item>Cực quang</item><item>Sao chổi</item><item>Nhịp đập</item><item>Tàn lửa</item><item>Neon</item><item>Sóng</item></string-array>
+    <string-array name="edge_aurora_motion_descriptions">
+        <item>Ánh sáng dâng lên chậm rãi và dịu nhẹ</item><item>Các sắc màu liền kề trôi và hòa quyện vào nhau</item>
+        <item>Điểm sáng chạy dọc theo cạnh kèm vệt sáng phía sau</item><item>Nhịp sáng lan tỏa từ chính giữa</item>
+        <item>Những tia lửa ấm áp nhấp nháy dọc theo dải sáng</item><item>Ống sáng sắc nét với hiệu ứng nhấp nháy nhẹ</item>
+        <item>Các dải sáng mềm mại cuộn dọc theo cạnh</item>
+    </string-array>
+    <string-array name="edge_aurora_colors"><item>Hồng</item><item>San hô</item><item>Vàng kim</item><item>Bạc hà</item><item>Xanh lơ</item><item>Xanh dương</item><item>Tím</item><item>Oải hương</item><item>Đỏ tươi</item><item>Trắng</item></string-array>
+    <string-array name="edge_aurora_peek_time_entries"><item>2 giây</item><item>3 giây</item><item>4 giây</item><item>5 giây</item><item>6 giây</item><item>7 giây</item><item>8 giây</item><item>9 giây</item><item>10 giây</item><item>11 giây</item><item>12 giây</item><item>13 giây</item><item>14 giây</item><item>15 giây</item><item>16 giây</item><item>17 giây</item><item>18 giây</item><item>19 giây</item><item>20 giây</item><item>21 giây</item><item>22 giây</item><item>23 giây</item><item>24 giây</item><item>25 giây</item><item>26 giây</item><item>27 giây</item><item>28 giây</item><item>29 giây</item><item>30 giây</item><item>Cho đến khi đóng</item></string-array>
+    </resources>

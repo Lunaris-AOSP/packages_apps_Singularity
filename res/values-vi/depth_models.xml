@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="depth_wallpaper_models_title">Mô hình hình nền chiều sâu</string>
+    <string name="depth_wallpaper_models_required">Tải xuống các mô hình hình nền chiều sâu trước khi tách chủ thể.</string>
+</resources>
