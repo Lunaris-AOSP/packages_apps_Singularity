@@ -82,7 +82,7 @@
             android:key="button_bezel_enabled"
             android:title="@string/button_bezel_title"
             android:summary="@string/button_bezel_summary"
-            android:defaultValue="true" />
+            android:defaultValue="false" />
 
         <org.lunaris.settings.preferences.SecureSettingSwitchPreference
             android:key="power_bezel_on_left"
@@ -100,6 +100,28 @@
             settings:min="0"
             settings:interval="1"
             settings:units="%" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="volume_bezel_vertical_position"
+            android:title="@string/volume_bezel_vertical_position_title"
+            android:summary="@string/volume_bezel_vertical_position_summary"
+            android:dependency="button_bezel_enabled"
+            android:defaultValue="50"
+            android:max="100"
+            settings:min="0"
+            settings:interval="1"
+            settings:units="%" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="volume_bezel_gap"
+            android:title="@string/volume_bezel_gap_title"
+            android:summary="@string/volume_bezel_gap_summary"
+            android:dependency="button_bezel_enabled"
+            android:defaultValue="0"
+            android:max="100"
+            settings:min="0"
+            settings:interval="1"
+            settings:units="dp" />
     </PreferenceCategory>
 
     <PreferenceCategory
