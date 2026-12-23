@@ -172,6 +172,14 @@
             android:defaultValue="false"
             android:fragment="org.lunaris.settings.fragments.miscellaneous.MotionCuesSettings" />
 
+        <!-- Link Cleaner -->
+        <org.lunaris.settings.preferences.SecureSettingPrimarySwitchPreference
+            android:key="link_cleaner_enabled"
+            android:title="@string/link_cleaner_title"
+            android:summary="@string/link_cleaner_summary"
+            android:defaultValue="true"
+            android:fragment="org.lunaris.settings.fragments.miscellaneous.LinkCleanerSettings" />
+
         <!-- Three fingers swipe action -->
         <ListPreference
             android:key="three_fingers_swipe"

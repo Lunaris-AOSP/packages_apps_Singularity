@@ -3282,4 +3282,33 @@
     <string name="motion_cues_opacity_title">Dot opacity</string>
     <string name="motion_cues_color_title">Dot color</string>
     <string name="motion_cues_footer">The dots follow the movement of the vehicle, so what you see on the screen matches what you feel. They stay on the left and right edges and don\'t block touches. They are hidden on the lock screen. Walking or shaking the phone can also move them. Do not use your phone while driving.</string>
+
+    <!-- Link Cleaner -->
+    <string name="link_cleaner_title">Link Cleaner</string>
+    <string name="link_cleaner_summary">Copy links without shorteners, trackers and redirections</string>
+    <string name="link_cleaner_intro">When you select text that contains a link, Copy (clean) appears next to Copy. When you copy a link in any app, Clean link appears in the clipboard pop-up. Links are cleaned with the modules below.</string>
+    <string name="link_cleaner_main_switch_title">Use Link Cleaner</string>
+    <string name="link_cleaner_tool_title">Clean a link</string>
+    <string name="link_cleaner_tool_hint">Paste a link</string>
+    <string name="link_cleaner_tool_paste">Paste</string>
+    <string name="link_cleaner_tool_clean">Clean</string>
+    <string name="link_cleaner_tool_copy">Copy</string>
+    <string name="link_cleaner_tool_no_links">No valid links found</string>
+    <string name="link_cleaner_modules_title">Modules</string>
+    <string name="link_cleaner_shorteners_title">Shorteners remover</string>
+    <string name="link_cleaner_shorteners_summary">Remove parameters added by link shorteners and marketing tools</string>
+    <string name="link_cleaner_trackers_title">Trackers remover</string>
+    <string name="link_cleaner_trackers_summary">Remove known tracking parameters</string>
+    <string name="link_cleaner_redirection_title">Redirection handler</string>
+    <string name="link_cleaner_redirection_summary">Follow redirections over the network and copy the link they lead to</string>
+    <string name="link_cleaner_builtin_rules_title">Built-in rules</string>
+    <string name="link_cleaner_builtin_rules_summary">Keep only what each supported site needs in its links</string>
+    <string name="link_cleaner_behavior_title">Behavior</string>
+    <string name="link_cleaner_clipboard_action_title">Clipboard pop-up button</string>
+    <string name="link_cleaner_clipboard_action_summary">Show Clean link in the clipboard pop-up when you copy a link</string>
+    <string name="link_cleaner_open_in_browser_title">Open in browser</string>
+    <string name="link_cleaner_open_in_browser_summary">Open the link in the browser after copying it to the clipboard</string>
+    <string name="link_cleaner_clear_clipboard_title">Clear clipboard</string>
+    <string name="link_cleaner_clipboard_cleared">Clipboard cleared successfully</string>
+    <string name="link_cleaner_footer">Redirection handler is off by default because it opens links over the network to find where they lead, which can take a few seconds.\n\nSome apps, such as browsers, use their own text selection menu. In those apps, copy the link and tap Clean link in the clipboard pop-up, or paste it above.</string>
 </resources>
