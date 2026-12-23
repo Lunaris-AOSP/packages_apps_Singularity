@@ -17,8 +17,12 @@
     <string name="lunaris_bar_animation_speed">Animation speed</string>
     <string name="lunaris_bar_animation_style">Expansion style</string>
     <string name="lunaris_bar_coloros">ColorOS</string>
+    <string name="lunaris_bar_original">Original</string>
+    <string name="lunaris_bar_morph">Morph</string>
+    <string name="lunaris_bar_glass_glow">Glass glow</string>
+    <string name="lunaris_bar_media_background_morph">The Morph expansion style uses its own music card</string>
     <string name="lunaris_bar_status_glow">Status glow</string>
-    <string name="lunaris_bar_status_glow_description">Glow on bar updates and music changes. Turn off Original expanded music popup for popup glow; Reduce animations disables the effect.</string>
+    <string name="lunaris_bar_status_glow_description">Glow on bar updates and music changes. Choose a Music background other than Glass glow for popup glow; Reduce animations disables the effect.</string>
     <string name="lunaris_bar_progress_glow">Progress glow</string>
     <string name="lunaris_bar_progress_glow_description">Lights in the app icon\'s color circle the bar and peek chip while something is in progress. Reduce animations disables the effect.</string>
     <string name="lunaris_bar_app_icon">App icon</string>
@@ -265,8 +269,6 @@
     <string name="lunaris_bar_star">Star</string>
     <string name="lunaris_bar_start_timer">Start timer</string>
     <string name="lunaris_bar_status_bar_dynamic_island_alarms">Alarms</string>
-    <string name="lunaris_bar_status_bar_dynamic_island_alternative_animation">Original popup animation</string>
-    <string name="lunaris_bar_status_bar_dynamic_island_alternative_media">Original expanded music popup</string>
     <string name="lunaris_bar_status_bar_dynamic_island_alternative_flashlight">Original expanded flashlight popup</string>
     <string name="lunaris_bar_status_bar_dynamic_island_audio_recording">Audio recording</string>
     <string name="lunaris_bar_status_bar_dynamic_island_battery">Battery</string>
@@ -411,7 +413,7 @@
     <string name="lunaris_bar_appearance_idle">Idle appearance</string>
     <string name="lunaris_bar_appearance_description">Adjust the chip and expanded card. Screen profiles can save different placement for each display size.</string>
     <string name="lunaris_bar_colors_description">Choose colors for the compact chip and expanded card in light and dark themes.</string>
-    <string name="lunaris_bar_motion_description">Tune expansion speed and bounce, reduce motion, or choose an alternative animation.</string>
+    <string name="lunaris_bar_motion_description">Tune expansion speed and bounce, reduce motion, or choose an expansion style.</string>
     <string name="lunaris_bar_media_description">Customize artwork, music controls, and the compact player. Long press the artwork to show or hide the seek bar.</string>
     <string name="lunaris_bar_gestures_description">Choose actions for compact chip gestures. Swipe an expanded notification card to dismiss it; other expanded cards swipe between cards.</string>
     <string name="lunaris_bar_cards_description">Add and arrange shortcut, widget, clock, timer, and utility cards.</string>

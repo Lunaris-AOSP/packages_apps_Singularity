@@ -16,6 +16,10 @@
 
 package org.lunaris.settings.fragments.statusbar
 
+import com.android.internal.util.lunaris.LunarisBarSettings
+
+internal const val LUNARIS_BAR_ORIGINAL = -1
+
 internal data class LunarisBarOption(
     val key: String,
     val kind: String = "switch",
@@ -189,7 +193,9 @@ internal val lunarisBarMotionOptions =
         LunarisBarOption(
             "animation_style",
             "choice",
-            choices = listOf("fruit", "robot", "coloros"),
+            choices = listOf("original", "fruit", "robot", "coloros", "morph"),
+            values =
+                listOf(LUNARIS_BAR_ORIGINAL, 0, 1, 2, LunarisBarSettings.ANIMATION_STYLE_MORPH),
         ),
         LunarisBarOption("animation_speed", "slider", 100, 50, 200),
         LunarisBarOption(
@@ -210,8 +216,9 @@ internal val lunarisBarMediaOptions =
         LunarisBarOption(
             "media_background",
             "choice",
-            default = 2,
-            choices = listOf("none", "cover", "blurred_cover", "waves", "gradient"),
+            choices =
+                listOf("glass_glow", "none", "cover", "blurred_cover", "waves", "gradient"),
+            values = listOf(LUNARIS_BAR_ORIGINAL, 0, 1, 2, 3, 4),
         ),
         LunarisBarOption("artwork_shape", "choice", 4, choices = lunarisBarShapeNames),
         LunarisBarOption("media_button_shape", "choice", 2, choices = lunarisBarShapeNames),

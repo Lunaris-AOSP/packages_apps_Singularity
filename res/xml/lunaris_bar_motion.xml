@@ -57,16 +57,6 @@
         android:title="@string/lunaris_bar_alternative_versions">
 
         <SwitchPreferenceCompat
-            android:key="status_bar_dynamic_island_alternative_animation"
-            android:title="@string/lunaris_bar_status_bar_dynamic_island_alternative_animation"
-            android:persistent="false" />
-
-        <SwitchPreferenceCompat
-            android:key="status_bar_dynamic_island_alternative_media"
-            android:title="@string/lunaris_bar_status_bar_dynamic_island_alternative_media"
-            android:persistent="false" />
-
-        <SwitchPreferenceCompat
             android:key="status_bar_dynamic_island_alternative_flashlight"
             android:title="@string/lunaris_bar_status_bar_dynamic_island_alternative_flashlight"
             android:persistent="false" />

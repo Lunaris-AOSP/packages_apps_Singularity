@@ -47,8 +47,6 @@ class DynamicIslandSettings : LunarisBarPreferenceFragment() {
         val options = when (page) {
             "appearance" -> lunarisBarAppearanceOptions
             "motion" -> lunarisBarMotionOptions + listOf(
-                LunarisBarOption(LunarisBarSettings.ALTERNATIVE_ANIMATION, default = 1, system = true),
-                LunarisBarOption(LunarisBarSettings.ALTERNATIVE_MEDIA, default = 1, system = true),
                 LunarisBarOption(LunarisBarSettings.ALTERNATIVE_FLASHLIGHT, default = 1, system = true),
             )
             "media" -> lunarisBarMediaOptions
@@ -61,6 +59,10 @@ class DynamicIslandSettings : LunarisBarPreferenceFragment() {
             preference.isVisible = editor.available(option)
             bindOption(preference, option.copy(default = editor.defaultValue(option)), editor.read(option)) {
                 changed(editor.set(option, it))
+            }
+            if (option.key == "media_background") {
+                preference.isEnabled = !editor.isMorph
+                if (editor.isMorph) preference.setSummary(R.string.lunaris_bar_media_background_morph)
             }
         }
         when (page) {
@@ -114,7 +116,7 @@ class DynamicIslandSettings : LunarisBarPreferenceFragment() {
     private fun buildMediaColors() {
         val parent = colorGroup()
         val parts = buildList {
-            if (!editor.alternative(LunarisBarSettings.ALTERNATIVE_MEDIA)) add("media")
+            if (!editor.isGlassGlow) add("media")
             if (editor.config.enabled("media_mini", true) && editor.config.enabled("media_mini_custom", false)) {
                 add("media_mini_left")
                 add("media_mini_right")

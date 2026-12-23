@@ -41,7 +41,26 @@ internal class LunarisBarEditor(val context: Context) {
         if (option.system) LunarisBarSettings.systemDefaults()[option.key] ?: option.default
         else option.default
 
+    val isMorph: Boolean
+        get() =
+            config.animationStyle == LunarisBarSettings.ANIMATION_STYLE_MORPH &&
+                !config.isReducedMotion &&
+                !config.isStackedCompact
+
     fun read(option: LunarisBarOption): Int {
+        if (option.key == "animation_style") {
+            val style = config.animationStyle
+            val original =
+                style != LunarisBarSettings.ANIMATION_STYLE_MORPH &&
+                    alternative(LunarisBarSettings.ALTERNATIVE_ANIMATION)
+            return option.values.indexOf(if (original) LUNARIS_BAR_ORIGINAL else style)
+        }
+        if (option.key == "media_background") {
+            val original = alternative(LunarisBarSettings.ALTERNATIVE_MEDIA)
+            return option.values.indexOf(
+                if (original) LUNARIS_BAR_ORIGINAL else config.mediaBackground
+            )
+        }
         return if (option.system)
             Settings.System.getIntForUser(
                 context.contentResolver,
@@ -69,6 +88,9 @@ internal class LunarisBarEditor(val context: Context) {
 
     fun alternative(key: String): Boolean = read(LunarisBarOption(key, system = true)) != 0
 
+    val isGlassGlow: Boolean
+        get() = alternative(LunarisBarSettings.ALTERNATIVE_MEDIA) && !isMorph
+
     fun available(option: LunarisBarOption): Boolean {
         val key = option.key
         if (
@@ -77,7 +99,13 @@ internal class LunarisBarEditor(val context: Context) {
         ) return false
         if (
             alternative(LunarisBarSettings.ALTERNATIVE_ANIMATION) &&
-                key in listOf("animation_style", "animation_speed", "animation_bounce", "mini_fade")
+                !isMorph &&
+                key in listOf("animation_speed", "animation_bounce", "mini_fade")
+        )
+            return false
+        if (
+            isMorph &&
+                key in listOf("mini_fade", "artwork_shape", "media_button_shape", "player_icon")
         )
             return false
         if (
@@ -96,10 +124,9 @@ internal class LunarisBarEditor(val context: Context) {
         if (key in listOf("collapsed_opacity", "collapsed_border") && !config.isAlwaysVisible)
             return false
         if (
-            alternative(LunarisBarSettings.ALTERNATIVE_MEDIA) &&
+            isGlassGlow &&
                 key in
                     listOf(
-                        "media_background",
                         "artwork_shape",
                         "media_button_shape",
                         "player_icon",
@@ -134,6 +161,20 @@ internal class LunarisBarEditor(val context: Context) {
 
     fun set(option: LunarisBarOption, value: Int): Boolean {
         if (!isCurrentUser()) return false
+        if (option.key == "animation_style") {
+            val style = option.values[value]
+            if (!put(option.key to style.coerceAtLeast(0))) return false
+            if (style == LunarisBarSettings.ANIMATION_STYLE_MORPH) return true
+            return putAlternative(
+                LunarisBarSettings.ALTERNATIVE_ANIMATION, style == LUNARIS_BAR_ORIGINAL,
+            )
+        }
+        if (option.key == "media_background") {
+            val background = option.values[value]
+            val original = background == LUNARIS_BAR_ORIGINAL
+            return (original || put(option.key to background)) &&
+                putAlternative(LunarisBarSettings.ALTERNATIVE_MEDIA, original)
+        }
         if (option.system) {
             return Settings.System.putIntForUser(
                 context.contentResolver, option.key, value, userId,
@@ -147,6 +188,11 @@ internal class LunarisBarEditor(val context: Context) {
         }
         return put(option.key to stored)
     }
+
+    private fun putAlternative(key: String, enabled: Boolean): Boolean =
+        Settings.System.putIntForUser(
+            context.contentResolver, key, if (enabled) 1 else 0, userId,
+        ).also { reload() }
 
     fun put(vararg changes: Pair<String, Any>): Boolean {
         if (!isCurrentUser()) return false
