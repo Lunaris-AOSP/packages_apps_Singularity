@@ -37,6 +37,12 @@
     <string name="power_menu_title">Power menu</string>
     <string name="power_menu_summary">Power menu Settings</string>
     <string name="buttons_title">Buttons</string>
+    <string name="button_bezel_category">Button animations</string>
+    <string name="button_bezel_title">Animate the bezel</string>
+    <string name="button_bezel_summary">The screen edge moves inward when you press the power or volume buttons. Volume buttons follow the volume panel position in Sound.</string>
+    <string name="power_bezel_on_left_title">Power button on left</string>
+    <string name="power_bezel_vertical_position_title">Power button position</string>
+    <string name="power_bezel_vertical_position_summary">Lower values move the animation up. Higher values move it down.</string>
     <string name="buttons_summary">System button, volume buttons etc</string>
     <string name="miscellaneous_title">System</string>
     <string name="miscellaneous_summary">Some extra system settings</string>
