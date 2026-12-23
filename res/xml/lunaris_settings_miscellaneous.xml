@@ -164,6 +164,14 @@
             android:defaultValue="false"
             android:fragment="org.lunaris.settings.fragments.miscellaneous.PlayStoreDetachSettings" />
 
+        <!-- Motion cues -->
+        <org.lunaris.settings.preferences.SystemSettingPrimarySwitchPreference
+            android:key="motion_cues_enabled"
+            android:title="@string/motion_cues_title"
+            android:summary="@string/motion_cues_summary"
+            android:defaultValue="false"
+            android:fragment="org.lunaris.settings.fragments.miscellaneous.MotionCuesSettings" />
+
         <!-- Three fingers swipe action -->
         <ListPreference
             android:key="three_fingers_swipe"

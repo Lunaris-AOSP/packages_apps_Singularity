@@ -3257,4 +3257,23 @@
     <string name="file_dock_side_title">Dock position</string>
     <string name="file_dock_side_right">Right edge</string>
     <string name="file_dock_side_left">Left edge</string>
+
+    <!-- Motion cues -->
+    <string name="motion_cues_title">Motion cues</string>
+    <string name="motion_cues_summary">Show moving dots on the screen edges to help reduce motion sickness in vehicles</string>
+    <string name="motion_cues_enable">Use motion cues</string>
+    <string name="motion_cues_movement_category">Movement</string>
+    <string name="motion_cues_sensitivity_title">Sensitivity</string>
+    <string name="motion_cues_sensitivity_summary">How easily the dots react. Lower it if walking or hand shake moves them</string>
+    <string name="motion_cues_strength_title">Movement strength</string>
+    <string name="motion_cues_strength_summary">How far the dots move when the vehicle speeds up, brakes or turns</string>
+    <string name="motion_cues_appearance_category">Appearance</string>
+    <string name="motion_cues_density_title">Number of dots</string>
+    <string name="motion_cues_density_low">Fewer</string>
+    <string name="motion_cues_density_normal">Normal</string>
+    <string name="motion_cues_density_high">More</string>
+    <string name="motion_cues_size_title">Dot size</string>
+    <string name="motion_cues_opacity_title">Dot opacity</string>
+    <string name="motion_cues_color_title">Dot color</string>
+    <string name="motion_cues_footer">The dots follow the movement of the vehicle, so what you see on the screen matches what you feel. They stay on the left and right edges and don\'t block touches. They are hidden on the lock screen. Walking or shaking the phone can also move them. Do not use your phone while driving.</string>
 </resources>

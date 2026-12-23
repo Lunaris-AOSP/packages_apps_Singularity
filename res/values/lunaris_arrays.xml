@@ -2116,4 +2116,17 @@
         <item>0</item>
         <item>1</item>
     </string-array>
+
+    <!-- Motion cues -->
+    <string-array name="motion_cues_density_entries" translatable="false">
+        <item>@string/motion_cues_density_low</item>
+        <item>@string/motion_cues_density_normal</item>
+        <item>@string/motion_cues_density_high</item>
+    </string-array>
+
+    <string-array name="motion_cues_density_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
 </resources>
