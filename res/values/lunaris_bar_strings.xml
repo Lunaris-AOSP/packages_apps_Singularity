@@ -99,6 +99,7 @@
     <string name="lunaris_bar_delete">Delete</string>
     <string name="lunaris_bar_diamond">Diamond</string>
     <string name="lunaris_bar_disable_in_landscape">Disable in landscape</string>
+    <string name="lunaris_bar_dismiss">Dismiss until next event</string>
     <string name="lunaris_bar_edit">Edit</string>
     <string name="lunaris_bar_edit_card">Edit card</string>
     <string name="lunaris_bar_enabled">Enabled</string>

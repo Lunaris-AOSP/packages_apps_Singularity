@@ -232,7 +232,7 @@ class LunarisBarCardSettings : LunarisBarPreferenceFragment() {
     }
 
     private fun chooseToggleAction() {
-        val actions = lunarisBarGestureActions.filterNot { it in listOf("expand", "next_card", "previous_card", "open_app") }
+        val actions = lunarisBarGestureActions.filterNot { it in listOf("expand", "dismiss", "next_card", "previous_card", "open_app") }
         choose(label("toggle_action"), (actions + "choose_app").map(::label), actions.indexOf(card.text("toggle_action", "none"))) { index ->
             if (index == actions.size) chooseApp { label, action ->
                 card = card.with("toggle_action", action).with("toggle_label", label)

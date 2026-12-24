@@ -96,6 +96,7 @@ internal val lunarisBarGestureActions =
     listOf(
         "none",
         "expand",
+        "dismiss",
         "open_app",
         "next_card",
         "previous_card",
