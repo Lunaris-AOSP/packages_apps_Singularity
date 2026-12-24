@@ -2775,6 +2775,14 @@
     <!-- Essential Notifications -->
     <string name="essential_notifications">Essential notifications</string>
     <string name="essential_notifications_summary">Choose apps, people and keywords always shown in notifications</string>
+    <string name="essential_contacts">Essential contacts</string>
+    <string name="essential_contacts_description">Always prioritize notifications from selected people across messaging and calling apps</string>
+    <string name="essential_contacts_select">Select essential contacts</string>
+    <string name="essential_contacts_search">Search contacts</string>
+    <string name="essential_contacts_not_found">No contacts found</string>
+    <string name="essential_contacts_too_many">Too many contacts selected</string>
+    <string name="essential_contacts_include_groups">Include group chats</string>
+    <string name="essential_contacts_include_groups_summary">Also prioritize group messages sent by essential contacts</string>
     <string name="essential_rules_title">Smart rules</string>
     <string name="essential_rule_people">People</string>
     <string name="essential_rule_people_hint">Notifications from this sender in any app. Enter the name exactly as notifications show it.</string>

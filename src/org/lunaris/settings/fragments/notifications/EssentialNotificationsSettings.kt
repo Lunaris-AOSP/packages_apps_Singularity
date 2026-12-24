@@ -367,6 +367,10 @@ private fun EssentialNotificationsContent(context: Context) {
 
             Spacer(modifier = Modifier.height(16.dp))
 
+            EssentialContactsSection(context)
+
+            Spacer(modifier = Modifier.height(16.dp))
+
             EssentialRulesSection(context, allApps)
 
             Spacer(modifier = Modifier.height(180.dp))

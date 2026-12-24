@@ -257,12 +257,13 @@ private fun RuleText(title: String, summary: String, modifier: Modifier = Modifi
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun RuleCard(
+internal fun RuleCard(
     title: String,
     summary: String,
     labels: List<String>,
     onAdd: () -> Unit,
     onRemove: (Int) -> Unit,
+    leadingIcon: (@Composable (Int) -> Unit)? = null,
 ) {
     RuleSurface {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -283,6 +284,7 @@ private fun RuleCard(
                         label = {
                             Text(label, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         },
+                        leadingIcon = leadingIcon?.let { icon -> { icon(index) } },
                         trailingIcon = {
                             Icon(
                                 Icons.Rounded.Close,
@@ -298,15 +300,17 @@ private fun RuleCard(
 }
 
 @Composable
-private fun SwitchCard(
+internal fun SwitchCard(
     title: String,
     summary: String,
     checked: Boolean,
+    enabled: Boolean = true,
     onCheckedChange: (Boolean) -> Unit,
 ) {
     RuleSurface(
         modifier = Modifier.toggleable(
             value = checked,
+            enabled = enabled,
             role = Role.Switch,
             onValueChange = onCheckedChange,
         ),
@@ -314,7 +318,7 @@ private fun SwitchCard(
         Row(verticalAlignment = Alignment.CenterVertically) {
             RuleText(title, summary, Modifier.weight(1f))
             Spacer(modifier = Modifier.width(12.dp))
-            Switch(checked = checked, onCheckedChange = null)
+            Switch(checked = checked, onCheckedChange = null, enabled = enabled)
         }
     }
 }
