@@ -3289,11 +3289,14 @@
 
     <!-- File Dock -->
     <string name="file_dock_title">File Dock</string>
-    <string name="file_dock_enabled_title">File Dock</string>
-    <string name="file_dock_enabled_summary">Keep a tray on the screen edge for text, images and files. Drag things onto it, then drag them into any app later</string>
+    <string name="file_dock_summary">Keep a tray on the screen edge for text, images and files. Drag things onto it, then drag them into any app later</string>
     <string name="file_dock_side_title">Dock position</string>
     <string name="file_dock_side_right">Right edge</string>
     <string name="file_dock_side_left">Left edge</string>
+    <string name="file_dock_auto_dim_title">Auto dim handle</string>
+    <string name="file_dock_auto_dim_summary">Fade the edge handle when it\'s not in use</string>
+    <string name="file_dock_auto_dim_timeout_title">Dim after</string>
+    <string name="file_dock_auto_dim_opacity_title">Dimmed opacity</string>
 
     <!-- Motion cues -->
     <string name="motion_cues_title">Motion cues</string>
