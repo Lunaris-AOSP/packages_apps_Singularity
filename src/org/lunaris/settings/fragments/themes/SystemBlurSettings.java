@@ -36,11 +36,13 @@ import com.android.settingslib.widget.LayoutPreference;
 
 import org.lunaris.settings.preferences.CustomSeekBarPreference;
 import org.lunaris.settings.preferences.colorpicker.ColorPickerPreference;
+import org.lunaris.settings.utils.PinnedPreview;
 
 import java.util.Locale;
 
 @SearchIndexable
 public class SystemBlurSettings extends SettingsPreferenceFragment {
+    private static final String KEY_PREVIEW = "system_blur_preview";
     private static final String KEY_SYSTEM_BLUR_RADIUS = "system_blur_radius";
     private static final String STATE_LIGHT_BACKDROP = "system_blur_light_backdrop";
     private static final float MAX_SYSTEM_BLUR_RADIUS_DP = 34f;
@@ -119,8 +121,13 @@ public class SystemBlurSettings extends SettingsPreferenceFragment {
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+        View previewContainer =
+                PinnedPreview.pinPreview(this, KEY_PREVIEW, R.layout.system_blur_preview);
         super.onViewCreated(view, savedInstanceState);
-        final LayoutPreference previewContainer = findPreference("system_blur_preview");
+        if (previewContainer == null) {
+            final LayoutPreference preference = findPreference(KEY_PREVIEW);
+            previewContainer = preference.findViewById(R.id.system_blur_preview_container);
+        }
         mPreviewView = previewContainer.findViewById(R.id.system_blur_preview_view);
         mHeaderSummary = previewContainer.findViewById(R.id.system_blur_preview_header_summary);
         mValuesSummary = previewContainer.findViewById(R.id.system_blur_preview_values);

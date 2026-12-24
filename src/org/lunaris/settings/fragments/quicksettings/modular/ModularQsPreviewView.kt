@@ -86,6 +86,15 @@ class ModularQsPreviewView @JvmOverloads constructor(
             handler.post(reload)
         }
     }
+
+    /** Tallest the preview may get, in px; a taller one shrinks in proportion. 0 for no limit. */
+    var maxHeight = 0
+        set(value) {
+            if (field == value) return
+            field = value
+            requestLayout()
+        }
+
     private var observing = false
     private var state: State? = null
     private val painters = List(PAINTER_COUNT) { ModularQsRimPainter() }
@@ -273,10 +282,10 @@ class ModularQsPreviewView @JvmOverloads constructor(
             dp(s.topPadding) + dp(8)
 
     override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
-        val width = MeasureSpec.getSize(widthMeasureSpec)
+        val available = MeasureSpec.getSize(widthMeasureSpec)
         val s = state
         val screen = max(resources.displayMetrics.widthPixels, 1)
-        val k = width.toFloat() / screen
+        val k = available.toFloat() / screen
         val desired = if (s == null) {
             (360 * density * k).roundToInt()
         } else {
@@ -288,7 +297,12 @@ class ModularQsPreviewView @JvmOverloads constructor(
             val gap = d(s.gap.toFloat())
             (top + tile * 4 + gap * 3 + d(PANEL_INSET.toFloat())).roundToInt()
         }
-        setMeasuredDimension(width, resolveSize(desired, heightMeasureSpec))
+        if (maxHeight in 1 until desired) {
+            val width = (available.toFloat() * maxHeight / desired).roundToInt()
+            setMeasuredDimension(width, resolveSize(maxHeight, heightMeasureSpec))
+        } else {
+            setMeasuredDimension(available, resolveSize(desired, heightMeasureSpec))
+        }
     }
 
     override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {

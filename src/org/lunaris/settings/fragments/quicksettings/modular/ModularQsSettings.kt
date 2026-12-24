@@ -15,6 +15,7 @@ import android.os.Handler
 import android.os.Looper
 import android.os.UserHandle
 import android.provider.Settings
+import android.view.View
 import androidx.annotation.XmlRes
 import androidx.preference.EditTextPreference
 import androidx.preference.ListPreference
@@ -28,6 +29,7 @@ import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settingslib.search.SearchIndexable
 import org.lunaris.settings.preferences.SecureSettingListPreference
 import org.lunaris.settings.preferences.SecureSettingsStore
+import org.lunaris.settings.utils.pinPreview
 import org.lunaris.settings.fragments.quicksettings.modular.ModularQsKeys as Keys
 
 abstract class ModularQsPage(@param:XmlRes private val xml: Int) : SettingsPreferenceFragment() {
@@ -49,6 +51,14 @@ abstract class ModularQsPage(@param:XmlRes private val xml: Int) : SettingsPrefe
         onBeforeInflate()
         addPreferencesFromResource(xml)
         onPreferencesCreated()
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        pinPreview(PREVIEW_KEY, R.layout.modular_qs_preview)
+            ?.findViewById<ModularQsPreviewView>(R.id.modular_qs_preview_view)
+            ?.maxHeight =
+            (resources.displayMetrics.heightPixels * PINNED_PREVIEW_HEIGHT_FRACTION).toInt()
+        super.onViewCreated(view, savedInstanceState)
     }
 
     override fun onResume() {
@@ -87,6 +97,11 @@ abstract class ModularQsPage(@param:XmlRes private val xml: Int) : SettingsPrefe
     }
 
     override fun getMetricsCategory(): Int = MetricsEvent.LUNARIS
+
+    private companion object {
+        const val PREVIEW_KEY = "modular_qs_preview"
+        const val PINNED_PREVIEW_HEIGHT_FRACTION = 0.36f
+    }
 }
 
 class ModularQsSearchIndexProvider(@XmlRes xml: Int) : BaseSearchIndexProvider(xml) {
