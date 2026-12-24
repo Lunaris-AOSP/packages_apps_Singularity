@@ -26,6 +26,7 @@ import android.content.Context
 import android.database.ContentObserver
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.graphics.Color
 import android.graphics.Rect
 import android.graphics.drawable.BitmapDrawable
 import android.net.Uri
@@ -56,6 +57,8 @@ private const val SETTING_DEPTH_ENABLED = "depth_wallpaper_enabled"
 
 private const val DE_PHOTO_FILE = "wallpaper.jpg"
 private const val FILE_PREFIX = "DEPTH_WALLPAPER_SUBJECT"
+private const val SUBJECT_ALPHA_THRESHOLD = 128
+private const val MIN_SUBJECT_RATIO = 0.02f
 
 class WallpaperSubjectExtractorService : Service() {
 
@@ -211,7 +214,7 @@ class WallpaperSubjectExtractorService : Service() {
         try {
             val foreground = segmenter.segment(cropped)
             if (foreground == null) {
-                Log.w(TAG, "segment() returned null — no subject detected in wallpaper")
+                Log.e(TAG, "segment() returned null — segmentation failed")
                 return
             }
             if (gen != currentGeneration) {
@@ -219,31 +222,67 @@ class WallpaperSubjectExtractorService : Service() {
                 return
             }
 
-            val savedPath = saveForeground(foreground)
+            if (!hasSubject(foreground)) {
+                foreground.recycle()
+                Log.i(TAG, "No significant subject in wallpaper")
+                if (gen == currentGeneration && publishSubject("")) deleteSubjectsExcept(null)
+                return
+            }
+
+            val saved = saveForeground(foreground)
             foreground.recycle()
 
-            if (savedPath == null) {
+            if (saved == null) {
                 Log.e(TAG, "saveForeground() failed — check storage permissions and path")
                 return
             }
-            if (gen != currentGeneration) return
-
-            Settings.System.putStringForUser(
-                contentResolver,
-                SETTING_SUBJECT_URI,
-                savedPath,
-                UserHandle.USER_CURRENT,
-            )
+            if (gen != currentGeneration || !publishSubject(saved.absolutePath)) {
+                saved.delete()
+                return
+            }
+            deleteSubjectsExcept(saved)
         } finally {
             segmenter.release()
             if (!cropped.isRecycled) cropped.recycle()
         }
     }
 
-    private fun saveForeground(foreground: Bitmap): String? {
+    private fun hasSubject(foreground: Bitmap): Boolean {
+        val width = foreground.width
+        val height = foreground.height
+        val required = (width.toLong() * height * MIN_SUBJECT_RATIO).toLong().coerceAtLeast(1L)
+        val row = IntArray(width)
+        var count = 0L
+        for (y in 0 until height) {
+            foreground.getPixels(row, 0, width, 0, y, width, 1)
+            for (pixel in row) {
+                if (Color.alpha(pixel) >= SUBJECT_ALPHA_THRESHOLD) count++
+            }
+            if (count >= required) return true
+        }
+        return false
+    }
+
+    private fun publishSubject(path: String): Boolean =
+        Settings.System.putStringForUser(
+            contentResolver,
+            SETTING_SUBJECT_URI,
+            path,
+            UserHandle.USER_CURRENT,
+        )
+
+    private fun subjectDirectory() =
+        File(Environment.getExternalStorageDirectory(), "Lunaris-OS/depthwallpaper")
+
+    private fun deleteSubjectsExcept(keep: File?) {
+        subjectDirectory().listFiles { _, name ->
+            name.startsWith(FILE_PREFIX) && name.endsWith(".png") && name != keep?.name
+        }?.forEach { it.delete() }
+    }
+
+    private fun saveForeground(foreground: Bitmap): File? {
         return try {
-            val baseDir = Environment.getExternalStorageDirectory()
-            val dir = File(baseDir, "Lunaris-OS/depthwallpaper")
+            val dir = subjectDirectory()
 
             if (!dir.exists()) {
                 if (!dir.mkdirs()) {
@@ -252,21 +291,26 @@ class WallpaperSubjectExtractorService : Service() {
                 }
             }
 
-            dir.listFiles { _, name ->
-                name.startsWith(FILE_PREFIX) && name.endsWith(".png")
-            }?.forEach { it.delete() }
-
-            val stamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
+            val stamp = SimpleDateFormat("yyyyMMdd_HHmmss_SSS", Locale.US).format(Date())
             val file = File(dir, "${FILE_PREFIX}_${stamp}.png")
+            val temp = File(dir, ".${file.name}.tmp")
 
-            FileOutputStream(file).use { out ->
-                if (!foreground.compress(Bitmap.CompressFormat.PNG, 100, out)) {
-                    Log.e(TAG, "Bitmap.compress() returned false")
+            try {
+                FileOutputStream(temp).use { out ->
+                    if (!foreground.compress(Bitmap.CompressFormat.PNG, 100, out)) {
+                        Log.e(TAG, "Bitmap.compress() returned false")
+                        return null
+                    }
+                }
+                if (!temp.renameTo(file)) {
+                    Log.e(TAG, "Failed to move subject into place")
                     return null
                 }
+            } finally {
+                temp.delete()
             }
 
-            file.absolutePath
+            file
         } catch (e: Exception) {
             Log.e(TAG, "saveForeground exception", e)
             null
