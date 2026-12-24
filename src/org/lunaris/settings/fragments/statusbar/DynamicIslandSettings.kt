@@ -179,7 +179,7 @@ class DynamicIslandSettings : LunarisBarPreferenceFragment() {
         val features = listOf("charging", "unlock", "bluetooth", "hotspot", "vpn", "ringer", "call",
             "notification", "ongoing", "timer", "recording", "nowplaying", "alarm", "stopwatch",
             "screenrecord", "flashlight", "livescore", "privacy", "screenshare",
-            "weather", "weatheralert", "calendar", "steps")
+            "weather", "weatheralert", "calendar", "steps", "recentapps")
         val selected = requireNotNull(findPreference<ListPreference>("selected_feature"))
         selected.entries = features.map(::label).toTypedArray()
         selected.entryValues = features.toTypedArray()

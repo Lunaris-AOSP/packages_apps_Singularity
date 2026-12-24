@@ -285,6 +285,8 @@
     <string name="lunaris_bar_status_bar_dynamic_island_notifications">Notifications</string>
     <string name="lunaris_bar_status_bar_dynamic_island_now_playing">Now playing</string>
     <string name="lunaris_bar_status_bar_dynamic_island_ongoing_activities">Ongoing activities</string>
+    <string name="lunaris_bar_status_bar_dynamic_island_recent_apps">Recent apps</string>
+    <string name="lunaris_bar_status_bar_dynamic_island_recent_apps_summary">Switch between or close recently used apps</string>
     <string name="lunaris_bar_status_bar_dynamic_island_ringer">Ringer</string>
     <string name="lunaris_bar_status_bar_dynamic_island_screen_recording">Screen recording</string>
     <string name="lunaris_bar_status_bar_dynamic_island_stopwatch">Stopwatch</string>
@@ -368,6 +370,7 @@
     <string name="lunaris_bar_ongoing">Ongoing activities</string>
     <string name="lunaris_bar_recording">Audio recording</string>
     <string name="lunaris_bar_nowplaying">Now playing</string>
+    <string name="lunaris_bar_recentapps">Recent apps</string>
     <string name="lunaris_bar_weather">Weather</string>
     <string name="lunaris_bar_weatheralert">Weather alerts</string>
     <string name="lunaris_bar_calendar">Date and calendar</string>

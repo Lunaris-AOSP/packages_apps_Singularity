@@ -260,6 +260,7 @@ internal val lunarisBarFeatureKeys =
         "timer",
         "audio_recording",
         "now_playing",
+        "recent_apps",
         "weather",
         "weather_alerts",
         "calendar",
