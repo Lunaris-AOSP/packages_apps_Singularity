@@ -2774,7 +2774,23 @@
 
     <!-- Essential Notifications -->
     <string name="essential_notifications">Essential notifications</string>
-    <string name="essential_notifications_summary">Choose apps always shown in notifications</string>
+    <string name="essential_notifications_summary">Choose apps, people and keywords always shown in notifications</string>
+    <string name="essential_rules_title">Smart rules</string>
+    <string name="essential_rule_people">People</string>
+    <string name="essential_rule_people_hint">Notifications from this sender in any app. Enter the name exactly as notifications show it.</string>
+    <string name="essential_rule_keywords">Keywords</string>
+    <string name="essential_rule_keywords_hint">Notifications from any app containing this word or phrase</string>
+    <string name="essential_rule_excluded">Excluded keywords</string>
+    <string name="essential_rule_excluded_hint">Never essential when containing this word or phrase, even if another rule matches</string>
+    <string name="essential_rule_channels">App categories</string>
+    <string name="essential_rule_channels_hint">Only specific notification categories of an app</string>
+    <string name="essential_rule_priority">Priority conversations</string>
+    <string name="essential_rule_priority_hint">Include conversations you marked as priority</string>
+    <string name="essential_rule_skip_organized">Skip low priority notifications</string>
+    <string name="essential_rule_skip_organized_hint">Leave notifications sorted by notification organizer in their own bundle, even from selected apps</string>
+    <string name="essential_no_channels">This app has no notification categories yet</string>
+    <string name="essential_rule_done">Done</string>
+    <string name="essential_rule_back">Back</string>
     <string name="selected_apps_description">Selected apps will always appear in the notification shade</string>
     <string name="no_apps_selected">No apps selected</string>
     <string name="essential_apps_count">%d apps selected</string>
