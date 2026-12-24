@@ -291,6 +291,14 @@
     <string name="lunaris_bar_status_bar_dynamic_island_timer">Timer</string>
     <string name="lunaris_bar_status_bar_dynamic_island_unlock">Unlock</string>
     <string name="lunaris_bar_status_bar_dynamic_island_vpn">Vpn</string>
+    <string name="lunaris_bar_status_bar_dynamic_island_weather">Weather</string>
+    <string name="lunaris_bar_status_bar_dynamic_island_weather_summary">Current temperature and forecast. Needs the weather service to be enabled</string>
+    <string name="lunaris_bar_status_bar_dynamic_island_weather_alerts">Weather alerts</string>
+    <string name="lunaris_bar_status_bar_dynamic_island_weather_alerts_summary">Official warnings and notices such as rain soon. Needs the weather service to be enabled</string>
+    <string name="lunaris_bar_status_bar_dynamic_island_calendar">Date and calendar</string>
+    <string name="lunaris_bar_status_bar_dynamic_island_calendar_summary">Today\'s date and upcoming events</string>
+    <string name="lunaris_bar_status_bar_dynamic_island_steps">Steps</string>
+    <string name="lunaris_bar_status_bar_dynamic_island_steps_summary">Steps of the day, on devices with a step counter</string>
     <string name="lunaris_bar_status_bar_dynamic_island_width_scale">Chip width</string>
     <string name="lunaris_bar_status_bar_show_dynamic_island">Use Lunaris Bar</string>
     <string name="lunaris_bar_stopwatch">Stopwatch</string>
@@ -360,6 +368,10 @@
     <string name="lunaris_bar_ongoing">Ongoing activities</string>
     <string name="lunaris_bar_recording">Audio recording</string>
     <string name="lunaris_bar_nowplaying">Now playing</string>
+    <string name="lunaris_bar_weather">Weather</string>
+    <string name="lunaris_bar_weatheralert">Weather alerts</string>
+    <string name="lunaris_bar_calendar">Date and calendar</string>
+    <string name="lunaris_bar_steps">Steps</string>
     <string name="lunaris_bar_text">Text</string>
     <string name="lunaris_bar_progress">Progress</string>
     <string name="lunaris_bar_hide_value">Hide slider percentage</string>
