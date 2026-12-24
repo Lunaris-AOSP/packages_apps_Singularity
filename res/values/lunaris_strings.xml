@@ -2459,6 +2459,9 @@
     <string name="status_bar_icon_order_title">Status bar icon order</string>
     <string name="status_bar_icon_order_summary">Enable legacy status bar icon order</string>
 
+    <string name="launch_freezer_title">Launch freezer</string>
+    <string name="launch_freezer_summary">Briefly pause background apps while an app opens</string>
+
     <!-- Idle Manager -->
     <string name="idle_manager_title">Idle Manager</string>
     <string name="idle_manager_summary">Manage background processes and optimize battery life</string>

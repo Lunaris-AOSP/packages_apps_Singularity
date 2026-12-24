@@ -266,6 +266,12 @@
             android:summary="@string/screen_on_memory_reclaim_summary"
             android:defaultValue="false" />
 
+        <org.lunaris.settings.preferences.GlobalSettingSwitchPreference
+            android:key="launch_freezer_enabled"
+            android:title="@string/launch_freezer_title"
+            android:summary="@string/launch_freezer_summary"
+            android:defaultValue="false" />
+
         <!-- Pocket Judge -->
         <org.lunaris.settings.preferences.SystemSettingSwitchPreference
             android:key="pocket_judge"
