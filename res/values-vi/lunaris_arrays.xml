@@ -1,0 +1,604 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+     Copyright (C) 2016-2025 crDroid Android Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+--><resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- Adaptive playback timeout -->
+    <string-array name="adaptive_playback_timeout_entries">
+        <item>@string/adaptive_playback_timeout_none</item>
+        <item>@string/adaptive_playback_timeout_30_secs</item>
+        <item>@string/adaptive_playback_timeout_1_min</item>
+        <item>@string/adaptive_playback_timeout_2_min</item>
+        <item>@string/adaptive_playback_timeout_5_min</item>
+        <item>@string/adaptive_playback_timeout_10_min</item>
+    </string-array>
+
+    <string-array name="adaptive_playback_timeout_values">
+        <item>0</item>
+        <item>30000</item>
+        <item>60000</item>
+        <item>120000</item>
+        <item>300000</item>
+        <item>600000</item>
+    </string-array>
+
+    <!-- Status bar - Quick pulldown -->
+    <!-- Status bar - Smart pulldown-->
+    <!-- Status bar - Clock -->
+    <!-- Status bar chip styles-->
+    <!-- Status bar - Battery -->
+    <!-- Status bar - Battery Bar -->
+    <!-- QS battery style  -->
+    <!-- Network Traffic -->
+    <!-- Edge light -->
+    <!-- Hardware key rebinding -->
+    <!-- Volume key cursor control -->
+    <!-- SysUI Tuner: Labels for different types of navigation bar layouts [CHAR LIMIT=60] -->
+    <!-- Quick Settings brightness slider -->
+    <!-- Values for the notification light pulse spinners -->
+    <!-- Blink flashlight for incoming calls -->
+    <!-- Screen off animation -->
+    <!-- Face Unlock -->
+    <string-array name="face_unlock_method_entries">
+        <item>@string/face_unlock_method_default</item>
+        <item>@string/face_unlock_method_swipe</item>
+    </string-array>
+    <string-array name="face_unlock_method_values">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+    <!-- Custom timeout for Wifi/Bluetooth -->
+    <string-array name="custom_timeout_entries">
+        <item>@string/custom_timeout_summary_never</item>
+        <item>@string/custom_timeout_summary_15secs</item>
+        <item>@string/custom_timeout_summary_30secs</item>
+        <item>@string/custom_timeout_summary_1min</item>
+        <item>@string/custom_timeout_summary_2mins</item>
+        <item>@string/custom_timeout_summary_5mins</item>
+        <item>@string/custom_timeout_summary_10mins</item>
+        <item>@string/custom_timeout_summary_30mins</item>
+        <item>@string/custom_timeout_summary_1hour</item>
+        <item>@string/custom_timeout_summary_2hours</item>
+        <item>@string/custom_timeout_summary_4hours</item>
+        <item>@string/custom_timeout_summary_8hours</item>
+    </string-array>
+
+    <!-- Smart Pixels -->
+    <!-- QS Tiles animation style -->
+    <!-- Custom logo -->
+    <!-- Custom logo style -->
+    <!-- Statusbar logo color -->
+    <string-array name="quickswitch_launcher_entries">
+        <item>Lunaris Launcher</item>
+        <item>Pixel Launcher</item>
+    </string-array>
+
+    <!-- Vibration patterns -->
+    <!-- Apps list to hide from Hide developer status setting -->
+    <!-- App lock timeout -->
+    <!-- Monet theme styles  -->
+    <!-- Monet color sources  -->
+    <!-- Wallpaper Blur  -->
+    <string-array name="wallpaper_blur_entries">
+        <item>@string/disabled</item>
+        <item>@string/monet_engine_color_source_both</item>
+        <item>@string/monet_engine_color_source_lock</item>
+        <item>@string/monet_engine_color_source_home</item>
+    </string-array>
+
+    <!-- Wallpaper Effect  -->
+    <string-array name="wallpaper_effect_target_entries">
+        <item>@string/monet_engine_color_source_both</item>
+        <item>@string/monet_engine_color_source_lock</item>
+        <item>@string/monet_engine_color_source_home</item>
+    </string-array>
+
+    <string-array name="wallpaper_blur_filter_entries">
+        <item>@string/glass_blur</item>
+        <item>@string/frosted_blur</item>
+    </string-array>
+
+    <!-- Visual Effects -->
+    <string-array name="wallpaper_effect_entries">
+        <item>Không có</item>
+        <item>Làm mờ hạt</item>
+        <item>Quang sai màu</item>
+        <item>Tối góc</item>
+        <item>Điểm ảnh hóa</item>
+        <item>Độ bão hòa</item>
+        <item>Nâu đỏ (Sepia)</item>
+        <item>Làm nét</item>
+        <item>Thang độ xám</item>
+        <item>Âm bản</item>
+        <item>Làm mờ hướng tâm</item>
+        <item>Áp phích hóa</item>
+    </string-array>
+    
+    <!-- AOD Schedule -->
+    <!-- QS Header -->
+    <!-- Wi-Fi MAC address randomization -->
+    <string-array name="wifi_privacy_entries_ext">
+        <item>@string/wifi_per_connection_random_mac_addr</item>
+        <item>@string/wifi_per_network_random_mac_addr</item>
+        <item>@string/wifi_device_mac_addr</item>
+    </string-array>
+
+    <!-- Clipboard auto clear settings. The delay before the clipboard is cleared. These are shown in a list dialog. -->
+    <string-array name="clipboard_auto_clear_timeout_entries">
+        <item>@string/clipboard_auto_clear_timeout_disable_clipboard</item>
+        <item>@string/custom_timeout_summary_15secs</item>
+        <item>@string/custom_timeout_summary_30secs</item>
+        <item>@string/custom_timeout_summary_1min</item>
+        <item>@string/custom_timeout_summary_2mins</item>
+        <item>@string/custom_timeout_summary_5mins</item>
+        <item>@string/custom_timeout_summary_10mins</item>
+        <item>@string/custom_timeout_summary_30mins</item>
+        <item>@string/custom_timeout_summary_1hour_def</item>
+        <item>@string/custom_timeout_summary_2hours</item>
+        <item>@string/custom_timeout_summary_4hours</item>
+        <item>@string/custom_timeout_summary_8hours</item>
+        <item>@string/custom_timeout_summary_12hours</item>
+        <item>@string/custom_timeout_summary_24hours</item>
+        <item>@string/custom_timeout_summary_36hours</item>
+        <item>@string/custom_timeout_summary_48hours</item>
+        <item>@string/custom_timeout_summary_72hours</item>
+    </string-array>
+
+    <!-- Notification styles  -->
+    <string-array name="custom_style_entries">
+        <item>@string/default_value</item>
+        <item>@string/custom_style_cyberpunk</item>
+        <item>@string/custom_style_duoline</item>
+        <item>@string/custom_style_fluid</item>
+        <item>@string/custom_style_ios</item>
+        <item>@string/custom_style_layers</item>
+    </string-array>
+
+    <!-- QS Tiles Shape -->
+    <!--Brightness Slider Shape -->
+    <string-array name="font_mode_entries">
+        <item>Phông chữ có sẵn</item>
+        <item>Phông chữ tùy chỉnh từ bộ nhớ</item>
+        <item>Tải từ GitHub</item>
+    </string-array>
+    
+    <string-array name="font_mode_values">
+        <item>prebuilt</item>
+        <item>custom</item>
+        <item>github</item>
+    </string-array>
+
+    <!-- Media Art Filter Options -->
+    <string-array name="lockscreen_media_art_filter_entries">
+        <item>Không có</item>
+        <item>Làm mờ</item>
+        <item>Thang độ xám</item>
+        <item>Nâu đỏ (Sepia)</item>
+        <item>Tông màu tùy chỉnh</item>
+        <item>Đảo ngược màu</item>
+        <item>Thang độ xám + Làm mờ</item>
+        <item>Hiệu ứng điểm ảnh/khảm</item>
+        <item>@string/lockscreen_media_art_framed_album</item>
+    </string-array>
+    
+    <string-array name="lockscreen_media_art_filter_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+    </string-array>
+
+    <!-- Pulse music visualizer -->
+    <!-- UDFPS Icon Type -->
+    <string-array name="udfps_icon_type_entries">
+        <item>Biểu tượng có sẵn</item>
+        <item>Biểu tượng tùy chỉnh</item>
+    </string-array>
+
+    <string-array name="nowplaying_icon_style_entries">
+        <item>Đã tắt</item>
+        <item>Biểu tượng ứng dụng</item>
+        <item>Biểu tượng nốt nhạc</item>
+    </string-array>
+
+    <!-- Charging Animation Style Options -->
+    <string-array name="charging_animation_style_entries">
+        <item>Dòng bong bóng</item>
+        <item>Tia sáng Neon</item>
+        <item>Hiệu ứng chùm sáng</item>
+        <item>Hiệu ứng Plasma</item>
+        <item>Tia lửa lượng tử</item>
+        <item>Khuếch tán tinh vân</item>
+        <item>Ma trận kỹ thuật số</item>
+        <item>Dòng hình học</item>
+        <item>Dòng hình ảnh</item>
+        <item>Hình ảnh tuyến tính</item>
+    </string-array>
+
+    <string-array name="charging_image_flow_style_entries">
+        <item>Lá</item>
+        <item>Ánh sáng tròn</item>
+        <item>Tuyết</item>
+        <item>Ánh sáng</item>
+        <item>Vỏ sò</item>
+        <item>Hình khối</item>
+        <item>Bong bóng</item>
+	<item>Lá đỏ</item>
+	<item>Anh đào</item>
+    </string-array>
+
+    <string-array name="charging_image_flow_style_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+    </string-array>
+
+    <!-- Charging Animation Color Mode Options -->
+    <string-array name="charging_color_mode_entries">
+        <item>Xanh lá mặc định</item>
+        <item>Màu nhấn</item>
+        <item>Cầu vồng</item>
+    </string-array>
+
+    <!-- Ripple Shape Options -->
+    <string-array name="ripple_shape_entries">
+        <item>Hình tròn</item>
+        <item>Hộp bo tròn</item>
+        <item>Gợn sóng nước</item>
+    </string-array>
+
+    <string-array name="playback_speed_entries">
+        <item>0.25x (Rất chậm)</item>
+        <item>0.5x (Chậm)</item>
+        <item>0.75x (Hơi chậm)</item>
+        <item>1.0x (Bình thường)</item>
+        <item>1.25x (Hơi nhanh)</item>
+        <item>1.5x (Nhanh)</item>
+        <item>2.0x (Rất nhanh)</item>
+    </string-array>
+
+    <string-array name="volume_dialog_type_entries">
+        <item>Compose</item>
+        <item>Thiết kế lại</item>
+        <item>Mặc định</item>
+    </string-array>
+    <string-array name="compose_volume_style_entries">
+        <item>Axion</item>
+        <item>Lunaris</item>
+        <item>Moto</item>
+    </string-array>
+    <string-array name="cutout_progress_finish_style_entries">
+        <item>Nẩy nhẹ</item>
+        <item>Thác phân đoạn</item>
+        <item>Chớp tức thì</item>
+    </string-array>
+
+    <string-array name="cutout_progress_finish_style_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <string-array name="cutout_progress_easing_entries">
+        <item>Tuyến tính</item>
+        <item>Tăng tốc</item>
+        <item>Giảm tốc</item>
+        <item>Chậm đầu – cuối</item>
+    </string-array>
+
+    <string-array name="cutout_progress_easing_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <string-array name="cutout_progress_position_entries">
+        <item>Phải</item>
+        <item>Trái</item>
+        <item>Trên</item>
+        <item>Dưới</item>
+        <item>Trên phải</item>
+        <item>Trên trái</item>
+        <item>Dưới phải</item>
+        <item>Dưới trái</item>
+    </string-array>
+
+    <string-array name="cutout_progress_position_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+
+    <string-array name="cutout_progress_truncate_entries">
+        <item>Giữa</item>
+        <item>Đầu</item>
+        <item>Cuối</item>
+    </string-array>
+    
+    <string-array name="cutout_progress_truncate_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <string-array name="cutout_progress_ring_color_mode_entries">
+        <item>@string/cutout_progress_ring_color_mode_accent</item>
+        <item>@string/cutout_progress_ring_color_mode_rainbow</item>
+        <item>@string/cutout_progress_ring_color_mode_custom</item>
+    </string-array>
+
+    <string-array name="cutout_progress_ring_color_mode_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+     <string-array name="widget_entries">
+        <item>@string/status_bar_date_none</item>
+     	<item>@string/calculator</item>
+     	<item>@string/media</item>
+     	<item>@string/clock_timer</item>
+        <item>@string/torch</item>
+        <item>@string/weather</item>
+        <item>@string/wifi</item>
+        <item>@string/data</item>
+        <item>@string/ringer</item>
+        <item>@string/bt</item>
+        <item>@string/hotspot</item>
+        <item>@string/wallet</item>
+        <item>@string/qr_scanner</item>
+    </string-array>
+ 
+    <string-array name="widget_values">
+     	<item>none</item>
+     	<item>calculator</item>
+     	<item>media</item>
+     	<item>timer</item>
+        <item>torch</item>
+        <item>weather</item>
+        <item>wifi</item>
+        <item>data</item>
+        <item>ringer</item>
+        <item>bt</item>
+        <item>hotspot</item>
+        <item>wallet</item>
+        <item>qrscanner</item>
+    </string-array>
+ 
+    <!-- Lockscreen widget style  -->
+    <string-array name="lockscreen_widgets_style_entries">
+        <item>@string/lockscreen_widgets_style1</item>
+        <item>@string/lockscreen_widgets_style2</item>
+        <item>@string/lockscreen_widgets_style3</item>
+        <item>@string/lockscreen_widgets_style4</item>
+        <item>@string/lockscreen_widgets_style5</item>
+        <item>@string/lockscreen_widgets_style6</item>
+    </string-array>
+
+    <string-array name="ongoing_chip_color_mode_entries">
+        <item>@string/ongoing_chip_color_mode_accent</item>
+        <item>@string/ongoing_chip_color_mode_icon</item>
+        <item>@string/ongoing_chip_color_mode_album_art</item>
+    </string-array>
+
+    <string-array name="ongoing_chip_color_mode_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <string-array name="clock_chip_gradient_mask_text_entries">
+        <item>@string/clock_chip_gradient_mask_text_default</item>
+        <item>@string/clock_chip_gradient_mask_text_mask</item>
+    </string-array>
+
+    <string-array name="clock_chip_gradient_mask_text_values">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+    <!-- App Spoofing -->
+    <string-array name="perapp_spoof_profile_labels">
+        <item>Black Shark 4 (China)</item>
+        <item>Poco F5</item>
+        <item>Samsung Galaxy Z Fold 5</item>
+        <item>Honor Magic V2 RSR</item>
+        <item>Lenovo Legion Y700</item>
+        <item>Lenovo Legion Y700 (2023)</item>
+        <item>Xiaomi 11T Pro</item>
+        <item>Xiaomi 13</item>
+        <item>Xiaomi 13 Pro</item>
+        <item>Xiaomi 14 Pro</item>
+        <item>OnePlus 12</item>
+        <item>OnePlus 13</item>
+        <item>OnePlus 8 Pro 5G</item>
+        <item>Pixel XL</item>
+        <item>Pixel 10 Pro XL</item>
+        <item>REDMAGIC 9 Pro</item>
+        <item>RedMagic 10 Pro</item>
+        <item>Realme 15 Pro 5G</item>
+        <item>Realme 14</item>
+        <item>Realme P3 5G</item>
+        <item>ROG Phone 6D Ultimate</item>
+        <item>Asus ROG Phone 8 Pro</item>
+        <item>Asus ROG Phone 9 Pro</item>
+        <item>Samsung Galaxy S25 Ultra</item>
+        <item>Không có</item>
+    </string-array>
+
+    <!-- Custom clock style -->
+    <!-- Gradient customization -->
+    <!-- QS Panel style -->
+    <!-- Dynamic bar -->
+    <string-array name="emoji_style_entries">
+        <item>Mặc định</item>
+        <item>iOS</item>
+        <item>Samsung</item>
+        <item>SwiftUI</item>
+        <item>Facebook</item>
+    </string-array>
+
+    <string-array name="emoji_style_values">
+        <item>android</item>
+        <item>ios</item>
+        <item>samsung</item>
+        <item>swiftui</item>
+        <item>facebook</item>
+    </string-array>
+
+    <!-- Apps excluded from the Tensor targets picker -->
+    <!-- Apps pre-selected in the Tensor targets picker -->
+    <!-- Carrier name on lockscreen/statusbar -->
+    <string-array name="status_bar_carrier_display_entries">
+        <item>@string/never</item>
+        <item>@string/carrier_show_lockscreen_only</item>
+        <item>@string/carrier_show_statusbar_only</item>
+        <item>@string/carrier_show_both</item>
+    </string-array>
+ 
+    <!-- AOD Peek -->
+    <string-array name="doze_peek_duration_entries">
+        <item>5 giây</item>
+        <item>7 giây</item>
+        <item>10 giây</item>
+    </string-array>
+
+    <!-- nowplaying color -->
+    <string-array name="dynamic_bar_chip_style_entries">
+        <item>Viên thuốc</item>
+        <item>Hình tròn</item>
+    </string-array>
+    <string-array name="dynamic_bar_chip_style_values">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+    <!-- System Animation styles  -->
+    <string-array name="system_animation_styles_entries">
+        <item>@string/color_default</item>
+        <item>@string/pie_system_animation_style</item>
+        <item>@string/scale_system_animation_style</item>
+        <item>@string/slide_system_animation_style</item>
+        <item>@string/md3_system_animation_style</item>
+    </string-array>
+
+    <!-- QS Header clock styles  -->
+    <string-array name="qs_header_clock_style_entries">
+        <item>@string/default_value</item>
+        <item>@string/qs_header_style1</item>
+        <item>@string/qs_header_style2</item>
+        <item>@string/qs_header_style3</item>
+        <item>@string/qs_header_style4</item>
+    </string-array>
+
+    <string-array name="dynamic_island_popup_color_mode_entries">
+        <item>@string/dynamic_island_popup_color_mode_entry_default</item>
+        <item>@string/dynamic_island_popup_color_mode_entry_blur</item>
+        <item>@string/dynamic_island_popup_color_mode_entry_solid_black</item>
+    </string-array>
+
+    <string-array name="qs_widget_slider_corner_entries">
+        <item>@string/qs_widget_slider_corner_default</item>
+        <item>@string/qs_widget_slider_corner_rounded</item>
+        <item>@string/qs_widget_slider_corner_thumb</item>
+    </string-array>
+
+    <string-array name="power_menu_compose_style_entries">
+        <item>@string/power_menu_compose_style_legacy</item>
+        <item>@string/power_menu_compose_style_grid</item>
+        <item>@string/power_menu_compose_style_slider</item>
+    </string-array>
+
+    <string-array name="power_menu_compose_style_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <string-array name="lockscreen_unlock_animation_entries">
+        <item>Mặc định</item>
+        <item>Nước</item>
+        <item>Màu nước</item>
+        <item>@string/lockscreen_unlock_animation_glow</item>
+        <item>@string/lockscreen_unlock_animation_rainbow_glow</item>
+    </string-array>
+
+    <string-array name="package_installer_style_entries">
+        <item>@string/package_installer_style_aosp</item>
+        <item>@string/package_installer_style_compose_dialog</item>
+        <item>@string/package_installer_style_compose_bottom_sheet</item>
+    </string-array>
+
+    <string-array name="pif_spoof_vending_finger_entries">
+        <item>@string/pif_vending_finger_disabled</item>
+        <item>@string/pif_vending_finger_same</item>
+    </string-array>
+    
+    <string-array name="pif_spoof_vending_finger_values">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+    <string-array name="media_seekbar_style_entries">
+        <item>@string/media_seekbar_style_default</item>
+        <item>@string/media_seekbar_style_waveform</item>
+        <item>@string/media_seekbar_style_glowing</item>
+        <item>@string/media_seekbar_style_gradient_wave</item>
+        <item>@string/media_seekbar_style_cos</item>
+        <item>@string/media_seekbar_style_comet_trail</item>
+    </string-array>
+
+    <string-array name="network_speed_position_entries">
+        <item>@string/network_speed_position_left</item>
+        <item>@string/network_speed_position_right</item>
+    </string-array>
+    <string-array name="network_speed_layout_entries">
+        <item>@string/network_speed_layout_single</item>
+        <item>@string/network_speed_layout_dual</item>
+    </string-array>
+    <!-- System blur -->
+    <string-array name="system_blur_tint_modes">
+        <item>Màu nhấn</item>
+        <item>Màu phụ</item>
+        <item>Màu tùy chỉnh</item>
+    </string-array>
+    <string-array name="system_blur_tint_mode_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="system_blur_rim_styles">
+        <item>Mờ cổ điển</item>
+        <item>Kính định hướng</item>
+    </string-array>
+    </resources>
