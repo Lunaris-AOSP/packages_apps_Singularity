@@ -105,6 +105,8 @@
     <string name="lunaris_bar_enabled">Enabled</string>
     <string name="lunaris_bar_equalizer">Animate the equalizer</string>
     <string name="lunaris_bar_expand">Expand</string>
+    <string name="lunaris_bar_expanded_depth">Depth effect</string>
+    <string name="lunaris_bar_expanded_depth_description">Casts a soft shadow behind expanded cards so they float above the background.</string>
     <string name="lunaris_bar_expanded_mode">Expansion placement</string>
     <string name="lunaris_bar_expanded_width">Expanded width</string>
     <string name="lunaris_bar_expressive">Expressive</string>
