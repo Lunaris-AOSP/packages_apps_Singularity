@@ -90,6 +90,17 @@
         settings:units="%" />
 
     <org.lunaris.settings.preferences.SystemSettingSeekBarPreference
+        android:key="nowplaying_horizontal_position"
+        android:title="@string/nowplaying_horizontal_position_title"
+        android:summary="@string/nowplaying_horizontal_position_summary"
+        android:dependency="nowplaying_enabled"
+        android:max="100"
+        android:min="0"
+        android:defaultValue="50"
+        settings:interval="1"
+        settings:units="%" />
+
+    <org.lunaris.settings.preferences.SystemSettingSeekBarPreference
         android:key="nowplaying_track_text_size"
         android:title="@string/nowplaying_track_text_size_title"
         android:summary="@string/nowplaying_track_text_size_summary"
