@@ -95,6 +95,13 @@ class ModularQsPreviewView @JvmOverloads constructor(
             requestLayout()
         }
 
+    var landscapeSpacing = false
+        set(value) {
+            if (field == value) return
+            field = value
+            if (observing) load()
+        }
+
     private var observing = false
     private var state: State? = null
     private val painters = List(PAINTER_COUNT) { ModularQsRimPainter() }
@@ -221,16 +228,13 @@ class ModularQsPreviewView @JvmOverloads constructor(
             activeSliderOnly = Keys.secureBool(resolver, Keys.GRADIENT_SLIDER_ONLY, false),
             tileBg = tileBg,
             rim = rim,
-            gap = Keys.secureInt(resolver, Keys.TILE_GAP, Keys.DEFAULT_TILE_GAP).coerceIn(8, 28),
-            sidePadding = Keys.secureInt(
-                resolver, Keys.SIDE_PADDING, Keys.DEFAULT_SIDE_PADDING
-            ).coerceIn(8, 40),
-            topPadding = Keys.secureInt(
-                resolver, Keys.TOP_PADDING, Keys.DEFAULT_TOP_PADDING
-            ).coerceIn(0, 32),
-            headerOffset = Keys.secureInt(
-                resolver, Keys.HEADER_TOP_OFFSET, Keys.DEFAULT_HEADER_TOP_OFFSET
-            ).coerceIn(-64, 64),
+            gap = Keys.Spacing.TILE_GAP.read(resolver, landscapeSpacing).coerceIn(8, 28),
+            sidePadding =
+                Keys.Spacing.SIDE_PADDING.read(resolver, landscapeSpacing).coerceIn(8, 40),
+            topPadding =
+                Keys.Spacing.TOP_PADDING.read(resolver, landscapeSpacing).coerceIn(0, 32),
+            headerOffset =
+                Keys.Spacing.HEADER_TOP_OFFSET.read(resolver, landscapeSpacing).coerceIn(-64, 64),
             sliderStyle = Keys.secureInt(
                 resolver,
                 Keys.Layout.QS.brightnessStyleKey,

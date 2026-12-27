@@ -145,6 +145,7 @@
     <string name="modular_qs_left">Quick Settings on the left</string>
     <string name="modular_qs_left_summary">Swipe from the left edge to open Quick Settings when split panels are enabled</string>
 
+    <string name="modular_qs_spacing_portrait">Portrait</string>
     <string name="modular_qs_tile_gap">Tile gap</string>
     <string name="modular_qs_tile_gap_summary">Space between tiles and controls</string>
     <string name="modular_qs_side_padding">Side padding</string>
@@ -155,7 +156,7 @@
     <string name="modular_qs_top_padding_summary">Space below the clock and status icons</string>
 
     <string name="modular_qs_independent_landscape">Independent landscape layout</string>
-    <string name="modular_qs_independent_landscape_summary">Arrange landscape separately from portrait in every style, including Split Quick Settings. When off, landscape follows the Full QS layout.</string>
+    <string name="modular_qs_independent_landscape_summary">Arrange landscape separately from portrait in every style, including Split Quick Settings, with its own spacing. When off, landscape follows the Full QS layout and portrait spacing.</string>
     <string name="modular_qs_layout_hint">Tile order and sizes are arranged in the Quick Settings editor. Column counts are limited by screen width.</string>
     <string name="modular_qs_layout_top">Top QS</string>
     <string name="modular_qs_layout_full">Full QS</string>

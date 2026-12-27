@@ -92,6 +92,32 @@ object ModularQsKeys {
     const val SLIDER_STYLE_PILL_FLAT = 3
     const val SLIDER_STYLE_ROUNDED_FLAT = 4
 
+    enum class Spacing(val key: String, val landscapeKey: String, val default: Int) {
+        TILE_GAP(ModularQsKeys.TILE_GAP, "ax_qs_landscape_tile_gap", DEFAULT_TILE_GAP),
+        SIDE_PADDING(
+            ModularQsKeys.SIDE_PADDING, "ax_qs_landscape_side_padding", DEFAULT_SIDE_PADDING
+        ),
+        TOP_PADDING(ModularQsKeys.TOP_PADDING, "ax_qs_landscape_top_padding", DEFAULT_TOP_PADDING),
+        HEADER_TOP_OFFSET(
+            ModularQsKeys.HEADER_TOP_OFFSET,
+            "ax_qs_landscape_header_top_offset",
+            DEFAULT_HEADER_TOP_OFFSET,
+        );
+
+        fun read(resolver: ContentResolver, landscape: Boolean): Int {
+            val portrait = secureInt(resolver, key, default)
+            return if (landscape) secureInt(resolver, landscapeKey, portrait) else portrait
+        }
+
+        fun pinLandscape(resolver: ContentResolver) {
+            if (isLandscapeIndependent(resolver) &&
+                secureOptionalInt(resolver, landscapeKey) == null
+            ) {
+                putSecureInt(resolver, landscapeKey, read(resolver, landscape = false))
+            }
+        }
+    }
+
     enum class Layout(val prefix: String, val labelsKey: String?) {
         QQS("ax_qqs", null),
         QS("ax_qs", "ax_qs_show_tile_labels"),
@@ -126,13 +152,14 @@ object ModularQsKeys {
             QUICK_PANEL_ON_LEFT, INDEPENDENT_LANDSCAPE_LAYOUT, TILE_GAP, SIDE_PADDING,
             TOP_PADDING, HEADER_TOP_OFFSET, SYSTEM_SPLIT_SHADE, SYSTEM_DATA_USAGE,
             SYSTEM_DUAL_TARGET, SYSTEM_MIST_ENABLED, SYSTEM_QS_BLUR,
-        ) + RimOption.entries.map { it.key } + Layout.entries.flatMap { layout ->
-            listOfNotNull(
-                layout.controlColumnsKey, layout.tileColumnsKey, layout.tileRowsKey,
-                layout.brightnessStyleKey, layout.volumeStyleKey, layout.flashlightStyleKey,
-                layout.labelsKey,
-            )
-        }
+        ) + Spacing.entries.map { it.landscapeKey } + RimOption.entries.map { it.key } +
+            Layout.entries.flatMap { layout ->
+                listOfNotNull(
+                    layout.controlColumnsKey, layout.tileColumnsKey, layout.tileRowsKey,
+                    layout.brightnessStyleKey, layout.volumeStyleKey, layout.flashlightStyleKey,
+                    layout.labelsKey,
+                )
+            }
     }
 
     fun isObserved(uri: Uri?): Boolean = uri?.lastPathSegment?.let(observedKeys::contains) ?: true
@@ -165,6 +192,9 @@ object ModularQsKeys {
 
     fun isSeparate(resolver: ContentResolver): Boolean =
         systemInt(resolver, SYSTEM_SPLIT_SHADE, 0) == 1
+
+    fun isLandscapeIndependent(resolver: ContentResolver): Boolean =
+        secureBool(resolver, INDEPENDENT_LANDSCAPE_LAYOUT, true)
 
     fun tileStrokeStyle(resolver: ContentResolver, key: String): Boolean =
         secureInt(resolver, key, secureInt(resolver, LEGACY_STROKE_STYLE, 0)) != 0
