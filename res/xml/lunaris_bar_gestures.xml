@@ -6,39 +6,58 @@
     xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
     android:title="@string/lunaris_bar_gestures">
 
-    <Preference
-        android:key="gesture_tap"
-        android:title="@string/lunaris_bar_gesture_tap"
-        android:persistent="false" />
+    <PreferenceCategory
+        android:key="gestures_expanded"
+        android:title="@string/lunaris_bar_appearance_expanded">
 
-    <Preference
-        android:key="gesture_double_tap"
-        android:title="@string/lunaris_bar_gesture_double_tap"
-        android:persistent="false" />
+        <SwitchPreferenceCompat
+            android:key="expanded_swipe_dismiss"
+            android:title="@string/lunaris_bar_expanded_swipe_dismiss"
+            android:summaryOn="@string/lunaris_bar_expanded_swipe_dismiss_on"
+            android:summaryOff="@string/lunaris_bar_expanded_swipe_dismiss_off"
+            android:persistent="false" />
 
-    <Preference
-        android:key="gesture_long_press"
-        android:title="@string/lunaris_bar_gesture_long_press"
-        android:persistent="false" />
+    </PreferenceCategory>
 
-    <Preference
-        android:key="gesture_swipe_left"
-        android:title="@string/lunaris_bar_gesture_swipe_left"
-        android:persistent="false" />
+    <PreferenceCategory
+        android:key="gestures_chip"
+        android:title="@string/lunaris_bar_appearance_chip">
 
-    <Preference
-        android:key="gesture_swipe_right"
-        android:title="@string/lunaris_bar_gesture_swipe_right"
-        android:persistent="false" />
+        <Preference
+            android:key="gesture_tap"
+            android:title="@string/lunaris_bar_gesture_tap"
+            android:persistent="false" />
 
-    <Preference
-        android:key="gesture_swipe_up"
-        android:title="@string/lunaris_bar_gesture_swipe_up"
-        android:persistent="false" />
+        <Preference
+            android:key="gesture_double_tap"
+            android:title="@string/lunaris_bar_gesture_double_tap"
+            android:persistent="false" />
 
-    <Preference
-        android:key="gesture_swipe_down"
-        android:title="@string/lunaris_bar_gesture_swipe_down"
-        android:persistent="false" />
+        <Preference
+            android:key="gesture_long_press"
+            android:title="@string/lunaris_bar_gesture_long_press"
+            android:persistent="false" />
+
+        <Preference
+            android:key="gesture_swipe_left"
+            android:title="@string/lunaris_bar_gesture_swipe_left"
+            android:persistent="false" />
+
+        <Preference
+            android:key="gesture_swipe_right"
+            android:title="@string/lunaris_bar_gesture_swipe_right"
+            android:persistent="false" />
+
+        <Preference
+            android:key="gesture_swipe_up"
+            android:title="@string/lunaris_bar_gesture_swipe_up"
+            android:persistent="false" />
+
+        <Preference
+            android:key="gesture_swipe_down"
+            android:title="@string/lunaris_bar_gesture_swipe_down"
+            android:persistent="false" />
+
+    </PreferenceCategory>
 
 </PreferenceScreen>

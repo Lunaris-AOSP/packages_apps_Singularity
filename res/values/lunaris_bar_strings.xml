@@ -108,6 +108,9 @@
     <string name="lunaris_bar_expand_stacked">Open stacked mode</string>
     <string name="lunaris_bar_expanded_depth">Depth effect</string>
     <string name="lunaris_bar_expanded_depth_description">Casts a soft shadow behind expanded cards so they float above the background.</string>
+    <string name="lunaris_bar_expanded_swipe_dismiss">Swipe expanded card to dismiss</string>
+    <string name="lunaris_bar_expanded_swipe_dismiss_on">Swipe an expanded card sideways to dismiss its chip. Flashlight, recording, and active calls stay active.</string>
+    <string name="lunaris_bar_expanded_swipe_dismiss_off">Swipe an expanded card sideways to switch between active cards.</string>
     <string name="lunaris_bar_expanded_mode">Expansion placement</string>
     <string name="lunaris_bar_expanded_width">Expanded width</string>
     <string name="lunaris_bar_expressive">Expressive</string>
@@ -434,7 +437,7 @@
     <string name="lunaris_bar_colors_description">Choose colors for the compact chip and expanded card in light and dark themes.</string>
     <string name="lunaris_bar_motion_description">Tune expansion speed and bounce, reduce motion, or choose an expansion style.</string>
     <string name="lunaris_bar_media_description">Customize artwork, music controls, and the compact player. Long press the artwork to show or hide the seek bar.</string>
-    <string name="lunaris_bar_gestures_description">Choose actions for compact chip gestures. Swipe an expanded notification card to dismiss it; other expanded cards swipe between cards.</string>
+    <string name="lunaris_bar_gestures_description">Choose actions for compact chip gestures and whether swiping an expanded card switches cards or dismisses the event.</string>
     <string name="lunaris_bar_cards_description">Add and arrange shortcut, widget, clock, timer, and utility cards.</string>
     <string name="lunaris_bar_features_description">Choose which activities appear and customize their card appearance.</string>
     <string name="lunaris_bar_screen_profile_description">Overrides placement, size, and corners for this screen size. Changes here update the active profile.</string>

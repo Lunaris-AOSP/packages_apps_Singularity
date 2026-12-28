@@ -92,6 +92,11 @@ internal val lunarisBarShapeNames =
         "heart",
     )
 
+internal val lunarisBarGestureOptions =
+    listOf(
+        LunarisBarOption("expanded_swipe_dismiss"),
+    )
+
 internal val lunarisBarGestureActions =
     listOf(
         "none",

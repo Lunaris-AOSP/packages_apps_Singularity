@@ -50,6 +50,7 @@ class DynamicIslandSettings : LunarisBarPreferenceFragment() {
                 LunarisBarOption(LunarisBarSettings.ALTERNATIVE_FLASHLIGHT, default = 1, system = true),
             )
             "media" -> lunarisBarMediaOptions
+            "gestures" -> lunarisBarGestureOptions
             "features" -> lunarisBarFeatureOptions
             "main" -> listOf(LunarisBarOption("status_bar_show_dynamic_island", system = true))
             else -> emptyList()
