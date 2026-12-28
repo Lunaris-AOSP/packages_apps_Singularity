@@ -301,7 +301,7 @@ class ModularQsRimSettings : ModularQsPage(R.xml.modular_qs_rim) {
         visible(LIGHT_CATEGORY, shown)
         visible(COLOR_CATEGORY, shown)
         val mode = rim[RimOption.COLOR_MODE]
-        visible(RimOption.DIRECTION.key, rim[RimOption.SPREAD] < 360)
+        enabled(RimOption.DIRECTION.key, rim[RimOption.SPREAD] < 360)
         visible(RimOption.END_COLOR.key, mode != RimOption.SOLID)
         visible(RimOption.GRADIENT_DIRECTION.key, mode != RimOption.SOLID)
         visible(RimOption.GRADIENT_MIDPOINT.key, mode != RimOption.SOLID)

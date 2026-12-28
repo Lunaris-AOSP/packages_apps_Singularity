@@ -17,6 +17,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemProperties;
 import android.provider.Settings;
+import android.text.TextUtils;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
@@ -88,6 +89,7 @@ public class SystemBlurSettings extends SettingsPreferenceFragment {
     private AlertDialog mValuesDialog;
     private boolean mLightBackdrop;
     private boolean mObserving;
+    private int mLastRimStyle = -1;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -224,6 +226,8 @@ public class SystemBlurSettings extends SettingsPreferenceFragment {
     }
 
     private void updateRimStyleVisibility(int style) {
+        if (mLastRimStyle == style) return;
+        mLastRimStyle = style;
         final boolean directional = style == AxBlurCustomization.RIM_STYLE_DIRECTIONAL_GLASS;
         final boolean liquid = style == AxBlurCustomization.RIM_STYLE_LIQUID_GLASS;
         final boolean classic = !directional && !liquid;
@@ -262,8 +266,15 @@ public class SystemBlurSettings extends SettingsPreferenceFragment {
         updateRimStyleVisibility(Settings.Global.getInt(context.getContentResolver(),
                 AxBlurCustomization.RIM_STYLE, AxBlurCustomization.DEFAULT_RIM_STYLE));
         mPreviewView.setPreviewState(state, effectiveRadiusPx);
-        mHeaderSummary.setText(buildHeaderSummary(context, state, effectiveRadiusPx, blurDisabled));
-        mValuesSummary.setText(buildRimValuesSummary(state));
+        setTextIfChanged(mHeaderSummary,
+                buildHeaderSummary(context, state, effectiveRadiusPx, blurDisabled));
+        setTextIfChanged(mValuesSummary, buildRimValuesSummary(state));
+    }
+
+    private static void setTextIfChanged(TextView view, CharSequence text) {
+        if (!TextUtils.equals(view.getText(), text)) {
+            view.setText(text);
+        }
     }
 
     private boolean isGlobalWindowBlurDisabled(Context context) {
