@@ -3285,12 +3285,12 @@
 
     <!-- Multi Audio -->
     <string name="separate_app_sound_title">Multi Audio</string>
-    <string name="separate_app_sound_summary">Game sound in your earbuds, music on the phone speaker</string>
+    <string name="separate_app_sound_summary">Game sound in your headphones, music on the phone speaker</string>
     <string name="separate_app_sound_enable">Use Multi Audio</string>
     <string name="separate_app_sound_games_only_title">Only while gaming</string>
     <string name="separate_app_sound_games_only_summary">Turn on when a game starts and off when you leave it</string>
     <string name="separate_app_sound_apps">Apps that play on the speaker</string>
-    <string name="separate_app_sound_footer">While Bluetooth audio is connected, the selected apps play on the phone speaker and all other apps keep playing on the Bluetooth device. Both can play at the same time.</string>
+    <string name="separate_app_sound_footer">While a Bluetooth or wired audio device is connected, the selected apps play on the phone speaker and all other apps keep playing on the connected device. Both can play at the same time.</string>
 
     <!-- File Dock -->
     <string name="file_dock_title">File Dock</string>
