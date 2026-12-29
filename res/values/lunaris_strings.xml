@@ -1573,6 +1573,12 @@
     <string name="status_bar_tint_icons_title">Tint status bar icons</string>
     <string name="status_bar_tint_icons_summary">Tint status bar icons with system accent color</string>
 
+    <string name="status_bar_duo_icons_title">iOS Duo status icon</string>
+    <string name="status_bar_duo_icons_summary">Combine battery, mobile signal and Wi\u2011Fi into a single icon</string>
+    <string name="status_bar_duo_style_title">Duo icon style</string>
+    <string name="status_bar_duo_style_ring">Ring</string>
+    <string name="status_bar_duo_style_pill">Pill</string>
+
     <!-- Netflix Spoof -->
     <string name="netflix_spoof_title">Netflix spoof</string>
     <string name="netflix_spoof_summary">Spoof your device as different model for Netflix</string>
