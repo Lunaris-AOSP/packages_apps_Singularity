@@ -232,6 +232,12 @@
             android:summary="@string/notification_bubble_apps_summary"
             android:defaultValue="false" />
 
+        <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+            android:key="disable_usb_mode_picker"
+            android:title="@string/disable_usb_mode_picker_title"
+            android:summary="@string/disable_usb_mode_picker_summary"
+            android:defaultValue="false" />
+
         <!-- Gaming mode -->
         <Preference
             android:key="gaming_mode"

@@ -2557,6 +2557,9 @@
     <string name="disable_flash_sms_title">Disable Flash SMS</string>
     <string name="disable_flash_sms_summary">Converts full-screen flash messages into standard text SMS.</string>
 
+    <string name="disable_usb_mode_picker_title">Disable USB popup</string>
+    <string name="disable_usb_mode_picker_summary">Don\'t show the USB mode selection sheet when a USB cable is connected</string>
+
     <!-- Custom clock style -->
     <string name="lockscreen_custom_clock_style_title">Custom clock style</string>
     <string name="lockscreen_custom_clock_style_summary">Configure lock screen clock styles</string>
