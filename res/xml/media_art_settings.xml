@@ -24,6 +24,12 @@
         android:key="ls_media_art_enabled"
         android:title="@string/enable" />
 
+    <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+        android:key="ls_media_art_fullscreen_player"
+        android:title="@string/ls_media_art_fullscreen_player_title"
+        android:summary="@string/ls_media_art_fullscreen_player_summary"
+        android:defaultValue="false" />
+
     <!-- AOD Toggle -->
     <org.lunaris.settings.preferences.SystemSettingSwitchPreference
         android:key="ls_media_art_aod_enabled"

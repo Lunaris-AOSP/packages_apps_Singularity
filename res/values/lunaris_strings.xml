@@ -1845,6 +1845,8 @@
     <!-- Media art -->
     <string name="ls_media_art_title">Media cover art</string>
     <string name="ls_media_art_summary">Display media cover art when available</string>
+    <string name="ls_media_art_fullscreen_player_title">Expanded media player</string>
+    <string name="ls_media_art_fullscreen_player_summary">Tap the media card on the lock screen to fill it with the cover art and a media player. Notifications and widgets are hidden and the under-display fingerprint sensor is off while it is open. Swipe up or tap the art to collapse it. Turning this on turns off Media cover art.</string>
     <string name="media_art_title">Media cover art</string>
     <string name="media_art_summary">Display media cover art when available</string>
     <string name="ls_media_art_fade_level_title">Media cover art fade level</string>

@@ -29,6 +29,7 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.Preference.OnPreferenceChangeListener;
 import androidx.preference.SwitchPreferenceCompat;
+import androidx.preference.TwoStatePreference;
 
 import com.android.internal.logging.nano.MetricsProto;
 import com.android.settings.R;
@@ -56,6 +57,13 @@ public class MediaArtSettings extends SettingsPreferenceFragment implements
         @Override
         public void onChange(boolean selfChange) {
             updateFilterPreferences();
+        }
+    };
+
+    private final ContentObserver mArtModeObserver = new ContentObserver(new Handler(Looper.getMainLooper())) {
+        @Override
+        public void onChange(boolean selfChange) {
+            updateArtModePreferences();
         }
     };
 
@@ -87,6 +95,11 @@ public class MediaArtSettings extends SettingsPreferenceFragment implements
                 mMediaFilterObserver,
                 UserHandle.USER_CURRENT
             );
+            for (String key : new String[] { Settings.System.LS_MEDIA_ART_ENABLED,
+                    Settings.System.LS_MEDIA_ART_FULLSCREEN_PLAYER }) {
+                resolver.registerContentObserver(Settings.System.getUriFor(key), false,
+                        mArtModeObserver, UserHandle.USER_CURRENT);
+            }
         }
     }
 
@@ -94,6 +107,7 @@ public class MediaArtSettings extends SettingsPreferenceFragment implements
     public void onResume() {
         super.onResume();
         updateFilterPreferences();
+        updateArtModePreferences();
     }
 
     @Override
@@ -102,6 +116,20 @@ public class MediaArtSettings extends SettingsPreferenceFragment implements
         Context context = getContext();
         if (context != null && context.getContentResolver() != null) {
             context.getContentResolver().unregisterContentObserver(mMediaFilterObserver);
+            context.getContentResolver().unregisterContentObserver(mArtModeObserver);
+        }
+    }
+
+    private void updateArtModePreferences() {
+        final Context context = getContext();
+        if (context == null) return;
+        for (String key : new String[] { Settings.System.LS_MEDIA_ART_ENABLED,
+                Settings.System.LS_MEDIA_ART_FULLSCREEN_PLAYER }) {
+            final TwoStatePreference preference = findPreference(key);
+            if (preference != null) {
+                preference.setChecked(Settings.System.getIntForUser(context.getContentResolver(),
+                        key, 0, UserHandle.USER_CURRENT) != 0);
+            }
         }
     }
 
