@@ -367,6 +367,15 @@ class ModularQsSpacingSettings : ModularQsPage(R.xml.modular_qs_spacing) {
 @SearchIndexable
 class ModularQsBehaviorSettings : ModularQsPage(R.xml.modular_qs_behavior) {
 
+    override fun onBeforeInflate() {
+        val legacyMiui =
+            Keys.secureBool(resolver, Keys.LEGACY_MIUI_ANIMATION, false) ||
+                Keys.secureBool(resolver, Keys.LEGACY_MIUI_SPLIT_ANIMATION, false)
+        if (legacyMiui && Keys.secureOptionalInt(resolver, Keys.QS_ANIMATION_STYLE) == null) {
+            Keys.putSecureInt(resolver, Keys.QS_ANIMATION_STYLE, Keys.ANIMATION_STYLE_MIUI)
+        }
+    }
+
     override fun onPreferencesCreated() {
         findPreference<Preference>(Keys.SPLIT_QS_PAGES)?.setOnPreferenceChangeListener { _, value ->
             if (value as Boolean) {

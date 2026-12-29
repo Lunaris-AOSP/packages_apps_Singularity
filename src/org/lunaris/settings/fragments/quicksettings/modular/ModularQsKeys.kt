@@ -50,8 +50,9 @@ object ModularQsKeys {
     const val TILE_BG_GRADIENT_START_COLOR = "ax_qs_tile_bg_gradient_start_color"
     const val TILE_BG_GRADIENT_END_COLOR = "ax_qs_tile_bg_gradient_end_color"
 
-    const val MIUI_QS_ANIMATION = "lunaris_qs_miui_animation"
-    const val MIUI_SPLIT_QS_ANIMATION = "lunaris_qs_miui_split_animation"
+    const val QS_ANIMATION_STYLE = "lunaris_qs_animation_style"
+    const val LEGACY_MIUI_ANIMATION = "lunaris_qs_miui_animation"
+    const val LEGACY_MIUI_SPLIT_ANIMATION = "lunaris_qs_miui_split_animation"
     const val SHARED_QS_LAYOUT = "lunaris_qs_shared_layout"
     const val SHARED_QQS_ROWS = "lunaris_qs_shared_qqs_rows"
     const val TWO_ROW_HEADER = "lunaris_qs_two_row_header"
@@ -80,6 +81,8 @@ object ModularQsKeys {
     const val DEFAULT_TOP_PADDING = 8
     const val DEFAULT_HEADER_TOP_OFFSET = 0
     const val MAX_SIDE_PADDING = 40
+
+    const val ANIMATION_STYLE_MIUI = 1
 
     const val TILE_STYLE_PILL = 0
     const val TILE_STYLE_ROUNDED = 1
@@ -146,7 +149,7 @@ object ModularQsKeys {
             GRADIENT_AUTO_STYLE, GRADIENT_ROTATION, GRADIENT_START_COLOR, GRADIENT_END_COLOR,
             TILE_BG_GRADIENT_ENABLED, TILE_BG_GRADIENT_NOTIFICATIONS, TILE_BG_GRADIENT_COLOR_MODE,
             TILE_BG_GRADIENT_AUTO_STYLE, TILE_BG_GRADIENT_ROTATION, TILE_BG_GRADIENT_START_COLOR,
-            TILE_BG_GRADIENT_END_COLOR, MIUI_QS_ANIMATION, MIUI_SPLIT_QS_ANIMATION,
+            TILE_BG_GRADIENT_END_COLOR, QS_ANIMATION_STYLE,
             SHARED_QS_LAYOUT, SHARED_QQS_ROWS, TWO_ROW_HEADER, SPLIT_QS_PAGES,
             SPLIT_QS_PAGE_INDICATOR_ON_LEFT, PANEL_SWIPE_ENABLED, SHOW_NOTIFICATION_MEDIA,
             QUICK_PANEL_ON_LEFT, INDEPENDENT_LANDSCAPE_LAYOUT, TILE_GAP, SIDE_PADDING,
