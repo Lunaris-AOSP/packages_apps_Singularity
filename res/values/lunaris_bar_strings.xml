@@ -20,7 +20,7 @@
     <string name="lunaris_bar_original">Original</string>
     <string name="lunaris_bar_morph">Morph</string>
     <string name="lunaris_bar_glass_glow">Glass glow</string>
-    <string name="lunaris_bar_media_background_morph">The Morph expansion style uses its own music card</string>
+    <string name="lunaris_bar_glow">Glow</string>
     <string name="lunaris_bar_status_glow">Status glow</string>
     <string name="lunaris_bar_status_glow_description">Glow on bar updates and music changes. Choose a Music background other than Glass glow for popup glow; Reduce animations disables the effect.</string>
     <string name="lunaris_bar_progress_glow">Progress glow</string>

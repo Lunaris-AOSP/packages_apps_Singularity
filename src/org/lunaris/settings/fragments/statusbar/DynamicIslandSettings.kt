@@ -57,13 +57,20 @@ class DynamicIslandSettings : LunarisBarPreferenceFragment() {
         }
         for (option in options) {
             val preference = findPreference<Preference>(option.key) ?: continue
-            preference.isVisible = editor.available(option)
-            bindOption(preference, option.copy(default = editor.defaultValue(option)), editor.read(option)) {
-                changed(editor.set(option, it))
-            }
-            if (option.key == "media_background") {
-                preference.isEnabled = !editor.isMorph
-                if (editor.isMorph) preference.setSummary(R.string.lunaris_bar_media_background_morph)
+            val activeOption =
+                if (option.key == "media_background" && editor.isMorph) {
+                    lunarisBarMorphMediaStyleOption
+                } else {
+                    option
+                }
+            preference.isVisible = editor.available(activeOption)
+            preference.isEnabled = true
+            bindOption(
+                preference,
+                activeOption.copy(default = editor.defaultValue(activeOption)),
+                editor.read(activeOption),
+            ) {
+                changed(editor.set(activeOption, it))
             }
         }
         when (page) {
@@ -131,7 +138,7 @@ class DynamicIslandSettings : LunarisBarPreferenceFragment() {
                 option(theme, LunarisBarOption(palette, "choice",
                     editor.config.integer("${part}_palette", if (part == "media") 4 else 0, 0, 20), choices = lunarisBarPalettes))
                 val roles = if (part == "media") listOf("background_color", "foreground_color") +
-                    (if (editor.config.mediaBackground in listOf(3, 4)) listOf("accent_color") else emptyList())
+                    (if (!editor.isMorph && editor.config.mediaBackground in listOf(3, 4)) listOf("accent_color") else emptyList())
                     else listOf("background", "foreground")
                 for (role in roles) {
                     val key = "${part}_${role}_$suffix"

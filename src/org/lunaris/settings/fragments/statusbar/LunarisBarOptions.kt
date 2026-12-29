@@ -219,6 +219,19 @@ internal val lunarisBarMotionOptions =
         LunarisBarOption("mini_fade", default = 1),
     )
 
+internal val lunarisBarMorphMediaStyleOption =
+    LunarisBarOption(
+        "morph_media_style",
+        "choice",
+        default = LunarisBarSettings.MORPH_MEDIA_STYLE_STANDARD,
+        choices = listOf("standard", "glow"),
+        values =
+            listOf(
+                LunarisBarSettings.MORPH_MEDIA_STYLE_STANDARD,
+                LunarisBarSettings.MORPH_MEDIA_STYLE_GLOW,
+            ),
+    )
+
 internal val lunarisBarMediaOptions =
     listOf(
         LunarisBarOption(
