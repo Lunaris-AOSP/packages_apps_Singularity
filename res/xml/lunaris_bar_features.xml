@@ -73,6 +73,36 @@
         android:persistent="false" />
 
     <SwitchPreferenceCompat
+        android:key="status_bar_dynamic_island_recent_apps"
+        android:title="@string/lunaris_bar_status_bar_dynamic_island_recent_apps"
+        android:summary="@string/lunaris_bar_status_bar_dynamic_island_recent_apps_summary"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="status_bar_dynamic_island_weather"
+        android:title="@string/lunaris_bar_status_bar_dynamic_island_weather"
+        android:summary="@string/lunaris_bar_status_bar_dynamic_island_weather_summary"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="status_bar_dynamic_island_weather_alerts"
+        android:title="@string/lunaris_bar_status_bar_dynamic_island_weather_alerts"
+        android:summary="@string/lunaris_bar_status_bar_dynamic_island_weather_alerts_summary"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="status_bar_dynamic_island_calendar"
+        android:title="@string/lunaris_bar_status_bar_dynamic_island_calendar"
+        android:summary="@string/lunaris_bar_status_bar_dynamic_island_calendar_summary"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="status_bar_dynamic_island_steps"
+        android:title="@string/lunaris_bar_status_bar_dynamic_island_steps"
+        android:summary="@string/lunaris_bar_status_bar_dynamic_island_steps_summary"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
         android:key="status_bar_dynamic_island_media_controls"
         android:title="@string/lunaris_bar_status_bar_dynamic_island_media_controls"
         android:persistent="false" />

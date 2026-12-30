@@ -29,6 +29,13 @@
             android:summary="@string/qs_mist_enabled_summary"
             android:defaultValue="false" />
 
+        <Preference
+            android:key="modular_qs_settings"
+            android:title="@string/modular_qs_title"
+            android:summary="@string/modular_qs_summary"
+            android:fragment="org.lunaris.settings.fragments.quicksettings.modular.ModularQsSettings"
+            android:dependency="qs_mist_enabled" />
+
         <org.lunaris.settings.preferences.SystemSettingSwitchPreference
             android:key="qs_blur_enabled"
             android:title="@string/qs_blur_enabled_title"

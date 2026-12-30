@@ -133,6 +133,12 @@
             android:persistent="false"
             android:summary="@string/lunaris_bar_stacked_compact_description" />
 
+        <SwitchPreferenceCompat
+            android:key="expanded_depth"
+            android:title="@string/lunaris_bar_expanded_depth"
+            android:persistent="false"
+            android:summary="@string/lunaris_bar_expanded_depth_description" />
+
         <ListPreference
             android:key="expanded_mode"
             android:title="@string/lunaris_bar_expanded_mode"

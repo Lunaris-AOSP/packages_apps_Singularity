@@ -37,6 +37,16 @@
     <string name="power_menu_title">Power menu</string>
     <string name="power_menu_summary">Power menu Settings</string>
     <string name="buttons_title">Buttons</string>
+    <string name="button_bezel_category">Button animations</string>
+    <string name="button_bezel_title">Animate the bezel</string>
+    <string name="button_bezel_summary">The screen edge moves inward when you press the power or volume buttons. Volume buttons use the same side as the volume panel.</string>
+    <string name="power_bezel_on_left_title">Power button on left</string>
+    <string name="power_bezel_vertical_position_title">Power button position</string>
+    <string name="power_bezel_vertical_position_summary">Lower values move the animation up. Higher values move it down.</string>
+    <string name="volume_bezel_vertical_position_title">Volume buttons position</string>
+    <string name="volume_bezel_vertical_position_summary">Lower values move both animations up. Higher values move them down.</string>
+    <string name="volume_bezel_gap_title">Volume buttons gap</string>
+    <string name="volume_bezel_gap_summary">Space between the volume up and volume down animations</string>
     <string name="buttons_summary">System button, volume buttons etc</string>
     <string name="miscellaneous_title">System</string>
     <string name="miscellaneous_summary">Some extra system settings</string>
@@ -67,44 +77,12 @@
     <string name="themes_wifi_icon_summary">Set Wi-Fi icon style</string>
     <string name="themes_navigation_bar_icons_title">Navigation bar icons</string>
     <string name="themes_navigation_bar_icons_summary">Set navigation bar icon style</string>
-    <string name="themes_udfps_icon_title">UDFPS icon</string>
-    <string name="themes_udfps_icon_summary">Set UDFPS icon style</string>
-    <string name="themes_udfps_animation_title">UDFPS animation</string>
-    <string name="themes_udfps_animation_summary">Set UDFPS animation style</string>
-    <string name="dialog_blur_title">Dialog and toast blur</string>
-    <string name="dialog_blur_summary">Blur the background of system dialogs and toasts</string>
-    <string name="udfps_animation_offset_title">UDFPS animation offset</string>
-    <string name="udfps_animation_offset_summary">Adjust the vertical position of fingerprint animation</string>
-    <string name="udfps_animation_size_title">UDFPS animation size</string>
-    <string name="udfps_animation_size_summary">Adjust the size of fingerprint animation</string>
-
-    <!-- UDFPS settings -->
-    <string name="udfps_cust_title">UDFPS icon and animation</string>
-    <string name="udfps_cust_summary">Customize fingerprint icon and animation</string>
-    <string name="udfps_custom_title">UDFPS customization</string>
-    <string name="udfps_icon_picker_title">UDFPS prebuilt icon</string>
-    <string name="udfps_icon_picker_summary">Choose your favorite fingerprint icon</string>
-    <string name="udfps_recog_animation_effect_title">UDFPS custom animation</string>
-    <string name="udfps_recog_animation_effect_summary">Choose animation effect</string>
-    <string name="udfps_custom_footer_text">Set any custom icon in prebuilt icon before switching or applying custom icon\'s After restart device restart systemui once it will fix invisible/blank custom icon issue </string>
-
-    <!-- UDFPS Icon Type -->
-    <string name="udfps_icon_type_title">Icon type</string>
-    
-    <!-- Custom Icon Select -->
-    <string name="udfps_custom_icon_select_title">Select custom icon</string>
-    <string name="udfps_custom_icon_select_summary">Choose an image from gallery</string>
-    <string name="udfps_custom_icon_selected">Custom icon applied</string>
-
-    <!-- UDFPS -->
-    <string name="udfps_icon_aod_title">UDFPS icon AOD</string>
-    <string name="udfps_icon_aod_summary">Use custom UDFPS icon on Always-On Display</string>
-    
-    <!-- Toast Messages -->
-    <string name="udfps_custom_icon_processing">Processing custom icon...</string>
-    <string name="udfps_custom_icon_success">Custom icon applied successfully</string>
-    <string name="udfps_custom_icon_error">Failed to apply custom icon</string>
-    <string name="udfps_custom_icon_picker_error">No gallery app found</string>
+    <string name="dialog_blur_title">Dialog blur</string>
+    <string name="dialog_blur_summary">Blur the background of system dialogs</string>
+    <string name="toast_blur_title">Toast blur</string>
+    <string name="toast_blur_summary">Blur the background of system toasts</string>
+    <string name="power_menu_blur_title">Power menu blur</string>
+    <string name="power_menu_blur_summary">Blur the background of the power menu</string>
 
     <!-- Personalization Categories -->
     <string name="button_title">Buttons</string>
@@ -1156,8 +1134,8 @@
     <string name="pif_active_config">Active configuration</string>
     <string name="pif_no_config">No configuration loaded</string>
     <string name="pif_config_loaded">Configuration loaded</string>
-    <string name="pif_fetch_pixel_beta">Fetch Pixel Canary fingerprint</string>
-    <string name="pif_fetch_pixel_beta_summary">Download the latest Pixel Canary fingerprint from Google</string>
+    <string name="pif_fetch_pixel_beta">Fetch Pixel fingerprint</string>
+    <string name="pif_fetch_pixel_beta_summary">Download the latest Pixel Canary or Beta fingerprint from Google</string>
     <string name="pif_fetching">Fetching from Google\u2026</string>
     <string name="pif_fetched_model">Fetched fingerprint for %s</string>
     <string name="pif_import_config">Import configuration</string>
@@ -1173,10 +1151,17 @@
     <string name="pif_select_device">Select device</string>
     <string name="pif_generating">Generating configuration\u2026</string>
     <string name="pif_footer_title">Passing basic integrity</string>
-    <string name="pif_footer_body">A Canary fingerprint is checked at most once a day and replaced automatically once it is within about two weeks of expiring. Canary configs expire roughly 6 weeks from their release date — the expiry is shown in the active config summary.\n\nFor manual setup:\n1. Tap "Fetch Pixel Canary fingerprint" and select a device.\n2. If no devices are found, import a working PIF config from a trusted source. Config files are not provided.\n3. Recheck your Play Integrity status.\n\nAlways delete the active configuration before importing a new one. Loading an expired PIF config will cause TrickyStore strong integrity to fail even with a valid keybox.\n\nAdvanced spoofing:\n• Play Store fingerprint spoof — leave disabled unless advised otherwise. Spoofing FINGERPRINT to Play Store is rarely needed and may cause issues.\n• Spoof SDK to Play Store — presents SDK 32 to the Play Store to force the legacy pre-Android 13 verdict path. It can break Play Store behavior, so leave it off unless testing.\n• Spoof build fields and system properties — leave on. They present the fingerprint to DroidGuard.\n• Spoof keystore provider — keep off when a keybox is in use, since it bypasses keybox attestation.\n• Spoof ROM signature — experimental.</string>
+    <string name="pif_footer_body">A Canary fingerprint is checked at most once a day and replaced automatically once it is within about two weeks of expiring. Canary configs expire roughly 6 weeks from their release date — the expiry is shown in the active config summary.\n\nA Beta fingerprint is checked at most once a day and replaced when a newer beta OTA is published for the same device. Use Beta when your preferred device is no longer offered on Canary.\n\nFor manual setup:\n1. Tap "Fetch Pixel fingerprint", choose Canary or Beta and select a device.\n2. If no devices are found, import a working PIF config from a trusted source. Config files are not provided.\n3. Recheck your Play Integrity status.\n\nAlways delete the active configuration before importing a new one. Loading an expired PIF config will cause TrickyStore strong integrity to fail even with a valid keybox.\n\nAdvanced spoofing:\n• Play Store fingerprint spoof — leave on. It gives the Play Store the same fingerprint as DroidGuard. Turn it off if the Play Store misbehaves.\n• Spoof SDK to Play Store — presents SDK 32 to the Play Store to force the legacy pre-Android 13 verdict path. It can break Play Store behavior, so leave it off unless testing.\n• Spoof build fields and system properties — leave on. They present the fingerprint to DroidGuard.\n• Spoof keystore provider — keep off when a keybox is in use, since it bypasses keybox attestation.\n• Spoof ROM signature — experimental.</string>
     <string name="pif_select_channel">Select channel</string>
     <string name="pif_channel_latest_release">Latest release</string>
     <string name="pif_channel_canary_release">Canary release</string>
+    <string name="pif_channel_canary">Canary</string>
+    <string name="pif_channel_canary_summary">Newest Flash Tool canary builds. Replaced automatically before they expire</string>
+    <string name="pif_channel_beta">Beta</string>
+    <string name="pif_channel_beta_summary">Developer beta OTA builds, including devices dropped from Canary. Updated automatically when a newer beta is published</string>
+    <string name="pif_android_version">Android %1$d</string>
+    <string name="pif_android_version_qpr">Android %1$d QPR%2$d</string>
+    <string name="pif_stable_build">Stable build</string>
     <string name="pif_invalid_fingerprint">Invalid fingerprint format</string>
     <string name="pif_no_devices_found">No devices found</string>
     <string name="pif_no_api_key">Failed to extract Flash Tool API key</string>
@@ -1208,7 +1193,7 @@
     <string name="ts_footer_body">1. Obtain a valid keybox XML from a trusted source.\n2. Tap \"Import keybox\" and load the file.\n3. Open \"Manage target apps\" and select the apps that require integrity checks.\n4. Set target mode to \"Leaf\" if your device has a working TEE; otherwise leave it as Auto.\n5. Recheck your Play Integrity status.\n\nRevocation status is checked every 24 hours when this screen is opened. Tap \"Check revocation status\" to check it manually. Always delete the existing keybox before importing a new one. If Google revokes a keybox, it may still allow passing up to device integrity even though strong integrity will fail.</string>
     <string name="ts_patch_date_hint" translatable="false">e.g. 2026-07-05, YYYY-MM-05, or per-package blocks</string>
     <string name="ts_security_patch">Security patch date</string>
-    <string name="ts_no_patch">Not set (using device default)</string>
+    <string name="ts_no_patch">Not set (automatic)</string>
     <string name="ts_select_target_apps">Select target apps</string>
     <string name="ts_select_target_apps_desc">Choose apps to enable attestation spoofing</string>
     <string name="ts_selected_count">%d selected</string>
@@ -1588,6 +1573,12 @@
     <string name="status_bar_tint_icons_title">Tint status bar icons</string>
     <string name="status_bar_tint_icons_summary">Tint status bar icons with system accent color</string>
 
+    <string name="status_bar_duo_icons_title">iOS Duo status icon</string>
+    <string name="status_bar_duo_icons_summary">Combine battery, mobile signal and Wi\u2011Fi into a single icon</string>
+    <string name="status_bar_duo_style_title">Duo icon style</string>
+    <string name="status_bar_duo_style_ring">Ring</string>
+    <string name="status_bar_duo_style_pill">Pill</string>
+
     <!-- Netflix Spoof -->
     <string name="netflix_spoof_title">Netflix spoof</string>
     <string name="netflix_spoof_summary">Spoof your device as different model for Netflix</string>
@@ -1860,6 +1851,8 @@
     <!-- Media art -->
     <string name="ls_media_art_title">Media cover art</string>
     <string name="ls_media_art_summary">Display media cover art when available</string>
+    <string name="ls_media_art_fullscreen_player_title">Expanded media player</string>
+    <string name="ls_media_art_fullscreen_player_summary">Tap the media card on the lock screen to fill it with the cover art and a media player. Notifications and widgets are hidden and the under-display fingerprint sensor is off while it is open. Swipe up or tap the art to collapse it. Turning this on turns off Media cover art.</string>
     <string name="media_art_title">Media cover art</string>
     <string name="media_art_summary">Display media cover art when available</string>
     <string name="ls_media_art_fade_level_title">Media cover art fade level</string>
@@ -1880,8 +1873,13 @@
 
     <!-- Media Art Filter -->
     <string name="lockscreen_media_art_filter_title">Media art style</string>
-    <string name="lockscreen_media_art_filter_summary">Choose an artwork filter or a framed album with motion art</string>
+    <string name="lockscreen_media_art_music_clock_title">Music Clock</string>
+    <string name="lockscreen_media_art_music_clock_offset">Vertical position</string>
+    <string name="lockscreen_media_art_music_clock_size">Text size</string>
+    <string name="lockscreen_media_art_music_clock_summary">Show a small clock and date above the artwork while music plays</string>
+    <string name="lockscreen_media_art_filter_summary">Choose an artwork filter, framed album, or fade blur with motion art</string>
     <string name="lockscreen_media_art_framed_album">Framed album</string>
+    <string name="lockscreen_media_art_fade_blur">Fade blur</string>
     <string name="lockscreen_media_art_pixel_size_title">Media art pixel size</string>
     <string name="lockscreen_media_art_pixel_size_summary">Adjust the pixel size for media artwork displayed on the lock screen</string>
 
@@ -1891,7 +1889,7 @@
     
     <!-- Media Art Blur Level -->
     <string name="lockscreen_media_art_blur_level_title">Media art blur level</string>
-    <string name="lockscreen_media_art_blur_level_summary">Blur intensity for blur filters and the framed album background</string>
+    <string name="lockscreen_media_art_blur_level_summary">Blur intensity for blur filters, framed album, and fade blur background</string>
 
     <!-- Pulse music visualizer -->
     <string name="pulse_settings_title">Pulse Visualizer</string>
@@ -1959,6 +1957,8 @@
     <string name="notifications_above_clock_summary">Allow notifications to overlap custom or dynamic clocks. Bottom alignment still follows your chosen position.</string>
 
     <!-- Ambient Wallpaper -->
+    <string name="doze_wallpaper_liquid_glass_title">Liquid glass wake animation</string>
+    <string name="doze_wallpaper_liquid_glass_summary">Keep Ambient Display black and reveal the wallpaper as liquid glass from where you tap or the power button</string>
     <string name="doze_always_on_wallpaper_title">Ambient wallpaper</string>
     <string name="doze_always_on_wallpaper_summary">Show lockscreen wallpaper on Ambient Display</string>
     <string name="doze_always_on_wallpaper_blur_title">Blur ambient wallpaper</string>
@@ -2126,8 +2126,10 @@
     <string name="nowplaying_summary">Show currently playing music info on lockscreen and AOD</string>
     <string name="nowplaying_appearance_title">Appearance</string>
     <string name="nowplaying_color_mode_title">Text color mode</string>
-    <string name="nowplaying_vertical_position_title">top padding</string>
+    <string name="nowplaying_vertical_position_title">Top padding</string>
     <string name="nowplaying_vertical_position_summary">Adjust position from top to bottom of screen</string>
+    <string name="nowplaying_horizontal_position_title">Horizontal position</string>
+    <string name="nowplaying_horizontal_position_summary">Adjust position from left to right</string>
     <string name="nowplaying_track_text_size_title">Track title size</string>
     <string name="nowplaying_track_text_size_summary">Size of the track title text</string>
     <string name="nowplaying_artist_text_size_title">Artist name size</string>
@@ -2236,6 +2238,10 @@
     <!-- Single tap for keyguard affordance -->
     <string name="keyguard_affordance_single_tap_title">Keyguard affordance single tap</string>
     <string name="keyguard_affordance_single_tap_summary">Toggle keyguard affordances with a single tap</string>
+    <string name="keyguard_affordance_gesture_title">Keyguard affordance gesture</string>
+    <string name="keyguard_affordance_gesture_hold">Hold</string>
+    <string name="keyguard_affordance_gesture_single_tap">Single tap</string>
+    <string name="keyguard_affordance_gesture_swipe">Swipe</string>
 
     <!-- Small landscape notifications -->
     <string name="small_landscape_notification_title">Small landscape notifications</string>
@@ -2463,6 +2469,9 @@
     <string name="status_bar_icon_order_title">Status bar icon order</string>
     <string name="status_bar_icon_order_summary">Enable legacy status bar icon order</string>
 
+    <string name="launch_freezer_title">Launch freezer</string>
+    <string name="launch_freezer_summary">Briefly pause background apps while an app opens</string>
+
     <!-- Idle Manager -->
     <string name="idle_manager_title">Idle Manager</string>
     <string name="idle_manager_summary">Manage background processes and optimize battery life</string>
@@ -2555,6 +2564,9 @@
     <!-- Flash SMS -->
     <string name="disable_flash_sms_title">Disable Flash SMS</string>
     <string name="disable_flash_sms_summary">Converts full-screen flash messages into standard text SMS.</string>
+
+    <string name="disable_usb_mode_picker_title">Disable USB popup</string>
+    <string name="disable_usb_mode_picker_summary">Don\'t show the USB mode selection sheet when a USB cable is connected</string>
 
     <!-- Custom clock style -->
     <string name="lockscreen_custom_clock_style_title">Custom clock style</string>
@@ -2667,6 +2679,9 @@
     <string name="dynamic_bar_keyguard_battery_chip_always">Always show</string>
     <string name="dynamic_bar_keyguard_music_pill">Music pill on lock screen</string>
     <string name="dynamic_bar_keyguard_music_pill_summary">Show music player as a pill on the lock screen</string>
+    <string name="dynamic_bar_keyguard_show_on_aod_summary">Keep the pill visible on the always-on display as a dimmed outline. When off, it fades in as the lock screen wakes.</string>
+    <string name="dynamic_bar_keyguard_large_chips">Large pills</string>
+    <string name="dynamic_bar_keyguard_large_chips_summary">Show every lock screen chip at the size of the notification and media pills, without the event count</string>
     <string name="dynamic_bar_keyguard_coloros_style">ColorOS style reveal</string>
     <string name="dynamic_bar_keyguard_coloros_style_summary">Hide lock screen notifications and media behind the pill, tap to reveal full-size notifications</string>
     <string name="dynamic_bar_keyguard_compact_chip">Compact lock screen chip</string>
@@ -2778,7 +2793,31 @@
 
     <!-- Essential Notifications -->
     <string name="essential_notifications">Essential notifications</string>
-    <string name="essential_notifications_summary">Choose apps always shown in notifications</string>
+    <string name="essential_notifications_summary">Choose apps, people and keywords always shown in notifications</string>
+    <string name="essential_contacts">Essential contacts</string>
+    <string name="essential_contacts_description">Always prioritize notifications from selected people across messaging and calling apps</string>
+    <string name="essential_contacts_select">Select essential contacts</string>
+    <string name="essential_contacts_search">Search contacts</string>
+    <string name="essential_contacts_not_found">No contacts found</string>
+    <string name="essential_contacts_too_many">Too many contacts selected</string>
+    <string name="essential_contacts_include_groups">Include group chats</string>
+    <string name="essential_contacts_include_groups_summary">Also prioritize group messages sent by essential contacts</string>
+    <string name="essential_rules_title">Smart rules</string>
+    <string name="essential_rule_people">People</string>
+    <string name="essential_rule_people_hint">Notifications from this sender in any app. Enter the name exactly as notifications show it.</string>
+    <string name="essential_rule_keywords">Keywords</string>
+    <string name="essential_rule_keywords_hint">Notifications from any app containing this word or phrase</string>
+    <string name="essential_rule_excluded">Excluded keywords</string>
+    <string name="essential_rule_excluded_hint">Never essential when containing this word or phrase, even if another rule matches</string>
+    <string name="essential_rule_channels">App categories</string>
+    <string name="essential_rule_channels_hint">Only specific notification categories of an app</string>
+    <string name="essential_rule_priority">Priority conversations</string>
+    <string name="essential_rule_priority_hint">Include conversations you marked as priority</string>
+    <string name="essential_rule_skip_organized">Skip low priority notifications</string>
+    <string name="essential_rule_skip_organized_hint">Leave notifications sorted by notification organizer in their own bundle, even from selected apps</string>
+    <string name="essential_no_channels">This app has no notification categories yet</string>
+    <string name="essential_rule_done">Done</string>
+    <string name="essential_rule_back">Back</string>
     <string name="selected_apps_description">Selected apps will always appear in the notification shade</string>
     <string name="no_apps_selected">No apps selected</string>
     <string name="essential_apps_count">%d apps selected</string>
@@ -2905,6 +2944,8 @@
 
     <!-- System Animation styles -->
     <string name="system_animation_style_title">System animation style</string>
+    <string name="dialog_bounce_animation_title">Dialog and toast bounce animation</string>
+    <string name="dialog_bounce_animation_summary">Use a bouncy animation when dialogs and toasts appear. Turn off to use the stock animation.</string>
     <string name="luminous_animations_title">Luminous animations</string>
     <string name="luminous_animations_summary">Improve supported animations in system apps. Takes effect immediately.</string>
     <string name="pie_system_animation_style">Android P</string>
@@ -3076,7 +3117,7 @@
     <string name="pif_spoof_build_title">Spoof build fields</string>
     <string name="pif_spoof_build_summary">Present the fingerprint\'s Build fields (model, device, fingerprint, ...) to DroidGuard</string>
     <string name="pif_spoof_props_title">Spoof system properties</string>
-    <string name="pif_spoof_props_summary">Present the fingerprint\'s build id, security patch, API level and product identity to DroidGuard</string>
+    <string name="pif_spoof_props_summary">Present the fingerprint\'s build identity, security patch, API level and product identity to DroidGuard</string>
     <string name="pif_spoof_provider_title">Spoof keystore provider</string>
     <string name="pif_spoof_provider_summary">Make DroidGuard\'s certificate chain request fail. This bypasses keybox attestation, so keep it off when a keybox is in use</string>
     <string name="pif_spoof_signature_title">Spoof ROM signature</string>
@@ -3084,8 +3125,8 @@
     <string name="pif_reset_advanced_title">Reset advanced spoofing</string>
     <string name="pif_reset_advanced_summary">Restore the default value of every switch above. The fingerprint is kept</string>
     <string name="pif_reset_advanced_message">Reset all advanced spoofing options to their defaults? The current fingerprint is kept.</string>
-    <string name="pif_vending_finger_disabled">Disabled (default)</string>
-    <string name="pif_vending_finger_same">Same as DroidGuard fingerprint</string>
+    <string name="pif_vending_finger_disabled">Disabled</string>
+    <string name="pif_vending_finger_same">Same as DroidGuard fingerprint (default)</string>
     <string name="ts_target_apps_empty_description">No apps match your search or configuration</string>
     <string name="ts_patch_stale_warning">%1$s (stale, 12+ months old)</string>
     <string name="ts_mode_skip">Skip</string>
@@ -3218,4 +3259,106 @@
     <string name="play_store_detach_no_apps">No apps found</string>
     <string name="play_store_detach_footer">Selected apps are hidden from Google Play Store so they will not appear in updates or auto-update. Reopen Play Store if it is already running for changes to take effect.</string>
     <string name="play_store_detach_save_failed">Could not save app selection</string>
+
+    <!-- Install bypass -->
+    <string name="install_bypass_title">Install bypass</string>
+    <string name="install_bypass_summary">Package manager signature and installation bypass options</string>
+    <string name="install_bypass_category_install">Installation checks</string>
+    <string name="install_bypass_category_signature">Signature checks</string>
+    <string name="install_bypass_category_verification_and_system">Verification &amp; system</string>
+    <string name="install_bypass_bypass_downgrade_title">Bypass downgrade</string>
+    <string name="install_bypass_bypass_downgrade_summary">Allow installing an older version over a newer version. This may cause app crashes and data corruption.</string>
+    <string name="install_bypass_bypass_min_sdk_title">Bypass minimum SDK version check</string>
+    <string name="install_bypass_bypass_min_sdk_summary">Allow installing APKs whose minSdkVersion is higher than the system SDK version</string>
+    <string name="install_bypass_bypass_resource_arsc_title">Bypass resources.arsc alignment restriction</string>
+    <string name="install_bypass_bypass_resource_arsc_summary">Allow installing APKs whose resources.arsc is compressed or not 4-byte aligned</string>
+    <string name="install_bypass_bypass_verification_title">Bypass verification</string>
+    <string name="install_bypass_bypass_verification_summary">Allow installing APKs with invalid or modified signatures</string>
+    <string name="install_bypass_bypass_digest_title">Bypass digest</string>
+    <string name="install_bypass_bypass_digest_summary">Allow reinstalling an app with a different signature</string>
+    <string name="install_bypass_bypass_exact_sig_match_title">Bypass exact signature match</string>
+    <string name="install_bypass_bypass_exact_sig_match_summary">Allow split APKs to use different signatures</string>
+    <string name="install_bypass_use_previous_signatures_title">Use previous signatures</string>
+    <string name="install_bypass_use_previous_signatures_summary">Use the installed app\'s signatures when the APK\'s own signature can\'t be verified</string>
+    <string name="install_bypass_use_previous_signatures_warning">Any APK may overwrite the installed app. Enable only when necessary.</string>
+    <string name="install_bypass_bypass_shared_user_title">Bypass shared user verification</string>
+    <string name="install_bypass_bypass_shared_user_summary">Allow packages with a different shared-user signature</string>
+    <string name="install_bypass_allow_hidden_apis_title">Allow hidden APIs for system apps</string>
+    <string name="install_bypass_allow_hidden_apis_summary">Allow system apps whose signatures do not match the platform signature to use hidden APIs without restriction</string>
+    <string name="install_bypass_disable_verification_agent_title">Disable Package Verification Agent</string>
+    <string name="install_bypass_disable_verification_agent_summary">Skip external verification agents such as Google Play Protect</string>
+    <string name="install_bypass_disable_developer_verification_title">Disable Android developer verification</string>
+    <string name="install_bypass_disable_developer_verification_summary">Skip developer identity verification during installation</string>
+    <string name="install_bypass_footer">Changes take effect immediately without rebooting. Keep signature bypass options disabled when not needed to protect device security.\n\nApps installed with the minimum SDK or shared user bypass may be removed on the next reboot if you turn that option off.</string>
+    <string name="install_bypass_warning_title">Use at your own risk</string>
+    <string name="install_bypass_warning_message">These options weaken Android\'s app installation security. Wrong use can cause app crashes, data loss, security issues or a device that won\'t boot.\n\nThe developer is not responsible for anything that happens to your device or data. Back up your data before you continue.</string>
+    <string name="install_bypass_warning_countdown">%1$s (%2$d)</string>
+
+    <!-- Multi Audio -->
+    <string name="separate_app_sound_title">Multi Audio</string>
+    <string name="separate_app_sound_summary">Game sound in your headphones, music on the phone speaker</string>
+    <string name="separate_app_sound_enable">Use Multi Audio</string>
+    <string name="separate_app_sound_games_only_title">Only while gaming</string>
+    <string name="separate_app_sound_games_only_summary">Turn on when a game starts and off when you leave it</string>
+    <string name="separate_app_sound_apps">Apps that play on the speaker</string>
+    <string name="separate_app_sound_footer">While a Bluetooth or wired audio device is connected, the selected apps play on the phone speaker and all other apps keep playing on the connected device. Both can play at the same time.</string>
+
+    <!-- File Dock -->
+    <string name="file_dock_title">File Dock</string>
+    <string name="file_dock_summary">Keep a tray on the screen edge for text, images and files. Drag things onto it, then drag them into any app later</string>
+    <string name="file_dock_side_title">Dock position</string>
+    <string name="file_dock_side_right">Right edge</string>
+    <string name="file_dock_side_left">Left edge</string>
+    <string name="file_dock_auto_dim_title">Auto dim handle</string>
+    <string name="file_dock_auto_dim_summary">Fade the edge handle when it\'s not in use</string>
+    <string name="file_dock_auto_dim_timeout_title">Dim after</string>
+    <string name="file_dock_auto_dim_opacity_title">Dimmed opacity</string>
+
+    <!-- Motion cues -->
+    <string name="motion_cues_title">Motion cues</string>
+    <string name="motion_cues_summary">Show moving dots on the screen edges to help reduce motion sickness in vehicles</string>
+    <string name="motion_cues_enable">Use motion cues</string>
+    <string name="motion_cues_movement_category">Movement</string>
+    <string name="motion_cues_sensitivity_title">Sensitivity</string>
+    <string name="motion_cues_sensitivity_summary">How easily the dots react. Lower it if walking or hand shake moves them</string>
+    <string name="motion_cues_strength_title">Movement strength</string>
+    <string name="motion_cues_strength_summary">How far the dots move when the vehicle speeds up, brakes or turns</string>
+    <string name="motion_cues_appearance_category">Appearance</string>
+    <string name="motion_cues_density_title">Number of dots</string>
+    <string name="motion_cues_density_low">Fewer</string>
+    <string name="motion_cues_density_normal">Normal</string>
+    <string name="motion_cues_density_high">More</string>
+    <string name="motion_cues_size_title">Dot size</string>
+    <string name="motion_cues_opacity_title">Dot opacity</string>
+    <string name="motion_cues_color_title">Dot color</string>
+    <string name="motion_cues_footer">The dots follow the movement of the vehicle, so what you see on the screen matches what you feel. They stay on the left and right edges and don\'t block touches. They are hidden on the lock screen. Walking or shaking the phone can also move them. Do not use your phone while driving.</string>
+
+    <!-- Link Cleaner -->
+    <string name="link_cleaner_title">Link Cleaner</string>
+    <string name="link_cleaner_summary">Copy links without shorteners, trackers and redirections</string>
+    <string name="link_cleaner_intro">When you select text that contains a link, Copy (clean) appears next to Copy. When you copy a link in any app, Clean link appears in the clipboard pop-up. Links are cleaned with the modules below.</string>
+    <string name="link_cleaner_main_switch_title">Use Link Cleaner</string>
+    <string name="link_cleaner_tool_title">Clean a link</string>
+    <string name="link_cleaner_tool_hint">Paste a link</string>
+    <string name="link_cleaner_tool_paste">Paste</string>
+    <string name="link_cleaner_tool_clean">Clean</string>
+    <string name="link_cleaner_tool_copy">Copy</string>
+    <string name="link_cleaner_tool_no_links">No valid links found</string>
+    <string name="link_cleaner_modules_title">Modules</string>
+    <string name="link_cleaner_shorteners_title">Shorteners remover</string>
+    <string name="link_cleaner_shorteners_summary">Remove parameters added by link shorteners and marketing tools</string>
+    <string name="link_cleaner_trackers_title">Trackers remover</string>
+    <string name="link_cleaner_trackers_summary">Remove known tracking parameters</string>
+    <string name="link_cleaner_redirection_title">Redirection handler</string>
+    <string name="link_cleaner_redirection_summary">Follow redirections over the network and copy the link they lead to</string>
+    <string name="link_cleaner_builtin_rules_title">Built-in rules</string>
+    <string name="link_cleaner_builtin_rules_summary">Keep only what each supported site needs in its links</string>
+    <string name="link_cleaner_behavior_title">Behavior</string>
+    <string name="link_cleaner_clipboard_action_title">Clipboard pop-up button</string>
+    <string name="link_cleaner_clipboard_action_summary">Show Clean link in the clipboard pop-up when you copy a link</string>
+    <string name="link_cleaner_open_in_browser_title">Open in browser</string>
+    <string name="link_cleaner_open_in_browser_summary">Open the link in the browser after copying it to the clipboard</string>
+    <string name="link_cleaner_clear_clipboard_title">Clear clipboard</string>
+    <string name="link_cleaner_clipboard_cleared">Clipboard cleared successfully</string>
+    <string name="link_cleaner_footer">Redirection handler is off by default because it opens links over the network to find where they lead, which can take a few seconds.\n\nSome apps, such as browsers, use their own text selection menu. In those apps, copy the link and tap Clean link in the clipboard pop-up, or paste it above.</string>
 </resources>

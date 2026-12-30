@@ -68,12 +68,12 @@
                 android:targetClass="com.lunaris.optimizer.MainActivity" />
         </Preference>
 
-        <!-- Application downgrade -->
-        <org.lunaris.settings.preferences.GlobalSettingSwitchPreference
-            android:key="pm_downgrade_allowed"
-            android:title="@string/app_downgrade_title"
-            android:summary="@string/app_downgrade_summary"
-            android:defaultValue="false"/>
+        <!-- Install bypass -->
+        <Preference
+            android:key="install_bypass_settings"
+            android:title="@string/install_bypass_title"
+            android:summary="@string/install_bypass_summary"
+            android:fragment="org.lunaris.settings.fragments.miscellaneous.InstallBypassSettings" />
 
         <!-- Ignore window secure flags -->
         <org.lunaris.settings.preferences.GlobalSettingSwitchPreference
@@ -140,6 +140,30 @@
             android:summary="@string/play_store_detach_summary"
             android:defaultValue="false"
             android:fragment="org.lunaris.settings.fragments.miscellaneous.PlayStoreDetachSettings" />
+
+        <!-- Motion cues -->
+        <org.lunaris.settings.preferences.SystemSettingPrimarySwitchPreference
+            android:key="motion_cues_enabled"
+            android:title="@string/motion_cues_title"
+            android:summary="@string/motion_cues_summary"
+            android:defaultValue="false"
+            android:fragment="org.lunaris.settings.fragments.miscellaneous.MotionCuesSettings" />
+
+        <!-- Link Cleaner -->
+        <org.lunaris.settings.preferences.SecureSettingPrimarySwitchPreference
+            android:key="link_cleaner_enabled"
+            android:title="@string/link_cleaner_title"
+            android:summary="@string/link_cleaner_summary"
+            android:defaultValue="true"
+            android:fragment="org.lunaris.settings.fragments.miscellaneous.LinkCleanerSettings" />
+
+        <!-- File Dock -->
+        <org.lunaris.settings.preferences.SecureSettingPrimarySwitchPreference
+            android:key="file_dock_enabled"
+            android:title="@string/file_dock_title"
+            android:summary="@string/file_dock_summary"
+            android:defaultValue="false"
+            android:fragment="org.lunaris.settings.fragments.miscellaneous.FileDockSettings" />
 
         <!-- Three fingers swipe action -->
         <ListPreference
@@ -208,6 +232,12 @@
             android:summary="@string/notification_bubble_apps_summary"
             android:defaultValue="false" />
 
+        <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+            android:key="disable_usb_mode_picker"
+            android:title="@string/disable_usb_mode_picker_title"
+            android:summary="@string/disable_usb_mode_picker_summary"
+            android:defaultValue="false" />
+
         <!-- Gaming mode -->
         <Preference
             android:key="gaming_mode"
@@ -225,6 +255,12 @@
             android:key="screen_on_memory_reclaim"
             android:title="@string/screen_on_memory_reclaim_title"
             android:summary="@string/screen_on_memory_reclaim_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.GlobalSettingSwitchPreference
+            android:key="launch_freezer_enabled"
+            android:title="@string/launch_freezer_title"
+            android:summary="@string/launch_freezer_summary"
             android:defaultValue="false" />
 
         <!-- Pocket Judge -->

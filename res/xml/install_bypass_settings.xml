@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+     Copyright (C) 2026 Lunaris AOSP
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/install_bypass_title">
+
+    <PreferenceCategory
+        android:title="@string/install_bypass_category_install">
+
+        <org.lunaris.settings.preferences.GlobalSettingSwitchPreference
+            android:key="pm_downgrade_allowed"
+            android:title="@string/install_bypass_bypass_downgrade_title"
+            android:summary="@string/install_bypass_bypass_downgrade_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.installbypass.bypass_min_sdk"
+            android:title="@string/install_bypass_bypass_min_sdk_title"
+            android:summary="@string/install_bypass_bypass_min_sdk_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.installbypass.bypass_resource_arsc"
+            android:title="@string/install_bypass_bypass_resource_arsc_title"
+            android:summary="@string/install_bypass_bypass_resource_arsc_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/install_bypass_category_signature">
+
+        <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.installbypass.bypass_verification"
+            android:title="@string/install_bypass_bypass_verification_title"
+            android:summary="@string/install_bypass_bypass_verification_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.installbypass.bypass_digest"
+            android:title="@string/install_bypass_bypass_digest_title"
+            android:summary="@string/install_bypass_bypass_digest_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.installbypass.bypass_exact_sig_match"
+            android:title="@string/install_bypass_bypass_exact_sig_match_title"
+            android:summary="@string/install_bypass_bypass_exact_sig_match_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.installbypass.use_previous_signatures"
+            android:dependency="persist.sys.installbypass.bypass_verification"
+            android:title="@string/install_bypass_use_previous_signatures_title"
+            android:summary="@string/install_bypass_use_previous_signatures_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.installbypass.bypass_shared_user"
+            android:dependency="persist.sys.installbypass.bypass_digest"
+            android:title="@string/install_bypass_bypass_shared_user_title"
+            android:summary="@string/install_bypass_bypass_shared_user_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/install_bypass_category_verification_and_system">
+
+        <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.installbypass.allow_hidden_apis_for_system_apps"
+            android:title="@string/install_bypass_allow_hidden_apis_title"
+            android:summary="@string/install_bypass_allow_hidden_apis_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.installbypass.disable_verification_agent"
+            android:title="@string/install_bypass_disable_verification_agent_title"
+            android:summary="@string/install_bypass_disable_verification_agent_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.installbypass.disable_developer_verification"
+            android:title="@string/install_bypass_disable_developer_verification_title"
+            android:summary="@string/install_bypass_disable_developer_verification_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="install_bypass_footer"
+        android:title="@string/install_bypass_footer"
+        android:selectable="false" />
+
+</PreferenceScreen>

@@ -12,6 +12,7 @@ import android.content.Intent
 import android.os.Bundle
 import android.os.UserHandle
 import android.provider.Settings
+import android.security.trickystore.TrickyStoreService
 import android.util.Base64
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
@@ -271,7 +272,10 @@ class TrickyStore : SettingsPreferenceFragment() {
 
         val targetContent = Settings.Secure.getString(
             requireContext().contentResolver, TARGET_KEY)
-        val targetCount = targetContent?.lines()?.count { it.isNotBlank() } ?: 0
+        val targetCount = targetContent?.lines()?.count { line ->
+            val t = line.trim()
+            t.isNotEmpty() && !t.startsWith("#") && !t.endsWith("-")
+        } ?: 0
 
         findPreference<Preference>("ts_import_keybox")?.summary =
             if (keyboxExists) getString(R.string.ts_keybox_installed)
@@ -791,7 +795,7 @@ class TrickyStore : SettingsPreferenceFragment() {
         var auto = 0; var cert = 0; var leaf = 0
         content.lines().forEach { line ->
             val t = line.trim()
-            if (t.isNotBlank()) when {
+            if (t.isNotEmpty() && !t.startsWith("#") && !t.endsWith("-")) when {
                 t.endsWith("!") -> cert++
                 t.endsWith("?") -> leaf++
                 else            -> auto++
@@ -874,26 +878,24 @@ class TrickyStore : SettingsPreferenceFragment() {
      *       all=2026-07-05
      */
     private fun isValidPatchContent(value: String): Boolean {
-        val dateRe    = Regex("""\d{4}-\d{2}-\d{2}""")
-        val templateRe = Regex("""YYYY-MM-\d{2}""")
-        if (dateRe.matches(value.trim())) return true
-        if (templateRe.matches(value.trim())) return true
-        return value.lines()
-            .filter { it.isNotBlank() && !it.trim().startsWith("#") }
-            .all { line ->
-                val t = line.trim()
-                when {
-                    t.startsWith("[") && t.endsWith("]") -> true  // section header
-                    t.contains("=") -> {
-                        val v = t.substringAfter("=").trim()
-                        dateRe.matches(v) ||
-                        templateRe.matches(v) ||
-                        v.equals("no", ignoreCase = true) ||
-                        v.equals("prop", ignoreCase = true)
-                    }
-                    else -> false
+        val trimmed = value.trim()
+        if (TrickyStoreService.isValidPatchValue(trimmed)) return true
+        val validKeys = setOf("system", "vendor", "boot", "all")
+        val lines = trimmed.lines().filter { it.isNotBlank() && !it.trim().startsWith("#") }
+        if (lines.isEmpty()) return false
+        return lines.all { line ->
+            val t = line.trim()
+            when {
+                t.startsWith("[") && t.endsWith("]")
+                        && t.substring(1, t.length - 1).isNotBlank() -> true
+                t.contains("=") -> {
+                    val key = t.substringBefore("=").trim().lowercase(Locale.ROOT)
+                    val v = t.substringAfter("=").trim()
+                    key in validKeys && TrickyStoreService.isValidPatchValue(v)
                 }
+                else -> TrickyStoreService.isValidPatchValue(t)
             }
+        }
     }
 
     private fun showPatchDateDialog() {

@@ -24,6 +24,19 @@
         android:defaultValue="false" />
 
     <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+        android:key="ax_dynamic_bar_keyguard_show_on_aod"
+        android:title="@string/show_on_aod_title"
+        android:summary="@string/dynamic_bar_keyguard_show_on_aod_summary"
+        android:defaultValue="true" />
+
+    <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+        android:key="ax_dynamic_bar_keyguard_large_chips"
+        android:title="@string/dynamic_bar_keyguard_large_chips"
+        android:summary="@string/dynamic_bar_keyguard_large_chips_summary"
+        android:defaultValue="false"
+        android:dependency="ax_dynamic_bar_lockscreen_enabled" />
+
+    <org.lunaris.settings.preferences.SecureSettingSwitchPreference
         android:key="ax_dynamic_bar_keyguard_coloros_style"
         android:title="@string/dynamic_bar_keyguard_coloros_style"
         android:summary="@string/dynamic_bar_keyguard_coloros_style_summary"

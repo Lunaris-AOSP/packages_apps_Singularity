@@ -24,6 +24,11 @@
     <string name="system_blur_rim_glass_edge_width_title">Glass bevel depth</string>
     <string name="system_blur_rim_glass_edge_pow_title">Edge sharpness</string>
     <string name="system_blur_rim_glass_edge_pow_summary">Higher values concentrate the specular highlight closer to the outer edge</string>
+    <string name="system_blur_rim_liquid_refraction_title">Liquid refraction</string>
+    <string name="system_blur_rim_liquid_refraction_summary">Warps background content along the curved glass border</string>
+    <string name="system_blur_rim_liquid_bevel_width_title">Refraction bevel width</string>
+    <string name="system_blur_rim_liquid_chroma_title">Edge chromatic dispersion</string>
+    <string name="system_blur_rim_liquid_chroma_summary">Adds prismatic RGB color separation at refracting edges</string>
 
     <!-- System blur live preview and current values UI -->
     <string name="system_blur_preview_title">Blur preview</string>

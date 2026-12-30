@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 ASCP OS
+    SPDX-FileCopyrightText: 2026 Lunaris AOSP
+    SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:key="link_cleaner_settings"
+    android:title="@string/link_cleaner_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="link_cleaner_intro"
+        android:title="@string/link_cleaner_intro"
+        settings:searchable="false" />
+
+    <lineageos.preference.SecureSettingMainSwitchPreference
+        android:key="link_cleaner_enabled"
+        android:title="@string/link_cleaner_main_switch_title"
+        android:defaultValue="true" />
+
+    <PreferenceCategory
+        android:key="link_cleaner_tool_category"
+        android:title="@string/link_cleaner_tool_title">
+
+        <com.android.settingslib.widget.LayoutPreference
+            android:key="link_cleaner_tool"
+            android:layout="@layout/link_cleaner_tool"
+            android:selectable="false"
+            settings:searchable="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="link_cleaner_modules"
+        android:title="@string/link_cleaner_modules_title">
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="link_cleaner_shorteners"
+            android:title="@string/link_cleaner_shorteners_title"
+            android:summary="@string/link_cleaner_shorteners_summary"
+            android:defaultValue="true"
+            android:dependency="link_cleaner_enabled" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="link_cleaner_trackers"
+            android:title="@string/link_cleaner_trackers_title"
+            android:summary="@string/link_cleaner_trackers_summary"
+            android:defaultValue="true"
+            android:dependency="link_cleaner_enabled" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="link_cleaner_redirection"
+            android:title="@string/link_cleaner_redirection_title"
+            android:summary="@string/link_cleaner_redirection_summary"
+            android:defaultValue="false"
+            android:dependency="link_cleaner_enabled" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="link_cleaner_builtin_rules"
+            android:title="@string/link_cleaner_builtin_rules_title"
+            android:summary="@string/link_cleaner_builtin_rules_summary"
+            android:defaultValue="true"
+            android:dependency="link_cleaner_enabled" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="link_cleaner_behavior"
+        android:title="@string/link_cleaner_behavior_title">
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="link_cleaner_clipboard_action"
+            android:title="@string/link_cleaner_clipboard_action_title"
+            android:summary="@string/link_cleaner_clipboard_action_summary"
+            android:defaultValue="true"
+            android:dependency="link_cleaner_enabled" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="link_cleaner_open_in_browser"
+            android:title="@string/link_cleaner_open_in_browser_title"
+            android:summary="@string/link_cleaner_open_in_browser_summary"
+            android:defaultValue="false"
+            android:dependency="link_cleaner_enabled" />
+
+        <Preference
+            android:key="link_cleaner_clear_clipboard"
+            android:title="@string/link_cleaner_clear_clipboard_title"
+            android:persistent="false" />
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="link_cleaner_footer"
+        android:title="@string/link_cleaner_footer"
+        android:selectable="false"
+        settings:searchable="false" />
+</PreferenceScreen>

@@ -108,7 +108,7 @@ class EssentialNotificationsSettings : Fragment() {
 
 private const val ESSENTIAL_APP_LIST_KEY = "essential_app_list"
 
-private data class AppItem(
+internal data class AppItem(
     val packageName: String,
     val label: String,
     val icon: Drawable,
@@ -364,6 +364,14 @@ private fun EssentialNotificationsContent(context: Context) {
                     }
                 }
             }
+
+            Spacer(modifier = Modifier.height(16.dp))
+
+            EssentialContactsSection(context)
+
+            Spacer(modifier = Modifier.height(16.dp))
+
+            EssentialRulesSection(context, allApps)
 
             Spacer(modifier = Modifier.height(180.dp))
         }

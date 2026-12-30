@@ -86,6 +86,7 @@ class DynamicBar : SettingsPreferenceFragment() {
     }
 
     private fun updateKeyguardSubPrefsVisibility(keyguardEnabled: Boolean) {
+        findPreference<Preference>(SETTINGS_KEY_LARGE_CHIPS)?.isVisible = keyguardEnabled
         findPreference<Preference>(SETTINGS_KEY_COLOROS_STYLE)?.isVisible = keyguardEnabled
         findPreference<Preference>(SETTINGS_KEY_BATTERY_CHIP_MODE)?.isVisible = keyguardEnabled
     }
@@ -181,6 +182,8 @@ class DynamicBar : SettingsPreferenceFragment() {
         private const val SETTINGS_KEY_COMPACT_NOTIFICATIONS = "ax_dynamic_bar_compact_notifications"
         private const val SETTINGS_KEY_BATTERY_CHIP_MODE = "ax_dynamic_bar_keyguard_battery_chip_mode"
         private const val SETTINGS_KEY_COLOROS_STYLE = "ax_dynamic_bar_keyguard_coloros_style"
+        private const val SETTINGS_KEY_SHOW_ON_AOD = "ax_dynamic_bar_keyguard_show_on_aod"
+        private const val SETTINGS_KEY_LARGE_CHIPS = "ax_dynamic_bar_keyguard_large_chips"
 
         @JvmStatic
         fun reset(context: Context) {
@@ -195,6 +198,14 @@ class DynamicBar : SettingsPreferenceFragment() {
             )
             Settings.Secure.putIntForUser(
                 resolver, SETTINGS_KEY_COLOROS_STYLE, 0,
+                UserHandle.USER_CURRENT
+            )
+            Settings.Secure.putIntForUser(
+                resolver, SETTINGS_KEY_SHOW_ON_AOD, 1,
+                UserHandle.USER_CURRENT
+            )
+            Settings.Secure.putIntForUser(
+                resolver, SETTINGS_KEY_LARGE_CHIPS, 0,
                 UserHandle.USER_CURRENT
             )
         }

@@ -16,6 +16,18 @@
         android:summary="@string/dialog_blur_summary"
         android:defaultValue="true" />
 
+    <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+        android:key="toast_blur_enabled"
+        android:title="@string/toast_blur_title"
+        android:summary="@string/toast_blur_summary"
+        android:defaultValue="true" />
+
+    <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+        android:key="power_menu_blur_enabled"
+        android:title="@string/power_menu_blur_title"
+        android:summary="@string/power_menu_blur_summary"
+        android:defaultValue="true" />
+
     <PreferenceCategory android:title="@string/system_blur_tint_category">
         <org.lunaris.settings.preferences.GlobalSettingSwitchPreference
             android:key="ax_blur_tint_override_enabled"
@@ -238,6 +250,38 @@
             settings:min="5"
             android:max="80"
             android:defaultValue="30"
+            settings:continuousUpdates="true"
+            android:dependency="ax_blur_rim_enabled" />
+
+        <org.lunaris.settings.preferences.GlobalSettingSeekBarPreference
+            android:key="ax_blur_rim_liquid_refraction"
+            android:title="@string/system_blur_rim_liquid_refraction_title"
+            android:summary="@string/system_blur_rim_liquid_refraction_summary"
+            settings:min="0"
+            android:max="200"
+            android:defaultValue="100"
+            settings:units="%"
+            settings:continuousUpdates="true"
+            android:dependency="ax_blur_rim_enabled" />
+
+        <org.lunaris.settings.preferences.GlobalSettingTenthSeekBarPreference
+            android:key="ax_blur_rim_liquid_bevel_width"
+            android:title="@string/system_blur_rim_liquid_bevel_width_title"
+            settings:min="20"
+            android:max="400"
+            android:defaultValue="180"
+            settings:units="dp"
+            settings:continuousUpdates="true"
+            android:dependency="ax_blur_rim_enabled" />
+
+        <org.lunaris.settings.preferences.GlobalSettingSeekBarPreference
+            android:key="ax_blur_rim_liquid_chroma"
+            android:title="@string/system_blur_rim_liquid_chroma_title"
+            android:summary="@string/system_blur_rim_liquid_chroma_summary"
+            settings:min="0"
+            android:max="100"
+            android:defaultValue="40"
+            settings:units="%"
             settings:continuousUpdates="true"
             android:dependency="ax_blur_rim_enabled" />
     </PreferenceCategory>

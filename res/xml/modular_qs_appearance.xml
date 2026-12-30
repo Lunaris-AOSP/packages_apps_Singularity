@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 Lunaris AOSP
+    SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:title="@string/modular_qs_appearance_title">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="modular_qs_preview"
+        android:layout="@layout/modular_qs_preview"
+        android:selectable="false"
+        app:allowDividerBelow="false"
+        settings:searchable="false" />
+
+    <PreferenceCategory android:title="@string/modular_qs_header_category">
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_compact_style"
+            android:title="@string/modular_qs_compact_style"
+            android:summary="@string/modular_qs_compact_style_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_show_weather"
+            android:title="@string/modular_qs_weather"
+            android:summary="@string/modular_qs_weather_summary"
+            android:defaultValue="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_show_carrier_label"
+            android:title="@string/modular_qs_show_carrier_label"
+            android:defaultValue="true" />
+
+        <EditTextPreference
+            android:key="ax_qs_custom_carrier_label"
+            android:title="@string/modular_qs_custom_carrier_label"
+            android:dialogMessage="@string/modular_qs_custom_carrier_label_hint"
+            android:persistent="false" />
+
+        <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+            android:key="qs_show_data_usage_tile"
+            android:title="@string/modular_qs_data_usage"
+            android:summary="@string/modular_qs_data_usage_summary"
+            android:defaultValue="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_auto_hide_tile_page_indicator"
+            android:title="@string/modular_qs_auto_hide_page_indicator"
+            android:summary="@string/modular_qs_auto_hide_page_indicator_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/modular_qs_tiles_category">
+
+        <org.lunaris.settings.preferences.SecureSettingListPreference
+            android:key="ax_qs_tile_style"
+            android:title="@string/modular_qs_tile_shape"
+            android:entries="@array/modular_qs_tile_shape_entries"
+            android:entryValues="@array/modular_qs_tile_shape_values"
+            android:summary="%s"
+            android:defaultValue="0" />
+
+        <org.lunaris.settings.preferences.SecureSettingListPreference
+            android:key="lunaris_qs_bluetooth_tile_style"
+            android:title="@string/modular_qs_bluetooth_tile_style"
+            android:entries="@array/modular_qs_bluetooth_style_entries"
+            android:entryValues="@array/modular_qs_two_values"
+            android:summary="%s"
+            android:defaultValue="0" />
+
+        <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+            android:key="dual_target_tile_style"
+            android:title="@string/modular_qs_dual_target"
+            android:summary="@string/modular_qs_dual_target_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_icon_only_active_color"
+            android:title="@string/modular_qs_icon_only_active_color"
+            android:summary="@string/modular_qs_icon_only_active_color_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/modular_qs_sliders_category">
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_show_slider_percentage"
+            android:title="@string/modular_qs_percentages"
+            android:summary="@string/modular_qs_percentages_summary"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="modular_qs_step_based_volume"
+            android:title="@string/modular_qs_step_based_volume"
+            android:summary="@string/modular_qs_step_based_volume_summary"
+            android:persistent="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="lunaris_qs_fluid_slider_animation"
+            android:title="@string/modular_qs_fluid_slider_animation"
+            android:summary="@string/modular_qs_fluid_slider_animation_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="lunaris_qs_arc_flashlight"
+            android:title="@string/modular_qs_arc_flashlight"
+            android:summary="@string/modular_qs_arc_flashlight_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/modular_qs_media_category">
+
+        <org.lunaris.settings.preferences.SecureSettingListPreference
+            android:key="ax_qs_media_style"
+            android:title="@string/modular_qs_media_style"
+            android:entries="@array/modular_qs_media_style_entries"
+            android:entryValues="@array/modular_qs_three_values"
+            android:summary="%s"
+            android:defaultValue="0" />
+
+        <org.lunaris.settings.preferences.SecureSettingListPreference
+            android:key="ax_qs_media_wide_style"
+            android:title="@string/modular_qs_media_wide_style"
+            android:entries="@array/modular_qs_media_wide_style_entries"
+            android:entryValues="@array/modular_qs_four_values"
+            android:summary="%s"
+            android:defaultValue="0" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_media_motion_art"
+            android:title="@string/modular_qs_media_motion_art"
+            android:summary="@string/modular_qs_media_motion_art_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_media_tile_status_glow"
+            android:title="@string/modular_qs_media_tile_glow"
+            android:summary="@string/modular_qs_media_tile_glow_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_notification_media_status_glow"
+            android:title="@string/modular_qs_notification_media_glow"
+            android:summary="@string/modular_qs_notification_media_glow_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/modular_qs_strokes_category">
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_tile_stroke_style"
+            android:title="@string/modular_qs_tile_stroke"
+            android:summary="@string/modular_qs_tile_stroke_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_tile_stroke_width"
+            android:title="@string/modular_qs_tile_stroke_width"
+            settings:min="1"
+            android:max="12"
+            android:defaultValue="7"
+            settings:units="dp"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_slider_stroke_style"
+            android:title="@string/modular_qs_slider_stroke"
+            android:summary="@string/modular_qs_slider_stroke_summary"
+            android:defaultValue="false" />
+
+        <org.lunaris.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_qs_slider_stroke_width"
+            android:title="@string/modular_qs_slider_stroke_width"
+            settings:min="1"
+            android:max="12"
+            android:defaultValue="4"
+            settings:units="dp"
+            settings:continuousUpdates="true" />
+
+        <org.lunaris.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_qs_cos_tile_bg"
+            android:title="@string/modular_qs_cos_tile_bg"
+            android:summary="@string/modular_qs_cos_tile_bg_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

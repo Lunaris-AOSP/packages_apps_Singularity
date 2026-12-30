@@ -16,6 +16,10 @@
 
 package org.lunaris.settings.fragments.statusbar
 
+import com.android.internal.util.lunaris.LunarisBarSettings
+
+internal const val LUNARIS_BAR_ORIGINAL = -1
+
 internal data class LunarisBarOption(
     val key: String,
     val kind: String = "switch",
@@ -88,10 +92,17 @@ internal val lunarisBarShapeNames =
         "heart",
     )
 
+internal val lunarisBarGestureOptions =
+    listOf(
+        LunarisBarOption("expanded_swipe_dismiss"),
+    )
+
 internal val lunarisBarGestureActions =
     listOf(
         "none",
         "expand",
+        "expand_stacked",
+        "dismiss",
         "open_app",
         "next_card",
         "previous_card",
@@ -121,6 +132,7 @@ internal val lunarisBarAppearanceOptions =
     listOf(
         LunarisBarOption("theme", "choice", choices = listOf("follow_system", "light", "dark")),
         LunarisBarOption("capsule_blur"),
+        LunarisBarOption("expanded_depth", default = 1),
         LunarisBarOption("mini_shape", "choice", 2, choices = lunarisBarShapeNames),
         LunarisBarOption("card_icon_shape", "choice", 2, choices = lunarisBarShapeNames),
         LunarisBarOption("card_button_shape", "choice", 20, choices = lunarisBarShapeNames),
@@ -189,7 +201,9 @@ internal val lunarisBarMotionOptions =
         LunarisBarOption(
             "animation_style",
             "choice",
-            choices = listOf("fruit", "robot", "coloros"),
+            choices = listOf("original", "fruit", "robot", "coloros", "morph"),
+            values =
+                listOf(LUNARIS_BAR_ORIGINAL, 0, 1, 2, LunarisBarSettings.ANIMATION_STYLE_MORPH),
         ),
         LunarisBarOption("animation_speed", "slider", 100, 50, 200),
         LunarisBarOption(
@@ -199,9 +213,23 @@ internal val lunarisBarMotionOptions =
             choices = listOf("no_bounce", "normal_bounce", "high_bounce"),
         ),
         LunarisBarOption("status_glow", default = 1),
+        LunarisBarOption("progress_glow"),
         LunarisBarOption("reduce_motion"),
         LunarisBarOption("haptics", default = 1),
         LunarisBarOption("mini_fade", default = 1),
+    )
+
+internal val lunarisBarMorphMediaStyleOption =
+    LunarisBarOption(
+        "morph_media_style",
+        "choice",
+        default = LunarisBarSettings.MORPH_MEDIA_STYLE_STANDARD,
+        choices = listOf("standard", "glow"),
+        values =
+            listOf(
+                LunarisBarSettings.MORPH_MEDIA_STYLE_STANDARD,
+                LunarisBarSettings.MORPH_MEDIA_STYLE_GLOW,
+            ),
     )
 
 internal val lunarisBarMediaOptions =
@@ -209,8 +237,9 @@ internal val lunarisBarMediaOptions =
         LunarisBarOption(
             "media_background",
             "choice",
-            default = 2,
-            choices = listOf("none", "cover", "blurred_cover", "waves", "gradient"),
+            choices =
+                listOf("glass_glow", "none", "cover", "blurred_cover", "waves", "gradient"),
+            values = listOf(LUNARIS_BAR_ORIGINAL, 0, 1, 2, 3, 4),
         ),
         LunarisBarOption("artwork_shape", "choice", 4, choices = lunarisBarShapeNames),
         LunarisBarOption("media_button_shape", "choice", 2, choices = lunarisBarShapeNames),
@@ -252,6 +281,11 @@ internal val lunarisBarFeatureKeys =
         "timer",
         "audio_recording",
         "now_playing",
+        "recent_apps",
+        "weather",
+        "weather_alerts",
+        "calendar",
+        "steps",
         "media_controls",
         "screen_recording",
         "alarms",

@@ -8,8 +8,11 @@ package org.lunaris.settings.preferences;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.graphics.PorterDuff;
+import android.os.Handler;
+import android.os.Looper;
 import androidx.core.content.res.TypedArrayUtils;
 import androidx.preference.*;
+import androidx.recyclerview.widget.RecyclerView;
 import android.util.AttributeSet;
 import android.util.Log;
 import android.view.View;
@@ -48,8 +51,10 @@ public class CustomSeekBarPreference extends Preference implements SeekBar.OnSee
     protected ImageView mPlusImageView;
     protected SeekBar mSeekBar;
 
+    private static final Handler sHandler = new Handler(Looper.getMainLooper());
     protected boolean mTrackingTouch = false;
     protected int mTrackingValue;
+    private Runnable mPendingCommit;
 
     public CustomSeekBarPreference(Context context, AttributeSet attrs, int defStyleAttr, int defStyleRes) {
         super(context, attrs, defStyleAttr, defStyleRes);
@@ -144,6 +149,7 @@ public class CustomSeekBarPreference extends Preference implements SeekBar.OnSee
             Log.e(TAG, "Error binding view: " + ex.toString());
         }
 
+        mSeekBar.setOnSeekBarChangeListener(null);
         mSeekBar.setMax(getSeekValue(mMaxValue));
         mSeekBar.setProgress(getSeekValue(mValue));
         mSeekBar.setEnabled(isEnabled());
@@ -232,27 +238,32 @@ public class CustomSeekBarPreference extends Preference implements SeekBar.OnSee
                 }
             }
         }
+        final boolean enabled = isEnabled();
         if (mResetImageView != null) {
-            if (!mDefaultValueExists || mValue == mDefaultValue || mTrackingTouch)
+            if (!enabled || !mDefaultValueExists || mValue == mDefaultValue || mTrackingTouch)
                 mResetImageView.setVisibility(View.INVISIBLE);
             else
                 mResetImageView.setVisibility(View.VISIBLE);
+            mResetImageView.setEnabled(enabled);
         }
+        final boolean minusDisabled = !enabled || mValue == mMinValue || mTrackingTouch;
+        final boolean plusDisabled = !enabled || mValue == mMaxValue || mTrackingTouch;
+        final int disabledColor = (minusDisabled || plusDisabled)
+                ? Utils.getColorAttrDefaultColor(getContext(), android.R.attr.textColorTertiary)
+                : 0;
         if (mMinusImageView != null) {
-            if (mValue == mMinValue || mTrackingTouch) {
+            if (minusDisabled) {
                 mMinusImageView.setClickable(false);
-                mMinusImageView.setColorFilter(Utils.getColorAttrDefaultColor(getContext(), android.R.attr.textColorTertiary),
-                    PorterDuff.Mode.SRC_IN);
+                mMinusImageView.setColorFilter(disabledColor, PorterDuff.Mode.SRC_IN);
             } else {
                 mMinusImageView.setClickable(true);
                 mMinusImageView.clearColorFilter();
             }
         }
         if (mPlusImageView != null) {
-            if (mValue == mMaxValue || mTrackingTouch) {
+            if (plusDisabled) {
                 mPlusImageView.setClickable(false);
-                mPlusImageView.setColorFilter(Utils.getColorAttrDefaultColor(getContext(), android.R.attr.textColorTertiary),
-                    PorterDuff.Mode.SRC_IN);
+                mPlusImageView.setColorFilter(disabledColor, PorterDuff.Mode.SRC_IN);
             } else {
                 mPlusImageView.setClickable(true);
                 mPlusImageView.clearColorFilter();
@@ -287,6 +298,7 @@ public class CustomSeekBarPreference extends Preference implements SeekBar.OnSee
 
     @Override
     public void onStartTrackingTouch(SeekBar seekBar) {
+        cancelPendingCommit();
         mTrackingValue = mValue;
         mTrackingTouch = true;
     }
@@ -294,9 +306,54 @@ public class CustomSeekBarPreference extends Preference implements SeekBar.OnSee
     @Override
     public void onStopTrackingTouch(SeekBar seekBar) {
         mTrackingTouch = false;
-        if (!mContinuousUpdates)
-            onProgressChanged(mSeekBar, getSeekValue(mTrackingValue), false);
-        notifyChanged();
+        if (!mContinuousUpdates) {
+            final int seekValue = getSeekValue(mTrackingValue);
+            if (isInLayoutOrScroll(seekBar)) {
+                updateValueViews();
+                cancelPendingCommit();
+                mPendingCommit = () -> {
+                    mPendingCommit = null;
+                    if (!mTrackingTouch) {
+                        onProgressChanged(mSeekBar, seekValue, false);
+                        final int targetProgress = getSeekValue(mValue);
+                        if (mSeekBar != null && mSeekBar.getProgress() != targetProgress) {
+                            mSeekBar.setOnSeekBarChangeListener(null);
+                            mSeekBar.setProgress(targetProgress);
+                            mSeekBar.setOnSeekBarChangeListener(this);
+                        }
+                        updateValueViews();
+                    }
+                };
+                sHandler.post(mPendingCommit);
+                return;
+            }
+            onProgressChanged(mSeekBar, seekValue, false);
+        }
+        updateValueViews();
+    }
+
+    @Override
+    public void onDetached() {
+        cancelPendingCommit();
+        super.onDetached();
+    }
+
+    private void cancelPendingCommit() {
+        if (mPendingCommit != null) {
+            sHandler.removeCallbacks(mPendingCommit);
+            mPendingCommit = null;
+        }
+    }
+
+    private static boolean isInLayoutOrScroll(View view) {
+        if (view == null) return false;
+        if (view.isInLayout()) return true;
+        for (ViewParent parent = view.getParent(); parent != null; parent = parent.getParent()) {
+            if (parent instanceof RecyclerView) {
+                return ((RecyclerView) parent).isComputingLayout();
+            }
+        }
+        return false;
     }
 
     @Override
