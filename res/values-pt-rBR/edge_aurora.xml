@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2024-2026 Lunaris AOSP -->
+<resources>
+    <string name="edge_aurora_title">Edge Aurora</string>
+    <string name="edge_aurora_enable">Usar Edge Aurora</string>
+    <string name="edge_aurora_summary">Cada app brilha na sua própria cor. Toque ou segure para espiar.</string>
+    <string name="edge_aurora_instructions">Adicione apps ou grupos abaixo. Use a ação selecionada de tocar ou segurar para abrir o painel de notificações de um brilho, expandir uma notificação para ler e responder quando o app oferecer suporte. Com Tocar selecionado, segure um brilho para movê-lo. Você também pode mover os brilhos na prévia das configurações. Puxe um painel para dentro ou toque em Flutuar para criar uma bolha móvel; arraste-a de volta sobre o brilho para encaixá-la ou sobre Limpar para dispensar as notificações. O Edge Aurora pode funcionar junto com a Luz nas bordas e pausa automaticamente enquanto o GameSpace estiver ativo.</string>
+    <string name="edge_aurora_glows">Seus brilhos</string>
+    <string name="edge_aurora_add">Adicionar brilho</string>
+    <string name="edge_aurora_add_app">Adicionar app</string>
+    <string name="edge_aurora_add_group">Novo grupo</string>
+    <string name="edge_aurora_group_summary">Dê a vários apps uma única cor e um só lugar na borda</string>
+    <string name="edge_aurora_new_group">Novo grupo</string>
+    <string name="edge_aurora_search">Pesquisar apps</string>
+    <string name="edge_aurora_loading">Carregando apps…</string>
+    <string name="edge_aurora_no_apps">Nenhum app encontrado</string>
+    <string name="edge_aurora_no_user_apps">Nenhum app para mostrar. Ative Mostrar apps do sistema para ver todos os apps.</string>
+    <plurals name="edge_aurora_picker_app_count">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d apps</item>
+    </plurals>
+    <string name="edge_aurora_picker_selected">%1$s · %2$d selecionados</string>
+    <string name="edge_aurora_unavailable_app">App indisponível</string>
+    <string name="edge_aurora_save_failed">Não foi possível salvar a seleção de apps. Tente novamente.</string>
+    <string name="edge_aurora_limit">Não é possível salvar mais configurações de brilho. Remova um brilho ou grupo sem uso e tente novamente.</string>
+    <string name="edge_aurora_interaction">Interação</string>
+    <string name="edge_aurora_auto_hide">Ocultar brilhos automaticamente</string>
+    <string name="edge_aurora_auto_hide_summary">Ocultar os brilhos após o tempo selecionado. As notificações continuam no painel.</string>
+    <string name="edge_aurora_auto_hide_timeout">Ocultar após</string>
+    <string name="edge_aurora_popup_blur">Desfocar pop-up de notificação</string>
+    <string name="edge_aurora_popup_blur_summary">Usar desfoque atrás dos painéis de notificação. Desative para usar um fundo sólido.</string>
+    <string name="edge_aurora_open_action">Abrir painel de notificações</string>
+    <string-array name="edge_aurora_open_action_entries">
+        <item>Tocar na luz</item>
+        <item>Segurar a luz</item>
+    </string-array>
+    <string name="edge_aurora_auto_peek">Abrir ao receber</string>
+    <string name="edge_aurora_auto_peek_summary">Mostrar automaticamente um painel rápido para novas notificações com o dispositivo desbloqueado</string>
+    <string name="edge_aurora_peek_timeout">Recolher após</string>
+    <string name="edge_aurora_only_edge">Apenas na borda</string>
+    <string name="edge_aurora_only_edge_summary">Substituir banners flutuantes dos apps configurados enquanto o Edge Aurora estiver visível. Os sons e o painel de notificações continuam funcionando normalmente.</string>
+    <string name="edge_aurora_quiet">Silencioso durante o uso</string>
+    <string name="edge_aurora_quiet_summary">Pausar os brilhos enquanto os apps selecionados estiverem abertos. As notificações pendentes aparecem quando você sair.</string>
+    <string name="edge_aurora_screen">Tela de bloqueio e tela desligada</string>
+    <string name="edge_aurora_lock_screen">Brilhar na tela de bloqueio</string>
+    <string name="edge_aurora_lock_screen_summary">Seguir as configurações de visibilidade e privacidade das notificações na tela de bloqueio</string>
+    <string name="edge_aurora_wake">Brilho ambiente para notificações</string>
+    <string name="edge_aurora_wake_summary">Mostrar brevemente seus brilhos em uma tela ambiente escura e suave. Mantém a tela apagada quando o sensor de proximidade estiver coberto.</string>
+    <string name="edge_aurora_brightness">Intensidade do brilho ambiente</string>
+    <string name="edge_aurora_timeout">Duração do brilho ambiente</string>
+    <string name="edge_aurora_clock">Mostrar o relógio</string>
+    <string name="edge_aurora_profile_enabled">Ativar este brilho</string>
+    <string name="edge_aurora_name">Nome do grupo</string>
+    <string name="edge_aurora_members">Apps neste grupo</string>
+    <string name="edge_aurora_drag_hint">Arraste o brilho na prévia ou toque em outra borda. Brilhos sobrepostos dividem o espaço quando acendem juntos.</string>
+    <string name="edge_aurora_appearance">Aparência</string>
+    <string name="edge_aurora_edge">Borda</string>
+    <string name="edge_aurora_palette">Predefinições de cor</string>
+    <string name="edge_aurora_color">Cor personalizada</string>
+    <string name="edge_aurora_recent_colors">Cores personalizadas recentes</string>
+    <string name="edge_aurora_motion">Animação</string>
+    <string name="edge_aurora_shape">Forma</string>
+    <string name="edge_aurora_position">Posição</string>
+    <string name="edge_aurora_length">Comprimento</string>
+    <string name="edge_aurora_thickness">Espessura</string>
+    <string name="edge_aurora_bloom">Difusão</string>
+    <string name="edge_aurora_try">Testar neste dispositivo</string>
+    <string name="edge_aurora_try_summary">Mostrar este brilho por seis segundos</string>
+    <string name="edge_aurora_notification_settings">Configurações de notificação do app</string>
+    <string name="edge_aurora_remove">Remover brilho</string>
+    <string name="edge_aurora_preview_description">Prévia ao vivo do Edge Aurora</string>
+    <string name="edge_aurora_profile_summary">%1$s · %2$s · %3$s</string>
+    <string name="edge_aurora_on">Ativado</string>
+    <string name="edge_aurora_off">Desativado</string>
+    <string name="edge_aurora_members_count">%1$d apps</string>
+    <string-array name="edge_aurora_edges">
+        <item>Esquerda</item>
+        <item>Direita</item>
+        <item>Superior</item>
+        <item>Inferior</item>
+    </string-array>
+    <string-array name="edge_aurora_motions">
+        <item>Respiração</item>
+        <item>Aurora</item>
+        <item>Cometa</item>
+        <item>Pulso</item>
+        <item>Brasa</item>
+        <item>Neon</item>
+        <item>Onda</item>
+    </string-array>
+    <string-array name="edge_aurora_motion_descriptions">
+        <item>Uma ondulação lenta e suave de luz</item>
+        <item>Tons vizinhos deslizam e se misturam</item>
+        <item>Uma ponta brilhante percorre a borda deixando um rastro de luz</item>
+        <item>Uma batida irradia a partir do centro</item>
+        <item>Faíscas quentes cintilam ao longo da faixa</item>
+        <item>Um tubo nítido de luz com cintilação sutil</item>
+        <item>Faixas suaves de luz deslizam pela borda</item>
+    </string-array>
+    <string-array name="edge_aurora_colors">
+        <item>Rosa</item>
+        <item>Coral</item>
+        <item>Dourado</item>
+        <item>Menta</item>
+        <item>Ciano</item>
+        <item>Azul</item>
+        <item>Violeta</item>
+        <item>Lavanda</item>
+        <item>Magenta</item>
+        <item>Branco</item>
+    </string-array>
+    <string-array name="edge_aurora_peek_time_entries">
+        <item>2 segundos</item>
+        <item>3 segundos</item>
+        <item>4 segundos</item>
+        <item>5 segundos</item>
+        <item>6 segundos</item>
+        <item>7 segundos</item>
+        <item>8 segundos</item>
+        <item>9 segundos</item>
+        <item>10 segundos</item>
+        <item>11 segundos</item>
+        <item>12 segundos</item>
+        <item>13 segundos</item>
+        <item>14 segundos</item>
+        <item>15 segundos</item>
+        <item>16 segundos</item>
+        <item>17 segundos</item>
+        <item>18 segundos</item>
+        <item>19 segundos</item>
+        <item>20 segundos</item>
+        <item>21 segundos</item>
+        <item>22 segundos</item>
+        <item>23 segundos</item>
+        <item>24 segundos</item>
+        <item>25 segundos</item>
+        <item>26 segundos</item>
+        <item>27 segundos</item>
+        <item>28 segundos</item>
+        <item>29 segundos</item>
+        <item>30 segundos</item>
+        <item>Até fechar</item>
+    </string-array>
+</resources>

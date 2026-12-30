@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2016-2025 crDroid Android Project
+     Copyright (C) 2024-2026 Lunaris AOSP
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <string-array name="wallpaper_effect_entries">
+        <item>Nenhum</item>
+        <item>Desfoque com granulação</item>
+        <item>Aberração cromática</item>
+        <item>Vinheta</item>
+        <item>Pixelização</item>
+        <item>Saturação</item>
+        <item>Sépia</item>
+        <item>Nitidez</item>
+        <item>Escala de cinza</item>
+        <item>Negativo</item>
+        <item>Desfoque radial</item>
+        <item>Posterizar</item>
+    </string-array>
+
+    <string-array name="font_mode_entries">
+        <item>Fontes pré-instaladas</item>
+        <item>Fonte personalizada do armazenamento</item>
+        <item>Baixar do GitHub</item>
+    </string-array>
+
+    <string-array name="lockscreen_media_art_filter_entries">
+        <item>Nenhum</item>
+        <item>Desfoque</item>
+        <item>Escala de cinza</item>
+        <item>Sépia</item>
+        <item>Tonalidade personalizada</item>
+        <item>Inverter</item>
+        <item>Escala de cinza + Desfoque</item>
+        <item>Efeito pixelado/mosaico</item>
+        <item>@string/lockscreen_media_art_framed_album</item>
+        <item>@string/lockscreen_media_art_fade_blur</item>
+    </string-array>
+
+    <string-array name="nowplaying_icon_style_entries">
+        <item>Desativado</item>
+        <item>Ícone do app</item>
+        <item>Ícone de nota musical</item>
+    </string-array>
+
+    <string-array name="charging_animation_style_entries">
+        <item>Fluxo de bolhas</item>
+        <item>Spray de brilho neon</item>
+        <item>Efeitos de feixe</item>
+        <item>Efeito plasma</item>
+        <item>Faíscas quânticas</item>
+        <item>Difusão de nebulosa</item>
+        <item>Matriz digital</item>
+        <item>Fluxo geométrico</item>
+        <item>Fluxo de imagem</item>
+        <item>Imagem linear</item>
+    </string-array>
+
+    <string-array name="charging_image_flow_style_entries">
+        <item>Folha</item>
+        <item>Brilho circular</item>
+        <item>Neve</item>
+        <item>Luz</item>
+        <item>Concha</item>
+        <item>Forma</item>
+        <item>Bolha</item>
+        <item>Folha vermelha</item>
+        <item>Cereja</item>
+    </string-array>
+
+    <string-array name="charging_color_mode_entries">
+        <item>Verde padrão</item>
+        <item>Cor de destaque</item>
+        <item>Arco-íris</item>
+    </string-array>
+
+    <string-array name="ripple_shape_entries">
+        <item>Círculo</item>
+        <item>Caixa arredondada</item>
+        <item>Ondulação de água</item>
+        <item>Brilho</item>
+        <item>Brilho em anel</item>
+    </string-array>
+
+    <string-array name="playback_speed_entries">
+        <item>0,25x (Muito lento)</item>
+        <item>0,5x (Lento)</item>
+        <item>0,75x (Um pouco lento)</item>
+        <item>1,0x (Normal)</item>
+        <item>1,25x (Um pouco rápido)</item>
+        <item>1,5x (Rápido)</item>
+        <item>2,0x (Muito rápido)</item>
+    </string-array>
+
+    <string-array name="volume_dialog_type_entries">
+        <item>Compose</item>
+        <item>Redesenhado</item>
+        <item>Padrão</item>
+    </string-array>
+
+    <string-array name="cutout_progress_finish_style_entries">
+        <item>Estouro</item>
+        <item>Cascata segmentada</item>
+        <item>Encaixe (instantâneo)</item>
+    </string-array>
+
+    <string-array name="cutout_progress_easing_entries">
+        <item>Linear</item>
+        <item>Acelerar</item>
+        <item>Desacelerar</item>
+        <item>Suavizar entrada e saída</item>
+    </string-array>
+
+    <string-array name="cutout_progress_position_entries">
+        <item>Direita</item>
+        <item>Esquerda</item>
+        <item>Topo</item>
+        <item>Base</item>
+        <item>Superior direita</item>
+        <item>Superior esquerda</item>
+        <item>Inferior direita</item>
+        <item>Inferior esquerda</item>
+    </string-array>
+
+    <string-array name="cutout_progress_truncate_entries">
+        <item>Meio</item>
+        <item>Início</item>
+        <item>Fim</item>
+    </string-array>
+
+    <string-array name="perapp_spoof_profile_labels">
+        <item>Black Shark 4 (China)</item>
+        <item>Poco F5</item>
+        <item>Samsung Galaxy Z Fold 5</item>
+        <item>Honor Magic V2 RSR</item>
+        <item>Lenovo Legion Y700</item>
+        <item>Lenovo Legion Y700 (2023)</item>
+        <item>Xiaomi 11T Pro</item>
+        <item>Xiaomi 13</item>
+        <item>Xiaomi 13 Pro</item>
+        <item>Xiaomi 14 Pro</item>
+        <item>OnePlus 12</item>
+        <item>OnePlus 13</item>
+        <item>OnePlus 8 Pro 5G</item>
+        <item>Pixel XL</item>
+        <item>Pixel 10 Pro XL</item>
+        <item>REDMAGIC 9 Pro</item>
+        <item>RedMagic 10 Pro</item>
+        <item>Realme 15 Pro 5G</item>
+        <item>Realme 14</item>
+        <item>Realme P3 5G</item>
+        <item>ROG Phone 6D Ultimate</item>
+        <item>Asus ROG Phone 8 Pro</item>
+        <item>Asus ROG Phone 9 Pro</item>
+        <item>Samsung Galaxy S25 Ultra</item>
+        <item>Nenhum</item>
+    </string-array>
+
+    <string-array name="emoji_style_entries">
+        <item>Padrão</item>
+        <item>iOS</item>
+        <item>Samsung</item>
+        <item>SwiftUI</item>
+        <item>Facebook</item>
+    </string-array>
+
+    <string-array name="doze_peek_duration_entries">
+        <item>5 segundos</item>
+        <item>7 segundos</item>
+        <item>10 segundos</item>
+    </string-array>
+
+    <string-array name="dynamic_bar_chip_style_entries">
+        <item>Pílula</item>
+        <item>Círculo</item>
+    </string-array>
+
+    <string-array name="lockscreen_unlock_animation_entries">
+        <item>Padrão</item>
+        <item>Água</item>
+        <item>Aquarela</item>
+        <item>@string/lockscreen_unlock_animation_glow</item>
+        <item>@string/lockscreen_unlock_animation_rainbow_glow</item>
+    </string-array>
+
+    <string-array name="system_blur_tint_modes">
+        <item>Cor de destaque</item>
+        <item>Cor secundária</item>
+        <item>Cor personalizada</item>
+    </string-array>
+
+    <string-array name="system_blur_rim_styles">
+        <item>Fosco clássico</item>
+        <item>Vidro direcional</item>
+        <item>Vidro líquido</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_blur_rim_category">Borda de vidro</string>
+    <string name="system_blur_rim_title">Ativar borda de vidro</string>
+    <string name="system_blur_rim_summary">Adicionar realces suaves nas bordas das superfícies com desfoque do sistema e do launcher</string>
+    <string name="system_blur_rim_style_title">Estilo da borda</string>
+    <string name="system_blur_rim_color_title">Cor da borda</string>
+    <string name="system_blur_rim_strength_title">Brilho geral</string>
+    <string name="system_blur_rim_top_title">Brilho da borda superior</string>
+    <string name="system_blur_rim_bottom_title">Brilho da borda inferior</string>
+    <string name="system_blur_rim_side_title">Brilho das bordas laterais</string>
+    <string name="system_blur_rim_width_title">Largura da borda</string>
+    <string name="system_blur_rim_depth_title">Profundidade do brilho</string>
+    <string name="system_blur_rim_glow_title">Intensidade do brilho</string>
+    <string name="system_blur_rim_corner_width_title">Largura dos cantos</string>
+    <string name="system_blur_rim_corner_width_summary" formatted="false">Valores menores deixam os cantos mais finos; 100% mantém a largura uniforme</string>
+    <string name="system_blur_rim_corner_brightness_title">Brilho dos cantos</string>
+    <string name="system_blur_rim_taper_title">Afilamento dos cantos</string>
+    <string name="system_blur_rim_taper_summary">Valores maiores concentram o afilamento de forma mais estreita nos cantos</string>
+    <string name="system_blur_rim_light_angle_title">Ângulo da luz</string>
+    <string name="system_blur_rim_light_intensity_title">Intensidade da luz principal</string>
+    <string name="system_blur_rim_opposite_intensity_title">Reflexo na borda oposta</string>
+    <string name="system_blur_rim_light_angle_range_title">Abertura da luz</string>
+    <string name="system_blur_rim_glass_edge_width_title">Profundidade do chanfro de vidro</string>
+    <string name="system_blur_rim_glass_edge_pow_title">Nitidez da borda</string>
+    <string name="system_blur_rim_glass_edge_pow_summary">Valores maiores concentram o brilho especular mais perto da borda externa</string>
+    <string name="system_blur_rim_liquid_refraction_title">Refração líquida</string>
+    <string name="system_blur_rim_liquid_refraction_summary">Distorce o conteúdo do fundo ao longo da borda curva de vidro</string>
+    <string name="system_blur_rim_liquid_bevel_width_title">Largura do chanfro de refração</string>
+    <string name="system_blur_rim_liquid_chroma_title">Dispersão cromática da borda</string>
+    <string name="system_blur_rim_liquid_chroma_summary">Adiciona separação prismática de cores RGB nas bordas com refração</string>
+
+    <!-- System blur live preview and current values UI -->
+    <string name="system_blur_preview_title">Prévia do desfoque</string>
+    <string name="system_blur_preview_description">Prévia ao vivo do desfoque do sistema, da tonalidade e da borda de vidro</string>
+    <string name="system_blur_preview_use_light_backdrop">Usar fundo claro</string>
+    <string name="system_blur_preview_use_dark_backdrop">Usar fundo escuro</string>
+    <string name="system_blur_preview_values_button">Valores e teste</string>
+    <string name="system_blur_preview_dialog_title">Valores atuais do desfoque</string>
+    <string name="system_blur_preview_copy">Copiar</string>
+    <string name="system_blur_preview_copied">Valores do desfoque copiados para a área de transferência</string>
+    <string name="system_blur_preview_reset_rim">Redefinir borda</string>
+    <string name="system_blur_preview_rim_reset_done">Valores da borda de vidro redefinidos para o padrão</string>
+    <string name="system_blur_preview_state_on">Ativado</string>
+    <string name="system_blur_preview_state_off">Desativado</string>
+    <string name="system_blur_preview_default_label">Padrão</string>
+    <string name="system_blur_preview_disabled_label">Desativado</string>
+</resources>

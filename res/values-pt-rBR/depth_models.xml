@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="depth_wallpaper_models_title">Modelos de plano de fundo com profundidade</string>
+    <string name="depth_wallpaper_models_required">Baixe os modelos de plano de fundo com profundidade antes de extrair um objeto.</string>
+</resources>

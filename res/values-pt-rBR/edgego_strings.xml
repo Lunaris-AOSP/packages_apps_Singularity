@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+ * SPDX-FileCopyrightText: Lunaris AOSP
+ * SPDX-License-Identifier: Apache-2.0
+ */
+-->
+<resources>
+    <string name="edgego_action">Ação</string>
+    <string name="edgego_action_unavailable">Esta ação não está disponível na tela atual.</string>
+    <string name="edgego_actions">Ações</string>
+    <string name="edgego_add_drawing">Adicionar gesto desenhado</string>
+    <string name="edgego_add_group">Adicionar grupo</string>
+    <string name="edgego_add_item">Adicionar item</string>
+    <string name="edgego_add_macro">Adicionar macro</string>
+    <string name="edgego_add_note">Adicionar nota</string>
+    <string name="edgego_add_pause_rule">Adicionar regra de pausa por app</string>
+    <string name="edgego_add_step">Adicionar passo</string>
+    <string name="edgego_animation_damping_title">Amortecimento da mola</string>
+    <string name="edgego_animation_stiffness_title">Resposta da mola</string>
+    <string name="edgego_app_launcher_columns_title">Colunas de apps</string>
+    <string name="edgego_app_launcher_opacity_title">Opacidade do iniciador</string>
+    <string name="edgego_app_launcher_show_only_pinned_title">Mostrar apenas itens fixados</string>
+    <string name="edgego_app_launcher_show_pinned_title">Mostrar apps e atalhos fixados</string>
+    <string name="edgego_app_shortcut">Atalho de app</string>
+    <string name="edgego_apply">Aplicar</string>
+    <string name="edgego_audio_mute_target_title">Ação de silenciar controla</string>
+    <string name="edgego_auto_hide_delay_title">Atraso de inatividade do indicador</string>
+    <string name="edgego_auto_hide_enabled_title">Ocultar indicadores inativos</string>
+    <string name="edgego_backup_error">Não foi possível ler ou gravar o backup.</string>
+    <string name="edgego_blackout_hint">Toque para sair da tela preta</string>
+    <string name="edgego_both">Retrato e paisagem</string>
+    <string name="edgego_bottom">Borda inferior</string>
+    <string name="edgego_brightness_slider_color_rgb_title">Cor do controle de brilho</string>
+    <string name="edgego_brightness_slider_style_title">Estilo do controle de brilho</string>
+    <string name="edgego_brightness_slider_use_accent_color_title">Destaque no controle de brilho</string>
+    <string name="edgego_brightness_step_title">Incremento de brilho</string>
+    <string name="edgego_cancel_hold_on_return_to_start_title">Voltar à borda para cancelar</string>
+    <string name="edgego_choice_120_title">120 minutos</string>
+    <string name="edgego_choice_15_title">15 minutos</string>
+    <string name="edgego_choice_30_title">30 minutos</string>
+    <string name="edgego_choice_60_title">60 minutos</string>
+    <string name="edgego_choice_actions_title">Ações</string>
+    <string name="edgego_choice_all_title">Todo o volume</string>
+    <string name="edgego_choice_auto_scroll_title">Rolagem automática</string>
+    <string name="edgego_choice_balanced_title">Equilibrada</string>
+    <string name="edgego_choice_both_title">Retrato e paisagem</string>
+    <string name="edgego_choice_brightness_title">Brilho</string>
+    <string name="edgego_choice_bubble_title">Bolha</string>
+    <string name="edgego_choice_classic_title">Leque clássico</string>
+    <string name="edgego_choice_clear_bounds_title">Bordas nítidas</string>
+    <string name="edgego_choice_custom_title">Ação personalizada</string>
+    <string name="edgego_choice_dark_title">Escuro</string>
+    <string name="edgego_choice_dismiss_title">Fechar cursor</string>
+    <string name="edgego_choice_double_tap_title">Toque duplo no cursor</string>
+    <string name="edgego_choice_double_title">Duplo</string>
+    <string name="edgego_choice_edge_rail_title">Trilho de borda</string>
+    <string name="edgego_choice_edge_title">Seguir borda</string>
+    <string name="edgego_choice_glass_title">Arco de vidro</string>
+    <string name="edgego_choice_hold_drag_title">Manter e arrastar</string>
+    <string name="edgego_choice_horizontal_title">Horizontal</string>
+    <string name="edgego_choice_landscape_title">Apenas paisagem</string>
+    <string name="edgego_choice_left_to_right_title">Borda esquerda</string>
+    <string name="edgego_choice_light_title">Claro</string>
+    <string name="edgego_choice_long_click_title">Manter pressionado no cursor</string>
+    <string name="edgego_choice_media_title">Mídia</string>
+    <string name="edgego_choice_minimal_title">Linha fina</string>
+    <string name="edgego_choice_none_title">Nenhum</string>
+    <string name="edgego_choice_notifications_title">Notificações</string>
+    <string name="edgego_choice_pill_title">Pílula</string>
+    <string name="edgego_choice_portrait_title">Apenas retrato</string>
+    <string name="edgego_choice_record_swipe_title">Gravar e reproduzir um deslize</string>
+    <string name="edgego_choice_right_to_left_title">Borda direita</string>
+    <string name="edgego_choice_ringtone_title">Toque</string>
+    <string name="edgego_choice_single_title">Simples</string>
+    <string name="edgego_choice_slide_title">Manter e deslizar</string>
+    <string name="edgego_choice_soft_fade_title">Esmaecimento suave</string>
+    <string name="edgego_choice_strong_title">Forte</string>
+    <string name="edgego_choice_system_pill_title">Pílula do sistema</string>
+    <string name="edgego_choice_system_title">Seguir sistema</string>
+    <string name="edgego_choice_tap_title">Manter aberto para tocar</string>
+    <string name="edgego_choice_touch_pad_slide_title">Toque duplo e arrastar</string>
+    <string name="edgego_choice_vertical_title">Vertical</string>
+    <string name="edgego_choice_volume_title">Volume</string>
+    <string name="edgego_choice_wave_title">Onda</string>
+    <string name="edgego_choose_action">Escolher ação</string>
+    <string name="edgego_choose_app">Escolher app</string>
+    <string name="edgego_clear_history">Limpar histórico da área de transferência</string>
+    <string name="edgego_clipboard">Área de transferência</string>
+    <string name="edgego_close">Fechar</string>
+    <string name="edgego_color_error">Digite uma cor como #FF6750A4.</string>
+    <string name="edgego_continuous_gesture_overlay_background_color_rgb_title">Fundo do controle</string>
+    <string name="edgego_continuous_gesture_overlay_foreground_color_rgb_title">Texto do controle</string>
+    <string name="edgego_continuous_gesture_overlay_use_accent_color_title">Destaque nos controles</string>
+    <string name="edgego_copy">Copiar</string>
+    <string name="edgego_copy_actions">Copiar ações para outra zona</string>
+    <string name="edgego_cursor_double_action">Ação personalizada de toque duplo no cursor</string>
+    <string name="edgego_cursor_hold_action">Ação personalizada ao manter no cursor</string>
+    <string name="edgego_cursor_top_action">Ação na borda superior do cursor</string>
+    <string name="edgego_custom_pull_angle_slot_count_title">Número de setores de puxada</string>
+    <string name="edgego_custom_pull_angles_enabled_title">Setores de puxada personalizados</string>
+    <string name="edgego_custom_pull_lower_limit_title">Limite de puxada para baixo</string>
+    <string name="edgego_custom_pull_upper_limit_title">Limite de puxada para cima</string>
+    <string name="edgego_customize">Personalização</string>
+    <string name="edgego_delete">Excluir</string>
+    <string name="edgego_direction_hysteresis_deg_title">Estabilidade de direção</string>
+    <string name="edgego_disable_in_fullscreen_title">Pausar em apps em tela cheia</string>
+    <string name="edgego_disable_in_gaming_mode_title">Pausar no GameSpace</string>
+    <string name="edgego_disable_on_home_screen_title">Pausar na tela inicial</string>
+    <string name="edgego_disable_on_lock_screen_title">Pausar na tela de bloqueio</string>
+    <string name="edgego_disable_with_touch_exploration_title">Pausar com exploração por toque</string>
+    <string name="edgego_dismiss">Dispensar</string>
+    <string name="edgego_draw_hint">Desenhe um gesto. Toque para fechar.</string>
+    <string name="edgego_draw_no_match">Nenhum gesto correspondente</string>
+    <string name="edgego_drawing">Gesto desenhado</string>
+    <string name="edgego_drawing_confidence_title">Confiança de correspondência do desenho</string>
+    <string name="edgego_drawing_orientation_sensitive_title">Considerar direção do desenho</string>
+    <string name="edgego_drawing_pad_timeout_title">Tempo limite do painel de desenho</string>
+    <string name="edgego_drawings">Gestos desenhados</string>
+    <string name="edgego_edge_action_sync_direction_title">Copiar ações de</string>
+    <string name="edgego_edge_actions_synced_title">Sincronizar ações da esquerda e direita</string>
+    <string name="edgego_edge_bottom_navigation_replacement_enabled_title">Três zonas de atalho inferiores</string>
+    <string name="edgego_edge_indicator_style_title">Estilo do indicador</string>
+    <string name="edgego_edge_top_vertical_offset_dp_title">Deslocamento da borda superior</string>
+    <string name="edgego_enable">Usar Gestos EdgeGo</string>
+    <string name="edgego_enable_first">Ative os Gestos EdgeGo antes de gravar ou executar uma macro.</string>
+    <string name="edgego_enable_summary">Controle seu telefone com gestos personalizáveis a partir das bordas.</string>
+    <string name="edgego_entry_summary">Gestos nas bordas, ferramentas para uma mão e atalhos</string>
+    <string name="edgego_export">Exportar backup</string>
+    <string name="edgego_exported">Backup salvo.</string>
+    <string name="edgego_extended_threshold_dp_title">Distância de deslize estendido</string>
+    <string name="edgego_extra_dim_intensity_percent_title">Intensidade do escurecimento extra</string>
+    <string name="edgego_extra_dim_schedule_start_enabled_title">Agendar ativação do escurecimento extra</string>
+    <string name="edgego_extra_dim_schedule_start_minute_of_day_title">Início do escurecimento extra</string>
+    <string name="edgego_extra_dim_schedule_stop_enabled_title">Agendar desativação do escurecimento extra</string>
+    <string name="edgego_extra_dim_schedule_stop_minute_of_day_title">Fim do escurecimento extra</string>
+    <string name="edgego_extra_dim_warmth_percent_title">Tom quente do escurecimento extra</string>
+    <string name="edgego_faster">Mais rápido</string>
+    <string name="edgego_floating_panel_blur_title">Desfoque atrás dos painéis</string>
+    <string name="edgego_floating_panel_corner_radius_title">Raio dos cantos do painel</string>
+    <string name="edgego_floating_panel_pass_through_outside_taps_title">Passar toques externos</string>
+    <string name="edgego_floating_panel_remember_position_title">Lembrar posições dos painéis</string>
+    <string name="edgego_floating_panel_scale_title">Tamanho do painel</string>
+    <string name="edgego_floating_panel_timeout_title">Tempo limite de inatividade do painel</string>
+    <string name="edgego_game_guard_summary">Pausa gestos, painéis e macros enquanto o GameSpace ou uma sessão de jogo está ativa. Retoma automaticamente ao encerrar.</string>
+    <string name="edgego_gesture_cooldown_ms_title">Proteção contra repetição acidental</string>
+    <string name="edgego_gesture_custom_pull_1_and_hold_title">Puxar setor 1 e manter</string>
+    <string name="edgego_gesture_custom_pull_1_extended_title">Puxar setor 1 · estendido</string>
+    <string name="edgego_gesture_custom_pull_1_title">Puxar setor 1</string>
+    <string name="edgego_gesture_custom_pull_2_and_hold_title">Puxar setor 2 e manter</string>
+    <string name="edgego_gesture_custom_pull_2_extended_title">Puxar setor 2 · estendido</string>
+    <string name="edgego_gesture_custom_pull_2_title">Puxar setor 2</string>
+    <string name="edgego_gesture_custom_pull_3_and_hold_title">Puxar setor 3 e manter</string>
+    <string name="edgego_gesture_custom_pull_3_extended_title">Puxar setor 3 · estendido</string>
+    <string name="edgego_gesture_custom_pull_3_title">Puxar setor 3</string>
+    <string name="edgego_gesture_custom_pull_4_and_hold_title">Puxar setor 4 e manter</string>
+    <string name="edgego_gesture_custom_pull_4_extended_title">Puxar setor 4 · estendido</string>
+    <string name="edgego_gesture_custom_pull_4_title">Puxar setor 4</string>
+    <string name="edgego_gesture_custom_pull_5_and_hold_title">Puxar setor 5 e manter</string>
+    <string name="edgego_gesture_custom_pull_5_extended_title">Puxar setor 5 · estendido</string>
+    <string name="edgego_gesture_custom_pull_5_title">Puxar setor 5</string>
+    <string name="edgego_gesture_custom_pull_6_and_hold_title">Puxar setor 6 e manter</string>
+    <string name="edgego_gesture_custom_pull_6_extended_title">Puxar setor 6 · estendido</string>
+    <string name="edgego_gesture_custom_pull_6_title">Puxar setor 6</string>
+    <string name="edgego_gesture_custom_pull_7_and_hold_title">Puxar setor 7 e manter</string>
+    <string name="edgego_gesture_custom_pull_7_extended_title">Puxar setor 7 · estendido</string>
+    <string name="edgego_gesture_custom_pull_7_title">Puxar setor 7</string>
+    <string name="edgego_gesture_double_tap_title">Toque duplo</string>
+    <string name="edgego_gesture_long_press_title">Manter pressionado</string>
+    <string name="edgego_gesture_pull_diagonal_down_and_hold_title">Puxar na diagonal para baixo e manter</string>
+    <string name="edgego_gesture_pull_diagonal_down_extended_title">Puxar na diagonal para baixo · estendido</string>
+    <string name="edgego_gesture_pull_diagonal_down_title">Puxar na diagonal para baixo</string>
+    <string name="edgego_gesture_pull_diagonal_up_and_hold_title">Puxar na diagonal para cima e manter</string>
+    <string name="edgego_gesture_pull_diagonal_up_extended_title">Puxar na diagonal para cima · estendido</string>
+    <string name="edgego_gesture_pull_diagonal_up_title">Puxar na diagonal para cima</string>
+    <string name="edgego_gesture_pull_inward_and_hold_title">Puxar para dentro e manter</string>
+    <string name="edgego_gesture_pull_inward_extended_title">Puxar para dentro · estendido</string>
+    <string name="edgego_gesture_pull_inward_title">Puxar para dentro</string>
+    <string name="edgego_gesture_slide_left_and_hold_title">Deslizar para a esquerda e manter</string>
+    <string name="edgego_gesture_slide_left_extended_title">Deslizar para a esquerda · estendido</string>
+    <string name="edgego_gesture_slide_left_title">Deslizar para a esquerda</string>
+    <string name="edgego_gesture_slide_right_and_hold_title">Deslizar para a direita e manter</string>
+    <string name="edgego_gesture_slide_right_extended_title">Deslizar para a direita · estendido</string>
+    <string name="edgego_gesture_slide_right_title">Deslizar para a direita</string>
+    <string name="edgego_gesture_swipe_down_and_hold_title">Deslizar para baixo e manter</string>
+    <string name="edgego_gesture_swipe_down_extended_title">Deslizar para baixo · estendido</string>
+    <string name="edgego_gesture_swipe_down_title">Deslizar para baixo</string>
+    <string name="edgego_gesture_swipe_up_and_hold_title">Deslizar para cima e manter</string>
+    <string name="edgego_gesture_swipe_up_extended_title">Deslizar para cima · estendido</string>
+    <string name="edgego_gesture_swipe_up_title">Deslizar para cima</string>
+    <string name="edgego_gesture_tap_title">Toque</string>
+    <string name="edgego_gesture_timeout_ms_title">Limite de tempo do gesto</string>
+    <string name="edgego_gesture_triple_tap_title">Toque triplo</string>
+    <string name="edgego_gestures">Ações de gesto</string>
+    <string name="edgego_global_size">Tamanho global das bordas</string>
+    <string name="edgego_group_items">Itens do grupo</string>
+    <string name="edgego_haptic_feedback_pattern_title">Padrão de vibração</string>
+    <string name="edgego_haptic_feedback_strength_title">Intensidade da vibração</string>
+    <string name="edgego_haptic_feedback_title">Vibração dos gestos</string>
+    <string name="edgego_haptic_test">Testar vibração</string>
+    <string name="edgego_help">Guia de gestos</string>
+    <string name="edgego_help_body">Comece dentro de uma zona ativa. Deslize para dentro, na diagonal ou ao longo da borda e solte para executar a ação. Fique parado após deslizar para acionar a ação de manter. Um deslize mais longo seleciona a ação estendida. Volte à borda inicial para cancelar. Os toques aguardam brevemente quando ações de toque duplo ou triplo estão atribuídas. Gestos desenhados começam dentro da zona e usam um único traço. Os atalhos inferiores ficam acima da área de navegação do sistema. A proteção do GameSpace vem ativada por padrão. Os controles deslizantes acompanham seu dedo; o Controle Pie suporta seleção deslizando e por toque. Atalhos na tela de bloqueio usam o fluxo normal de desbloqueio do sistema.</string>
+    <string name="edgego_help_summary">Ilustrações interativas de gestos e explicações para todos os recursos</string>
+    <string name="edgego_hide_indicators_in_fullscreen_title">Ocultar indicadores em tela cheia</string>
+    <string name="edgego_hold_action">Ação ao manter</string>
+    <string name="edgego_hold_actions_on_release_title">Executar ações de manter ao soltar</string>
+    <string name="edgego_hold_settle_ms_title">Pausa antes de manter após deslizar</string>
+    <string name="edgego_hold_timeout_ms_title">Atraso ao manter pressionado</string>
+    <string name="edgego_home_edges">Bordas pausadas na tela inicial</string>
+    <string name="edgego_icon_pack">Pacote de ícones</string>
+    <string name="edgego_import">Importar backup</string>
+    <string name="edgego_imported">Backup importado.</string>
+    <string name="edgego_include_package_in_picker_search_title">Pesquisar nomes de pacote</string>
+    <string name="edgego_item_count">%1$d itens</string>
+    <string name="edgego_items">Apps, atalhos e ações</string>
+    <string name="edgego_keep_edges_over_keyboard_title">Manter bordas laterais acima do teclado</string>
+    <string name="edgego_landscape">Apenas paisagem</string>
+    <string name="edgego_landscape_length">Comprimento em paisagem</string>
+    <string name="edgego_launch_app">Abrir app</string>
+    <string name="edgego_launcher_pins">Apps e atalhos fixados</string>
+    <string name="edgego_left">Borda esquerda</string>
+    <string name="edgego_length">Comprimento</string>
+    <string name="edgego_lock_edges">Bordas pausadas na tela de bloqueio</string>
+    <string name="edgego_macro">Macro</string>
+    <string name="edgego_macro_progress">%1$d / %2$d %3$s</string>
+    <string name="edgego_material_you_accent_enabled_title">Usar cor de destaque do sistema</string>
+    <string name="edgego_material_you_surface_tint_enabled_title">Colorir superfícies dos painéis</string>
+    <string name="edgego_material_you_sync_sliders_title">Sincronizar cores dos controles deslizantes</string>
+    <string name="edgego_media_controller_opacity_title">Opacidade do painel de mídia</string>
+    <string name="edgego_media_controller_show_progress_title">Progresso da mídia</string>
+    <string name="edgego_media_controller_theme_title">Tema da mídia</string>
+    <string name="edgego_media_scrub_overlay_background_color_rgb_title">Fundo da busca de mídia</string>
+    <string name="edgego_media_scrub_overlay_foreground_color_rgb_title">Texto da busca de mídia</string>
+    <string name="edgego_media_scrub_overlay_use_accent_color_title">Destaque na busca de mídia</string>
+    <string name="edgego_media_scrub_sensitivity_title">Sensibilidade da busca</string>
+    <string name="edgego_module">Módulo de controle</string>
+    <string name="edgego_move_down">Mover para depois</string>
+    <string name="edgego_move_up">Mover para antes</string>
+    <string name="edgego_multi_tap_interval_ms_title">Intervalo entre toques múltiplos</string>
+    <string name="edgego_name">Nome</string>
+    <string name="edgego_next">Próximo</string>
+    <string name="edgego_no_items">Adicione itens nas configurações do EdgeGo primeiro.</string>
+    <string name="edgego_no_media">Nenhuma mídia ativa</string>
+    <string name="edgego_no_notifications">Nenhuma notificação</string>
+    <string name="edgego_no_presets">Salve uma predefinição nas configurações do EdgeGo primeiro.</string>
+    <string name="edgego_notch_apps_action_color_rgb_title">Ícones de apps no entalhe</string>
+    <string name="edgego_notch_apps_opacity_title">Opacidade de apps no entalhe</string>
+    <string name="edgego_notch_apps_panel_color_rgb_title">Superfície de apps no entalhe</string>
+    <string name="edgego_notch_apps_sync_quick_access_items_title">Sincronizar apps do entalhe com o Pie</string>
+    <string name="edgego_notch_set_one">Apps no entalhe · conjunto 1</string>
+    <string name="edgego_notch_set_two">Apps no entalhe · conjunto 2</string>
+    <string name="edgego_notch_timer_opacity_title">Opacidade do temporizador no entalhe</string>
+    <string name="edgego_notch_timer_theme_mode_title">Tema do temporizador no entalhe</string>
+    <string name="edgego_notes">Notas</string>
+    <string name="edgego_notification_carousel_opacity_title">Opacidade do painel de notificações</string>
+    <string name="edgego_notification_carousel_snooze_minutes_title">Duração do adiamento</string>
+    <string name="edgego_notification_carousel_theme_title">Tema das notificações</string>
+    <string name="edgego_notification_hidden">Conteúdo da notificação oculto</string>
+    <string name="edgego_orientation">Orientação</string>
+    <string name="edgego_overlay_color_bottom_rgb_title">Cor da borda inferior</string>
+    <string name="edgego_overlay_color_left_rgb_title">Cor da borda esquerda</string>
+    <string name="edgego_overlay_color_right_rgb_title">Cor da borda direita</string>
+    <string name="edgego_overlay_color_top_rgb_title">Cor da borda superior</string>
+    <string name="edgego_overlay_opacity_title">Opacidade do indicador</string>
+    <string name="edgego_page_scroll_auto_speed_level_title">Velocidade da rolagem automática</string>
+    <string name="edgego_page_scroll_overlay_background_color_rgb_title">Fundo do controle de rolagem</string>
+    <string name="edgego_page_scroll_overlay_foreground_color_rgb_title">Texto do controle de rolagem</string>
+    <string name="edgego_page_scroll_overlay_use_accent_color_title">Destaque nos controles de rolagem</string>
+    <string name="edgego_page_scroll_variant_title">Comportamento da rolagem de página</string>
+    <string name="edgego_pause_edges">Escolher bordas pausadas</string>
+    <string name="edgego_pause_resume">Pausar / retomar</string>
+    <string name="edgego_paused">Pausado</string>
+    <string name="edgego_paused_gamespace">Pausado no GameSpace</string>
+    <string name="edgego_picker_empty">Nenhum item disponível.</string>
+    <string name="edgego_picker_no_results">Nenhum resultado. Tente outra pesquisa.</string>
+    <string name="edgego_pie_drawer">Itens da gaveta de apps no Pie</string>
+    <string name="edgego_pie_set_one">Controle Pie · conjunto 1</string>
+    <string name="edgego_pie_set_two">Controle Pie · conjunto 2</string>
+    <string name="edgego_play_pause">Reproduzir / pausar</string>
+    <string name="edgego_portrait">Apenas retrato</string>
+    <string name="edgego_position">Posição</string>
+    <string name="edgego_preset_picker_opacity_title">Opacidade do seletor de predefinições</string>
+    <string name="edgego_preset_picker_radius_title">Alcance do seletor de predefinições</string>
+    <string name="edgego_preset_picker_show_name_title">Mostrar nomes das predefinições</string>
+    <string name="edgego_preview_hint">Arraste dentro da prévia para mover a zona</string>
+    <string name="edgego_previous">Anterior</string>
+    <string name="edgego_pull_animation_arrow_color_rgb_title">Cor do ícone da ação</string>
+    <string name="edgego_pull_animation_bubble_arrow_opacity_title">Opacidade da bolha</string>
+    <string name="edgego_pull_animation_bubble_color_rgb_title">Cor da bolha</string>
+    <string name="edgego_pull_animation_enabled_title">Animação de gesto</string>
+    <string name="edgego_pull_animation_show_action_icon_title">Mostrar ícones das ações</string>
+    <string name="edgego_pull_animation_show_launch_app_icon_title">Mostrar ícones dos apps</string>
+    <string name="edgego_pull_animation_style_title">Estilo da animação</string>
+    <string name="edgego_pull_animation_sync_arrow_with_accent_title">Destaque no ícone da ação</string>
+    <string name="edgego_pull_animation_wave_color_rgb_title">Cor da onda</string>
+    <string name="edgego_pull_animation_wave_opacity_title">Opacidade da onda</string>
+    <string name="edgego_quick_access_arc_color_rgb_title">Cor da superfície do Pie</string>
+    <string name="edgego_quick_access_group_delay_title">Atraso para abrir grupo</string>
+    <string name="edgego_quick_access_hold_timeout_title">Atraso ao manter item no Pie</string>
+    <string name="edgego_quick_access_icon_size_title">Tamanho dos ícones do Pie</string>
+    <string name="edgego_quick_access_keep_open_on_action_title">Manter Pie aberto após ações</string>
+    <string name="edgego_quick_access_opacity_title">Opacidade do Pie</string>
+    <string name="edgego_quick_access_open_mode_title">Comportamento de abertura do Pie</string>
+    <string name="edgego_quick_access_radius_title">Distância de alcance do Pie</string>
+    <string name="edgego_quick_access_show_arc_background_title">Mostrar fundo do arco</string>
+    <string name="edgego_quick_access_show_guide_line_title">Mostrar linha guia do arco</string>
+    <string name="edgego_quick_access_show_icon_background_title">Mostrar fundo dos ícones</string>
+    <string name="edgego_quick_access_style_title">Estilo do Pie</string>
+    <string name="edgego_quick_tools_icon_color_rgb_title">Ícones das ferramentas rápidas</string>
+    <string name="edgego_quick_tools_panel_color_rgb_title">Superfície das ferramentas rápidas</string>
+    <string name="edgego_quick_tools_panel_opacity_title">Opacidade das ferramentas rápidas</string>
+    <string name="edgego_quick_tools_selected_button_color_rgb_title">Cor da ferramenta selecionada</string>
+    <string name="edgego_quick_tools_show_media_progress_title">Progresso de mídia nas ferramentas rápidas</string>
+    <string name="edgego_quick_tools_slider_color_rgb_title">Controles deslizantes das ferramentas rápidas</string>
+    <string name="edgego_record">Gravar toques e deslizes</string>
+    <string name="edgego_redraw">Gravar novamente</string>
+    <string name="edgego_remote_cursor_base_color_rgb_title">Cor do cursor e da área</string>
+    <string name="edgego_remote_cursor_cursor_size_dp_title">Tamanho do cursor</string>
+    <string name="edgego_remote_cursor_double_tap_action_title">Toque duplo no cursor</string>
+    <string name="edgego_remote_cursor_hold_action_title">Manter pressionado no cursor</string>
+    <string name="edgego_remote_cursor_inactivity_timeout_title">Tempo limite de inatividade do cursor</string>
+    <string name="edgego_remote_cursor_long_press_delay_ms_title">Atraso ao manter no cursor</string>
+    <string name="edgego_remote_cursor_opacity_title">Opacidade do cursor e da área</string>
+    <string name="edgego_remote_cursor_outside_dismiss_title">Fechar cursor ao tocar fora</string>
+    <string name="edgego_remote_cursor_outside_only_dismiss_title">Manter cursor aberto até dispensar</string>
+    <string name="edgego_remote_cursor_pad_size_dp_title">Tamanho da área do polegar</string>
+    <string name="edgego_remote_cursor_speed_title">Velocidade do cursor</string>
+    <string name="edgego_remote_cursor_throw_dismiss_enabled_title">Arremessar área para fechar</string>
+    <string name="edgego_remote_cursor_top_edge_shortcut_title">Atalho na borda superior do cursor</string>
+    <string name="edgego_remote_cursor_triple_tap_reset_title">Toque triplo redefine o cursor</string>
+    <string name="edgego_remote_cursor_use_accent_color_title">Destaque no cursor</string>
+    <string name="edgego_rename">Renomear</string>
+    <string name="edgego_reply">Responder</string>
+    <string name="edgego_reset">Redefinir</string>
+    <string name="edgego_reset_positions">Redefinir posições dos painéis</string>
+    <string name="edgego_respect_app_exclusion_title">Respeitar exclusões de gestos dos apps</string>
+    <string name="edgego_reverse">Inverter direção</string>
+    <string name="edgego_right">Borda direita</string>
+    <string name="edgego_run">Executar macro</string>
+    <string name="edgego_save">Salvar</string>
+    <string name="edgego_save_failed">Não foi possível salvar a configuração.</string>
+    <string name="edgego_save_preset">Salvar predefinição atual</string>
+    <string name="edgego_scroll_speed">Velocidade de rolagem %1$d de 7</string>
+    <string name="edgego_search">Pesquisar</string>
+    <string name="edgego_search_apps">Pesquisar apps</string>
+    <string name="edgego_section_animation_title">Animações e vibração</string>
+    <string name="edgego_section_appearance_title">Aparência das bordas</string>
+    <string name="edgego_section_controls_title">Comportamento e temporização</string>
+    <string name="edgego_section_cursor_title">Cursor remoto</string>
+    <string name="edgego_section_dim_title">Escurecimento extra e agendamento</string>
+    <string name="edgego_section_drawing_title">Painel de desenho</string>
+    <string name="edgego_section_launcher_title">Iniciador de apps</string>
+    <string name="edgego_section_macros_title">Macros</string>
+    <string name="edgego_section_media_title">Controles de mídia</string>
+    <string name="edgego_section_notch_title">Ferramentas do entalhe</string>
+    <string name="edgego_section_notifications_title">Carrossel de notificações</string>
+    <string name="edgego_section_panels_title">Painéis flutuantes</string>
+    <string name="edgego_section_pauses_title">Regras de pausa por app</string>
+    <string name="edgego_section_pie_title">Controle Pie</string>
+    <string name="edgego_section_presets_title">Predefinições e backups</string>
+    <string name="edgego_section_scroll_title">Rolagem de página</string>
+    <string name="edgego_section_sectors_title">Setores de puxada</string>
+    <string name="edgego_section_side_panel_title">Painel lateral</string>
+    <string name="edgego_section_sliders_title">Volume e brilho</string>
+    <string name="edgego_section_tools_title">Ferramentas rápidas</string>
+    <string name="edgego_section_touch_pad_title">Touchpad</string>
+    <string name="edgego_sector_haptics_title">Vibração ao mudar de direção</string>
+    <string name="edgego_sector_hint">Arraste os pontos para ajustar os setores de puxada</string>
+    <string name="edgego_send">Enviar</string>
+    <string name="edgego_set_two">Conjunto 2</string>
+    <string name="edgego_share">Compartilhar</string>
+    <string name="edgego_shortcut">Atalho</string>
+    <string name="edgego_show_action_label_title">Mostrar ação selecionada</string>
+    <string name="edgego_show_indicators_title">Mostrar indicadores de borda</string>
+    <string name="edgego_show_zone">Mostrar este indicador</string>
+    <string name="edgego_side_items">Ações do painel lateral</string>
+    <string name="edgego_side_panel_clipboard_history_title">Histórico da área de transferência</string>
+    <string name="edgego_side_panel_clipboard_limit_title">Limite do histórico da área de transferência</string>
+    <string name="edgego_side_panel_opacity_title">Opacidade do painel lateral</string>
+    <string name="edgego_side_panel_show_recent_apps_title">Mostrar apps recentes</string>
+    <string name="edgego_side_panel_theme_title">Tema do painel lateral</string>
+    <string name="edgego_slider_orientation_title">Direção do controle deslizante</string>
+    <string name="edgego_slider_sensitivity_title">Sensibilidade do controle deslizante</string>
+    <string name="edgego_slower">Mais lento</string>
+    <string name="edgego_snooze">Adiar</string>
+    <string name="edgego_split_zones_enabled_title">Duas zonas em cada lado</string>
+    <string name="edgego_start">Iniciar</string>
+    <string name="edgego_step_error">Digite coordenadas válidas e uma duração.</string>
+    <string name="edgego_steps">Passos da macro</string>
+    <string name="edgego_stop">Parar</string>
+    <string name="edgego_swipe">Deslizar</string>
+    <string name="edgego_swipe_hint">X inicial, Y inicial, X final, Y final, duração em ms</string>
+    <string name="edgego_swipe_threshold_dp_title">Distância de deslize</string>
+    <string name="edgego_system_icons">Ícones do sistema</string>
+    <string name="edgego_tap">Tocar</string>
+    <string name="edgego_tap_hint">X em porcentagem, Y em porcentagem, duração em ms</string>
+    <string name="edgego_tap_slop_dp_title">Tolerância de movimento do toque</string>
+    <string name="edgego_tap_through_duration_ms_title">Duração de passar toque</string>
+    <string name="edgego_target_app">App de destino</string>
+    <string name="edgego_text_tools">Ferramentas de texto</string>
+    <string name="edgego_thickness">Espessura</string>
+    <string name="edgego_timer">Temporizador EdgeGo</string>
+    <string name="edgego_timer_finished">Temporizador concluído</string>
+    <string name="edgego_timer_minutes">Minutos</string>
+    <string name="edgego_title">Gestos EdgeGo</string>
+    <string name="edgego_tools_items">Ações das ferramentas rápidas</string>
+    <string name="edgego_tools_order">Ordem das seções de ferramentas rápidas</string>
+    <string name="edgego_top">Borda superior</string>
+    <string name="edgego_touch_pad_cursor_color_rgb_title">Cor do cursor do touchpad</string>
+    <string name="edgego_touch_pad_cursor_sensitivity_title">Velocidade do touchpad</string>
+    <string name="edgego_touch_pad_double_tap_timeout_ms_title">Intervalo de toque duplo do touchpad</string>
+    <string name="edgego_touch_pad_hold_delay_ms_title">Atraso ao manter no touchpad</string>
+    <string name="edgego_touch_pad_hold_duration_ms_title">Duração do toque longo reproduzido</string>
+    <string name="edgego_touch_pad_hold_enabled_title">Manter pressionado no touchpad</string>
+    <string name="edgego_touch_pad_opacity_title">Opacidade do touchpad</string>
+    <string name="edgego_touch_pad_pass_through_outside_taps_title">Passar toques fora do touchpad</string>
+    <string name="edgego_touch_pad_slide_duration_ms_title">Duração do deslize reproduzido</string>
+    <string name="edgego_touch_priority_enabled_title">Dar prioridade às zonas laterais configuradas</string>
+    <string name="edgego_training_collision">Essa forma é parecida demais com um desenho existente.</string>
+    <string name="edgego_training_fingers">Use a mesma quantidade de dedos da primeira amostra.</string>
+    <string name="edgego_training_hint">Desenhe a mesma forma três vezes. Use de um a três dedos no painel de desenho, ou um dedo para um desenho de borda.</string>
+    <string name="edgego_training_inconsistent">Essa amostra ficou diferente. Tente desenhar a mesma forma novamente.</string>
+    <string name="edgego_training_progress">Amostra %1$d de 3 salva</string>
+    <string name="edgego_training_too_simple">Desenhe uma forma maior com uma curva. Com dois ou três dedos é possível usar traços retos.</string>
+    <string name="edgego_translate">Traduzir</string>
+    <string name="edgego_ui_accent_dark_rgb_title">Destaque do tema escuro</string>
+    <string name="edgego_ui_accent_light_rgb_title">Destaque do tema claro</string>
+    <string name="edgego_ui_theme_mode_title">Tema do painel</string>
+    <string name="edgego_update">Atualizar com as configurações atuais</string>
+    <string name="edgego_volume_slider_color_rgb_title">Cor do controle de volume</string>
+    <string name="edgego_volume_slider_follow_active_audio_title">Seguir volume de chamada e toque</string>
+    <string name="edgego_volume_slider_style_title">Estilo do controle de volume</string>
+    <string name="edgego_volume_slider_use_accent_color_title">Destaque no controle de volume</string>
+    <string name="edgego_wait">Aguardar</string>
+    <string name="edgego_wait_hint">Atraso em milissegundos</string>
+    <string name="edgego_zone_bottom_navigation_s1_title">Inferior · atalho esquerdo</string>
+    <string name="edgego_zone_bottom_navigation_s2_title">Inferior · atalho central</string>
+    <string name="edgego_zone_bottom_navigation_s3_title">Inferior · atalho direito</string>
+    <string name="edgego_zone_bottom_z1_title">Borda inferior</string>
+    <string name="edgego_zone_enabled">Ativar esta zona</string>
+    <string name="edgego_zone_left_z1_title">Borda esquerda · zona 1</string>
+    <string name="edgego_zone_left_z2_title">Borda esquerda · zona 2</string>
+    <string name="edgego_zone_off">Desativada</string>
+    <string name="edgego_zone_on">Ativada</string>
+    <string name="edgego_zone_right_z1_title">Borda direita · zona 1</string>
+    <string name="edgego_zone_right_z2_title">Borda direita · zona 2</string>
+    <string name="edgego_zone_top_z1_title">Borda superior</string>
+    <string name="edgego_zone_vibrate">Vibrar nesta zona</string>
+    <string name="edgego_zones">Zonas de borda</string>
+    <string-array name="edgego_action_labels">
+        <item>Nenhum</item>
+        <item>Voltar</item>
+        <item>Início</item>
+        <item>Apps recentes</item>
+        <item>App anterior</item>
+        <item>Notificações</item>
+        <item>Configurações rápidas</item>
+        <item>Fechar painel de notificações</item>
+        <item>Menu de energia</item>
+        <item>Bloquear tela</item>
+        <item>Captura de tela</item>
+        <item>Captura de tela parcial</item>
+        <item>Modo de uma mão</item>
+        <item>Assistente de voz</item>
+        <item>Lanterna</item>
+        <item>Wi-Fi</item>
+        <item>Bluetooth</item>
+        <item>Dados móveis</item>
+        <item>Localização</item>
+        <item>Rotação automática</item>
+        <item>Não perturbe</item>
+        <item>Painel de internet</item>
+        <item>Configurações de NFC</item>
+        <item>Configurações de acessibilidade</item>
+        <item>Informações do app atual</item>
+        <item>Painel de volume</item>
+        <item>Aumentar volume de mídia</item>
+        <item>Diminuir volume de mídia</item>
+        <item>Aumentar volume do toque</item>
+        <item>Diminuir volume do toque</item>
+        <item>Aumentar volume das notificações</item>
+        <item>Diminuir volume das notificações</item>
+        <item>Silenciar / restaurar volume</item>
+        <item>Silenciar / restaurar mídia</item>
+        <item>Silenciar / restaurar toque</item>
+        <item>Silenciar / restaurar notificações</item>
+        <item>Silenciar / restaurar todo o volume</item>
+        <item>Controle deslizante de volume</item>
+        <item>Aumentar brilho</item>
+        <item>Diminuir brilho</item>
+        <item>Controle deslizante de brilho</item>
+        <item>Brilho automático</item>
+        <item>Alterar tempo limite da tela</item>
+        <item>Escurecimento extra</item>
+        <item>Tela preta</item>
+        <item>Reproduzir / pausar</item>
+        <item>Próxima faixa</item>
+        <item>Faixa anterior</item>
+        <item>Parar mídia</item>
+        <item>Busca de mídia</item>
+        <item>Controlador de mídia</item>
+        <item>Mídia no entalhe</item>
+        <item>Busca de música</item>
+        <item>Iniciador de apps</item>
+        <item>Controle Pie</item>
+        <item>Ferramentas rápidas</item>
+        <item>Painel lateral</item>
+        <item>Apps no entalhe</item>
+        <item>Carrossel de notificações</item>
+        <item>Seletor de predefinições</item>
+        <item>Touchpad</item>
+        <item>Cursor remoto</item>
+        <item>Painel de desenho</item>
+        <item>Rolagem de página</item>
+        <item>Rolar para o topo</item>
+        <item>Rolar para o final</item>
+        <item>Copiar texto selecionado</item>
+        <item>Colar da área de transferência</item>
+        <item>Selecionar texto do campo</item>
+        <item>Seletor de texto</item>
+        <item>Passar toque</item>
+        <item>Temporizador no entalhe</item>
+        <item>Câmera</item>
+        <item>Economia de bateria</item>
+        <item>Gravação de tela</item>
+        <item>Tela dividida</item>
+        <item>Fechar painel</item>
+        <item>Pausar EdgeGo</item>
+    </string-array>
+    <string name="edgego_app_drawer">Gaveta de apps</string>
+    <string name="edgego_app_launcher_disable_search_title">Ocultar pesquisa do iniciador</string>
+    <string name="edgego_app_launcher_hide_labels_title">Ocultar nomes dos apps</string>
+    <string name="edgego_app_launcher_keep_open_on_action_title">Manter iniciador aberto após ações</string>
+    <string name="edgego_app_launcher_open_keyboard_on_show_title">Abrir teclado com o iniciador</string>
+    <string name="edgego_app_launcher_pass_through_outside_taps_title">Passar toques fora do iniciador</string>
+    <string name="edgego_brightness">Brilho</string>
+    <string name="edgego_clear_all">Limpar tudo</string>
+    <string name="edgego_copy_set_one">Copiar Conjunto 1</string>
+    <string name="edgego_draw_hold_hint">Mantenha pressionado ao final deste desenho para executar a ação.</string>
+    <string name="edgego_drawing_details">%1$d dedos · %2$s</string>
+    <string name="edgego_drawing_hold_off">Executar ao soltar</string>
+    <string name="edgego_drawing_hold_on">Exigir manter pressionado após desenhar</string>
+    <string name="edgego_edit">Editar</string>
+    <string name="edgego_expand">Mostrar mais ou menos</string>
+    <string name="edgego_filter_all">Todos os apps</string>
+    <string name="edgego_forward_15">Avançar 15 segundos</string>
+    <string name="edgego_media_controller_artwork_shading_enabled_title">Mostrar capa sombreada da mídia</string>
+    <string name="edgego_media_controller_pass_through_outside_taps_title">Passar toques fora do painel de mídia</string>
+    <string name="edgego_minutes_value">%1$d min</string>
+    <string name="edgego_move_ring">Mover para anel</string>
+    <string name="edgego_no_apps">Nenhum app corresponde à sua pesquisa.</string>
+    <string name="edgego_notification_carousel_pass_through_outside_taps_title">Passar toques fora das notificações</string>
+    <string name="edgego_notification_carousel_show_app_filter_title">Mostrar filtros de apps nas notificações</string>
+    <string name="edgego_notification_carousel_show_ongoing_title">Mostrar notificações em andamento</string>
+    <string name="edgego_notification_carousel_show_scrim_title">Escurecer atrás dos cartões de notificação</string>
+    <string name="edgego_preset_picker_pass_through_outside_taps_title">Passar toques fora do seletor de predefinições</string>
+    <string name="edgego_pull_animation_thickness_dp_title">Tamanho da bolha do gesto</string>
+    <string name="edgego_quick_access_arc_background_opacity_title">Opacidade do fundo do arco</string>
+    <string name="edgego_quick_access_arc_degrees_title">Ângulo do arco do Pie</string>
+    <string name="edgego_quick_access_blur_background_title">Desfoque atrás do Pie</string>
+    <string name="edgego_quick_access_drawer_enabled_title">Adicionar controle da gaveta de apps</string>
+    <string name="edgego_quick_access_pass_through_outside_taps_title">Passar toques fora do Pie</string>
+    <string name="edgego_quick_access_recents_enabled_title">Adicionar controle de apps recentes</string>
+    <string name="edgego_quick_access_slider_brightness_title">Adicionar controle de brilho</string>
+    <string name="edgego_quick_access_slider_volume_title">Adicionar controle de volume</string>
+    <string name="edgego_quick_tools_pass_through_outside_taps_title">Passar toques fora das ferramentas rápidas</string>
+    <string name="edgego_quick_tools_show_media_controls_title">Controles de mídia nas ferramentas rápidas</string>
+    <string name="edgego_recent_apps">Apps recentes</string>
+    <string name="edgego_rewind_15">Retroceder 15 segundos</string>
+    <string name="edgego_ring_one">Anel 1</string>
+    <string name="edgego_ring_three">Anel 3</string>
+    <string name="edgego_ring_two">Anel 2</string>
+    <string name="edgego_scroll_drag_hint">Arraste aqui para rolar</string>
+    <string name="edgego_scroll_up">Rolar para cima</string>
+    <string name="edgego_side_panel_actions_enabled_title">Mostrar aba de ações</string>
+    <string name="edgego_side_panel_clipboard_enabled_title">Mostrar aba da área de transferência</string>
+    <string name="edgego_side_panel_notes_enabled_title">Mostrar aba de notas</string>
+    <string name="edgego_side_panel_pass_through_outside_taps_title">Passar toques fora do painel lateral</string>
+    <string name="edgego_side_panel_remember_page_title">Lembrar aba do painel lateral</string>
+    <string name="edgego_side_panel_skip_sensitive_clips_title">Ignorar itens marcados como confidenciais</string>
+    <string name="edgego_side_panel_tap_to_paste_title">Tocar em um item para colar</string>
+    <string name="edgego_touch_pad_size_dp_title">Largura do touchpad</string>
+    <string name="edgego_volume">Volume</string>
+    <string name="edgego_material_you_sync_edges_title">Sincronizar cores das bordas</string>
+    <string name="edgego_material_you_sync_wave_title">Sincronizar cor da onda</string>
+    <string name="edgego_material_you_sync_bubble_title">Sincronizar cor da bolha</string>
+    <string name="edgego_material_you_sync_quick_access_background_title">Sincronizar superfície do Pie</string>
+    <string name="edgego_material_you_sync_quick_tools_title">Sincronizar destaque das ferramentas rápidas</string>
+    <string name="edgego_custom_pull_use_sector_colors_title">Usar cores dos setores ao puxar</string>
+    <string name="edgego_custom_pull_show_sector_number_title">Mostrar número do setor ao puxar</string>
+    <string name="edgego_custom_pull_sector_1_color_rgb_title">Cor do setor 1</string>
+    <string name="edgego_custom_pull_sector_2_color_rgb_title">Cor do setor 2</string>
+    <string name="edgego_custom_pull_sector_3_color_rgb_title">Cor do setor 3</string>
+    <string name="edgego_custom_pull_sector_4_color_rgb_title">Cor do setor 4</string>
+    <string name="edgego_custom_pull_sector_5_color_rgb_title">Cor do setor 5</string>
+    <string name="edgego_custom_pull_sector_6_color_rgb_title">Cor do setor 6</string>
+    <string name="edgego_custom_pull_sector_7_color_rgb_title">Cor do setor 7</string>
+</resources>
