@@ -1,0 +1,597 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+/*
+ * SPDX-FileCopyrightText: Lunaris AOSP
+ * SPDX-License-Identifier: Apache-2.0
+ */
+--><resources>
+    <string name="edgego_action">Hành động</string>
+    <string name="edgego_action_unavailable">Hành động này không khả dụng trên màn hình hiện tại.</string>
+    <string name="edgego_actions">Hành động</string>
+    <string name="edgego_add_drawing">Thêm cử chỉ vẽ</string>
+    <string name="edgego_add_group">Thêm nhóm</string>
+    <string name="edgego_add_item">Thêm mục</string>
+    <string name="edgego_add_macro">Thêm Macro</string>
+    <string name="edgego_add_note">Thêm ghi chú</string>
+    <string name="edgego_add_pause_rule">Thêm quy tắc tạm dừng ứng dụng</string>
+    <string name="edgego_add_step">Thêm bước</string>
+    <string name="edgego_animation_damping_title">Độ giảm chấn lò xo</string>
+    <string name="edgego_animation_stiffness_title">Độ nhạy lò xo</string>
+    <string name="edgego_app_launcher_columns_title">Số cột ứng dụng</string>
+    <string name="edgego_app_launcher_opacity_title">Độ mờ đục trình mở ứng dụng</string>
+    <string name="edgego_app_launcher_show_only_pinned_title">Chỉ hiện mục đã ghim</string>
+    <string name="edgego_app_launcher_show_pinned_title">Hiện ứng dụng và phím tắt đã ghim</string>
+    <string name="edgego_app_shortcut">Phím tắt ứng dụng</string>
+    <string name="edgego_apply">Áp dụng</string>
+    <string name="edgego_audio_mute_target_title">Mục điều khiển tắt tiếng</string>
+    <string name="edgego_auto_hide_delay_title">Thời gian chờ ẩn chỉ báo</string>
+    <string name="edgego_auto_hide_enabled_title">Ẩn chỉ báo khi nghỉ</string>
+    <string name="edgego_backup_error">Không thể đọc hoặc ghi bản sao lưu.</string>
+    <string name="edgego_blackout_hint">Chạm để thoát tối đen màn hình</string>
+    <string name="edgego_both">Dọc và ngang</string>
+    <string name="edgego_bottom">Cạnh dưới</string>
+    <string name="edgego_brightness_slider_color_rgb_title">Màu thanh trượt độ sáng</string>
+    <string name="edgego_brightness_slider_style_title">Kiểu thanh trượt độ sáng</string>
+    <string name="edgego_brightness_slider_use_accent_color_title">Thanh trượt độ sáng theo màu nhấn</string>
+    <string name="edgego_brightness_step_title">Bước độ sáng</string>
+    <string name="edgego_cancel_hold_on_return_to_start_title">Quay về cạnh để hủy</string>
+    <string name="edgego_choice_120_title">120 phút</string>
+    <string name="edgego_choice_15_title">15 phút</string>
+    <string name="edgego_choice_30_title">30 phút</string>
+    <string name="edgego_choice_60_title">60 phút</string>
+    <string name="edgego_choice_actions_title">Hành động</string>
+    <string name="edgego_choice_all_title">Tất cả âm lượng</string>
+    <string name="edgego_choice_auto_scroll_title">Tự động cuộn</string>
+    <string name="edgego_choice_balanced_title">Cân bằng</string>
+    <string name="edgego_choice_both_title">Dọc và ngang</string>
+    <string name="edgego_choice_brightness_title">Độ sáng</string>
+    <string name="edgego_choice_bubble_title">Bong bóng</string>
+    <string name="edgego_choice_classic_title">Quạt cổ điển</string>
+    <string name="edgego_choice_clear_bounds_title">Viền rõ</string>
+    <string name="edgego_choice_custom_title">Hành động tùy chỉnh</string>
+    <string name="edgego_choice_dark_title">Tối</string>
+    <string name="edgego_choice_dismiss_title">Đóng con trỏ</string>
+    <string name="edgego_choice_double_tap_title">Chạm đúp tại con trỏ</string>
+    <string name="edgego_choice_double_title">Kép</string>
+    <string name="edgego_choice_edge_rail_title">Thanh ray cạnh</string>
+    <string name="edgego_choice_edge_title">Theo cạnh</string>
+    <string name="edgego_choice_glass_title">Cung kính</string>
+    <string name="edgego_choice_hold_drag_title">Giữ và kéo</string>
+    <string name="edgego_choice_horizontal_title">Ngang</string>
+    <string name="edgego_choice_landscape_title">Chỉ ngang</string>
+    <string name="edgego_choice_left_to_right_title">Cạnh trái</string>
+    <string name="edgego_choice_light_title">Sáng</string>
+    <string name="edgego_choice_long_click_title">Nhấn giữ tại con trỏ</string>
+    <string name="edgego_choice_media_title">Phương tiện</string>
+    <string name="edgego_choice_minimal_title">Đường mảnh</string>
+    <string name="edgego_choice_none_title">Không có</string>
+    <string name="edgego_choice_notifications_title">Thông báo</string>
+    <string name="edgego_choice_pill_title">Viên thuốc</string>
+    <string name="edgego_choice_portrait_title">Chỉ dọc</string>
+    <string name="edgego_choice_record_swipe_title">Ghi và phát lại cú vuốt</string>
+    <string name="edgego_choice_right_to_left_title">Cạnh phải</string>
+    <string name="edgego_choice_ringtone_title">Nhạc chuông</string>
+    <string name="edgego_choice_single_title">Đơn</string>
+    <string name="edgego_choice_slide_title">Giữ và trượt</string>
+    <string name="edgego_choice_soft_fade_title">Mờ dần nhẹ</string>
+    <string name="edgego_choice_strong_title">Mạnh</string>
+    <string name="edgego_choice_system_pill_title">Viên thuốc hệ thống</string>
+    <string name="edgego_choice_system_title">Theo hệ thống</string>
+    <string name="edgego_choice_tap_title">Giữ mở để chạm</string>
+    <string name="edgego_choice_touch_pad_slide_title">Chạm đúp và kéo</string>
+    <string name="edgego_choice_vertical_title">Dọc</string>
+    <string name="edgego_choice_volume_title">Âm lượng</string>
+    <string name="edgego_choice_wave_title">Sóng</string>
+    <string name="edgego_choose_action">Chọn hành động</string>
+    <string name="edgego_choose_app">Chọn ứng dụng</string>
+    <string name="edgego_clear_history">Xóa lịch sử Clipboard</string>
+    <string name="edgego_clipboard">Clipboard</string>
+    <string name="edgego_close">Đóng</string>
+    <string name="edgego_color_error">Nhập mã màu hợp lệ, ví dụ #FF6750A4.</string>
+    <string name="edgego_continuous_gesture_overlay_background_color_rgb_title">Nền điều khiển</string>
+    <string name="edgego_continuous_gesture_overlay_foreground_color_rgb_title">Chữ điều khiển</string>
+    <string name="edgego_continuous_gesture_overlay_use_accent_color_title">Điều khiển theo màu nhấn</string>
+    <string name="edgego_copy">Sao chép</string>
+    <string name="edgego_copy_actions">Sao chép hành động sang vùng khác</string>
+    <string name="edgego_cursor_double_action">Hành động chạm đúp con trỏ tùy chỉnh</string>
+    <string name="edgego_cursor_hold_action">Hành động giữ con trỏ tùy chỉnh</string>
+    <string name="edgego_cursor_top_action">Hành động cạnh trên con trỏ</string>
+    <string name="edgego_custom_pull_angle_slot_count_title">Số vùng kéo</string>
+    <string name="edgego_custom_pull_angles_enabled_title">Vùng kéo tùy chỉnh</string>
+    <string name="edgego_custom_pull_lower_limit_title">Giới hạn kéo xuống</string>
+    <string name="edgego_custom_pull_upper_limit_title">Giới hạn kéo lên</string>
+    <string name="edgego_customize">Tùy chỉnh</string>
+    <string name="edgego_delete">Xóa</string>
+    <string name="edgego_direction_hysteresis_deg_title">Độ ổn định hướng</string>
+    <string name="edgego_disable_in_fullscreen_title">Tạm dừng trong ứng dụng toàn màn hình</string>
+    <string name="edgego_disable_in_gaming_mode_title">Tạm dừng trong GameSpace</string>
+    <string name="edgego_disable_on_home_screen_title">Tạm dừng trên màn hình chính</string>
+    <string name="edgego_disable_on_lock_screen_title">Tạm dừng trên màn hình khóa</string>
+    <string name="edgego_disable_with_touch_exploration_title">Tạm dừng khi khám phá bằng cảm ứng</string>
+    <string name="edgego_dismiss">Bỏ qua</string>
+    <string name="edgego_draw_hint">Vẽ một cử chỉ. Chạm để đóng.</string>
+    <string name="edgego_draw_no_match">Không có cử chỉ phù hợp</string>
+    <string name="edgego_drawing">Cử chỉ vẽ</string>
+    <string name="edgego_drawing_confidence_title">Độ tin cậy khớp nét vẽ</string>
+    <string name="edgego_drawing_orientation_sensitive_title">Khớp hướng vẽ</string>
+    <string name="edgego_drawing_pad_timeout_title">Thời gian chờ bảng vẽ</string>
+    <string name="edgego_drawings">Cử chỉ vẽ</string>
+    <string name="edgego_edge_action_sync_direction_title">Sao chép hành động từ</string>
+    <string name="edgego_edge_actions_synced_title">Đồng bộ hành động trái và phải</string>
+    <string name="edgego_edge_bottom_navigation_replacement_enabled_title">Ba vùng phím tắt cạnh dưới</string>
+    <string name="edgego_edge_indicator_style_title">Kiểu chỉ báo</string>
+    <string name="edgego_edge_top_vertical_offset_dp_title">Độ lệch cạnh trên</string>
+    <string name="edgego_enable">Dùng cử chỉ EdgeGo</string>
+    <string name="edgego_enable_first">Bật cử chỉ EdgeGo trước khi ghi hoặc chạy Macro.</string>
+    <string name="edgego_enable_summary">Điều khiển điện thoại bằng các cử chỉ tùy chỉnh từ cạnh màn hình.</string>
+    <string name="edgego_entry_summary">Cử chỉ cạnh, công cụ một tay và phím tắt</string>
+    <string name="edgego_export">Xuất bản sao lưu</string>
+    <string name="edgego_exported">Đã lưu bản sao lưu.</string>
+    <string name="edgego_extended_threshold_dp_title">Khoảng cách vuốt mở rộng</string>
+    <string name="edgego_extra_dim_intensity_percent_title">Cường độ giảm sáng thêm</string>
+    <string name="edgego_extra_dim_schedule_start_enabled_title">Hẹn giờ bật giảm sáng thêm</string>
+    <string name="edgego_extra_dim_schedule_start_minute_of_day_title">Giờ bắt đầu giảm sáng thêm</string>
+    <string name="edgego_extra_dim_schedule_stop_enabled_title">Hẹn giờ tắt giảm sáng thêm</string>
+    <string name="edgego_extra_dim_schedule_stop_minute_of_day_title">Giờ kết thúc giảm sáng thêm</string>
+    <string name="edgego_extra_dim_warmth_percent_title">Độ ấm giảm sáng thêm</string>
+    <string name="edgego_faster">Nhanh hơn</string>
+    <string name="edgego_floating_panel_blur_title">Làm mờ sau bảng nổi</string>
+    <string name="edgego_floating_panel_corner_radius_title">Độ bo góc bảng</string>
+    <string name="edgego_floating_panel_pass_through_outside_taps_title">Chạm ngoài bảng truyền xuống dưới</string>
+    <string name="edgego_floating_panel_remember_position_title">Nhớ vị trí bảng</string>
+    <string name="edgego_floating_panel_scale_title">Kích thước bảng</string>
+    <string name="edgego_floating_panel_timeout_title">Thời gian chờ đóng bảng</string>
+    <string name="edgego_game_guard_summary">Tạm dừng cử chỉ, bảng và Macro khi GameSpace hoặc phiên chơi game đang hoạt động. Tự động khôi phục khi kết thúc.</string>
+    <string name="edgego_gesture_cooldown_ms_title">Chống lặp vô ý</string>
+    <string name="edgego_gesture_custom_pull_1_and_hold_title">Kéo vùng 1 và giữ</string>
+    <string name="edgego_gesture_custom_pull_1_extended_title">Kéo vùng 1 · mở rộng</string>
+    <string name="edgego_gesture_custom_pull_1_title">Kéo vùng 1</string>
+    <string name="edgego_gesture_custom_pull_2_and_hold_title">Kéo vùng 2 và giữ</string>
+    <string name="edgego_gesture_custom_pull_2_extended_title">Kéo vùng 2 · mở rộng</string>
+    <string name="edgego_gesture_custom_pull_2_title">Kéo vùng 2</string>
+    <string name="edgego_gesture_custom_pull_3_and_hold_title">Kéo vùng 3 và giữ</string>
+    <string name="edgego_gesture_custom_pull_3_extended_title">Kéo vùng 3 · mở rộng</string>
+    <string name="edgego_gesture_custom_pull_3_title">Kéo vùng 3</string>
+    <string name="edgego_gesture_custom_pull_4_and_hold_title">Kéo vùng 4 và giữ</string>
+    <string name="edgego_gesture_custom_pull_4_extended_title">Kéo vùng 4 · mở rộng</string>
+    <string name="edgego_gesture_custom_pull_4_title">Kéo vùng 4</string>
+    <string name="edgego_gesture_custom_pull_5_and_hold_title">Kéo vùng 5 và giữ</string>
+    <string name="edgego_gesture_custom_pull_5_extended_title">Kéo vùng 5 · mở rộng</string>
+    <string name="edgego_gesture_custom_pull_5_title">Kéo vùng 5</string>
+    <string name="edgego_gesture_custom_pull_6_and_hold_title">Kéo vùng 6 và giữ</string>
+    <string name="edgego_gesture_custom_pull_6_extended_title">Kéo vùng 6 · mở rộng</string>
+    <string name="edgego_gesture_custom_pull_6_title">Kéo vùng 6</string>
+    <string name="edgego_gesture_custom_pull_7_and_hold_title">Kéo vùng 7 và giữ</string>
+    <string name="edgego_gesture_custom_pull_7_extended_title">Kéo vùng 7 · mở rộng</string>
+    <string name="edgego_gesture_custom_pull_7_title">Kéo vùng 7</string>
+    <string name="edgego_gesture_double_tap_title">Chạm đúp</string>
+    <string name="edgego_gesture_long_press_title">Nhấn giữ</string>
+    <string name="edgego_gesture_pull_diagonal_down_and_hold_title">Kéo chéo xuống và giữ</string>
+    <string name="edgego_gesture_pull_diagonal_down_extended_title">Kéo chéo xuống · mở rộng</string>
+    <string name="edgego_gesture_pull_diagonal_down_title">Kéo chéo xuống</string>
+    <string name="edgego_gesture_pull_diagonal_up_and_hold_title">Kéo chéo lên và giữ</string>
+    <string name="edgego_gesture_pull_diagonal_up_extended_title">Kéo chéo lên · mở rộng</string>
+    <string name="edgego_gesture_pull_diagonal_up_title">Kéo chéo lên</string>
+    <string name="edgego_gesture_pull_inward_and_hold_title">Kéo vào trong và giữ</string>
+    <string name="edgego_gesture_pull_inward_extended_title">Kéo vào trong · mở rộng</string>
+    <string name="edgego_gesture_pull_inward_title">Kéo vào trong</string>
+    <string name="edgego_gesture_slide_left_and_hold_title">Trượt trái và giữ</string>
+    <string name="edgego_gesture_slide_left_extended_title">Trượt trái · mở rộng</string>
+    <string name="edgego_gesture_slide_left_title">Trượt trái</string>
+    <string name="edgego_gesture_slide_right_and_hold_title">Trượt phải và giữ</string>
+    <string name="edgego_gesture_slide_right_extended_title">Trượt phải · mở rộng</string>
+    <string name="edgego_gesture_slide_right_title">Trượt phải</string>
+    <string name="edgego_gesture_swipe_down_and_hold_title">Vuốt xuống và giữ</string>
+    <string name="edgego_gesture_swipe_down_extended_title">Vuốt xuống · mở rộng</string>
+    <string name="edgego_gesture_swipe_down_title">Vuốt xuống</string>
+    <string name="edgego_gesture_swipe_up_and_hold_title">Vuốt lên và giữ</string>
+    <string name="edgego_gesture_swipe_up_extended_title">Vuốt lên · mở rộng</string>
+    <string name="edgego_gesture_swipe_up_title">Vuốt lên</string>
+    <string name="edgego_gesture_tap_title">Chạm</string>
+    <string name="edgego_gesture_timeout_ms_title">Giới hạn thời gian cử chỉ</string>
+    <string name="edgego_gesture_triple_tap_title">Chạm ba lần</string>
+    <string name="edgego_gestures">Hành động cử chỉ</string>
+    <string name="edgego_global_size">Kích thước cạnh chung</string>
+    <string name="edgego_group_items">Mục trong nhóm</string>
+    <string name="edgego_haptic_feedback_pattern_title">Kiểu rung</string>
+    <string name="edgego_haptic_feedback_strength_title">Cường độ rung</string>
+    <string name="edgego_haptic_feedback_title">Rung cử chỉ</string>
+    <string name="edgego_haptic_test">Thử rung</string>
+    <string name="edgego_help">Hướng dẫn cử chỉ</string>
+    <string name="edgego_help_body">Bắt đầu bên trong một vùng đã bật. Vuốt vào trong, kéo chéo hoặc trượt dọc cạnh rồi thả để chạy hành động. Giữ yên sau khi vuốt để kích hoạt hành động giữ. Vuốt dài hơn sẽ chọn hành động mở rộng. Quay về cạnh bắt đầu để hủy. Chạm sẽ chờ nhẹ khi có gán chạm đúp hoặc chạm ba lần. Cử chỉ vẽ bắt đầu trong vùng và dùng một nét. Phím tắt cạnh dưới nằm phía trên thanh điều hướng hệ thống. Bảo vệ GameSpace được bật mặc định. Thanh trượt theo ngón tay; Pie control hỗ trợ cả trượt chọn và chạm chọn. Phím tắt trên màn hình khóa tuân theo luồng mở khóa bình thường.</string>
+    <string name="edgego_help_summary">Minh họa tương tác và giải thích từng tính năng</string>
+    <string name="edgego_hide_indicators_in_fullscreen_title">Ẩn chỉ báo khi toàn màn hình</string>
+    <string name="edgego_hold_action">Hành động giữ</string>
+    <string name="edgego_hold_actions_on_release_title">Chạy hành động giữ khi thả tay</string>
+    <string name="edgego_hold_settle_ms_title">Thời gian dừng trước khi nhận giữ</string>
+    <string name="edgego_hold_timeout_ms_title">Độ trễ giữ</string>
+    <string name="edgego_home_edges">Các cạnh tạm dừng ở màn hình chính</string>
+    <string name="edgego_icon_pack">Gói biểu tượng</string>
+    <string name="edgego_import">Nhập bản sao lưu</string>
+    <string name="edgego_imported">Đã nhập bản sao lưu.</string>
+    <string name="edgego_include_package_in_picker_search_title">Tìm theo tên gói</string>
+    <string name="edgego_item_count">%1$d mục</string>
+    <string name="edgego_items">Ứng dụng, phím tắt và hành động</string>
+    <string name="edgego_keep_edges_over_keyboard_title">Giữ cạnh bên trên bàn phím</string>
+    <string name="edgego_landscape">Chỉ ngang</string>
+    <string name="edgego_landscape_length">Độ dài khi xoay ngang</string>
+    <string name="edgego_launch_app">Mở ứng dụng</string>
+    <string name="edgego_launcher_pins">Ứng dụng và phím tắt đã ghim</string>
+    <string name="edgego_left">Cạnh trái</string>
+    <string name="edgego_length">Độ dài</string>
+    <string name="edgego_lock_edges">Các cạnh tạm dừng ở màn hình khóa</string>
+    <string name="edgego_macro">Macro</string>
+    <string name="edgego_macro_progress">%1$d / %2$d %3$s</string>
+    <string name="edgego_material_you_accent_enabled_title">Dùng màu nhấn hệ thống</string>
+    <string name="edgego_material_you_surface_tint_enabled_title">Pha màu bề mặt bảng</string>
+    <string name="edgego_material_you_sync_sliders_title">Đồng bộ màu thanh trượt</string>
+    <string name="edgego_media_controller_opacity_title">Độ mờ đục bảng nhạc</string>
+    <string name="edgego_media_controller_show_progress_title">Tiến trình phát nhạc</string>
+    <string name="edgego_media_controller_theme_title">Chủ đề trình phát</string>
+    <string name="edgego_media_scrub_overlay_background_color_rgb_title">Nền tua nhạc</string>
+    <string name="edgego_media_scrub_overlay_foreground_color_rgb_title">Chữ tua nhạc</string>
+    <string name="edgego_media_scrub_overlay_use_accent_color_title">Tua nhạc theo màu nhấn</string>
+    <string name="edgego_media_scrub_sensitivity_title">Độ nhạy tua nhạc</string>
+    <string name="edgego_module">Mô-đun điều khiển</string>
+    <string name="edgego_move_down">Chuyển xuống</string>
+    <string name="edgego_move_up">Chuyển lên</string>
+    <string name="edgego_multi_tap_interval_ms_title">Khoảng cách chạm nhiều lần</string>
+    <string name="edgego_name">Tên</string>
+    <string name="edgego_next">Tiếp</string>
+    <string name="edgego_no_items">Hãy thêm mục trong cài đặt EdgeGo trước.</string>
+    <string name="edgego_no_media">Không có nhạc đang phát</string>
+    <string name="edgego_no_notifications">Không có thông báo</string>
+    <string name="edgego_no_presets">Hãy lưu một mẫu trong cài đặt EdgeGo trước.</string>
+    <string name="edgego_notch_apps_action_color_rgb_title">Biểu tượng ứng dụng vùng khuyết</string>
+    <string name="edgego_notch_apps_opacity_title">Độ mờ đục ứng dụng vùng khuyết</string>
+    <string name="edgego_notch_apps_panel_color_rgb_title">Nền ứng dụng vùng khuyết</string>
+    <string name="edgego_notch_apps_sync_quick_access_items_title">Đồng bộ ứng dụng vùng khuyết với Pie</string>
+    <string name="edgego_notch_set_one">Ứng dụng vùng khuyết · bộ 1</string>
+    <string name="edgego_notch_set_two">Ứng dụng vùng khuyết · bộ 2</string>
+    <string name="edgego_notch_timer_opacity_title">Độ mờ đục hẹn giờ vùng khuyết</string>
+    <string name="edgego_notch_timer_theme_mode_title">Chủ đề hẹn giờ vùng khuyết</string>
+    <string name="edgego_notes">Ghi chú</string>
+    <string name="edgego_notification_carousel_opacity_title">Độ mờ đục bảng thông báo</string>
+    <string name="edgego_notification_carousel_snooze_minutes_title">Thời lượng tạm ẩn</string>
+    <string name="edgego_notification_carousel_theme_title">Chủ đề thông báo</string>
+    <string name="edgego_notification_hidden">Nội dung thông báo đã ẩn</string>
+    <string name="edgego_orientation">Hướng</string>
+    <string name="edgego_overlay_color_bottom_rgb_title">Màu cạnh dưới</string>
+    <string name="edgego_overlay_color_left_rgb_title">Màu cạnh trái</string>
+    <string name="edgego_overlay_color_right_rgb_title">Màu cạnh phải</string>
+    <string name="edgego_overlay_color_top_rgb_title">Màu cạnh trên</string>
+    <string name="edgego_overlay_opacity_title">Độ mờ đục chỉ báo</string>
+    <string name="edgego_page_scroll_auto_speed_level_title">Tốc độ tự động cuộn</string>
+    <string name="edgego_page_scroll_overlay_background_color_rgb_title">Nền điều khiển cuộn</string>
+    <string name="edgego_page_scroll_overlay_foreground_color_rgb_title">Chữ điều khiển cuộn</string>
+    <string name="edgego_page_scroll_overlay_use_accent_color_title">Điều khiển cuộn theo màu nhấn</string>
+    <string name="edgego_page_scroll_variant_title">Hành vi cuộn trang</string>
+    <string name="edgego_pause_edges">Chọn các cạnh tạm dừng</string>
+    <string name="edgego_pause_resume">Tạm dừng / tiếp tục</string>
+    <string name="edgego_paused">Đã tạm dừng</string>
+    <string name="edgego_paused_gamespace">Đã tạm dừng trong GameSpace</string>
+    <string name="edgego_picker_empty">Không có mục nào.</string>
+    <string name="edgego_picker_no_results">Không tìm thấy kết quả. Thử từ khóa khác.</string>
+    <string name="edgego_pie_drawer">Mục ngăn ứng dụng Pie</string>
+    <string name="edgego_pie_set_one">Pie control · bộ 1</string>
+    <string name="edgego_pie_set_two">Pie control · bộ 2</string>
+    <string name="edgego_play_pause">Phát / tạm dừng</string>
+    <string name="edgego_portrait">Chỉ dọc</string>
+    <string name="edgego_position">Vị trí</string>
+    <string name="edgego_preset_picker_opacity_title">Độ mờ đục bộ chọn mẫu</string>
+    <string name="edgego_preset_picker_radius_title">Tầm với bộ chọn mẫu</string>
+    <string name="edgego_preset_picker_show_name_title">Hiện tên mẫu</string>
+    <string name="edgego_preview_hint">Kéo bên trong bản xem trước để di chuyển vùng</string>
+    <string name="edgego_previous">Trước</string>
+    <string name="edgego_pull_animation_arrow_color_rgb_title">Màu biểu tượng hành động</string>
+    <string name="edgego_pull_animation_bubble_arrow_opacity_title">Độ mờ đục bong bóng</string>
+    <string name="edgego_pull_animation_bubble_color_rgb_title">Màu bong bóng</string>
+    <string name="edgego_pull_animation_enabled_title">Hiệu ứng cử chỉ</string>
+    <string name="edgego_pull_animation_show_action_icon_title">Hiện biểu tượng hành động</string>
+    <string name="edgego_pull_animation_show_launch_app_icon_title">Hiện biểu tượng ứng dụng</string>
+    <string name="edgego_pull_animation_style_title">Kiểu hiệu ứng</string>
+    <string name="edgego_pull_animation_sync_arrow_with_accent_title">Biểu tượng hành động theo màu nhấn</string>
+    <string name="edgego_pull_animation_wave_color_rgb_title">Màu sóng</string>
+    <string name="edgego_pull_animation_wave_opacity_title">Độ mờ đục sóng</string>
+    <string name="edgego_quick_access_arc_color_rgb_title">Màu bề mặt Pie</string>
+    <string name="edgego_quick_access_group_delay_title">Độ trễ mở nhóm</string>
+    <string name="edgego_quick_access_hold_timeout_title">Độ trễ giữ mục Pie</string>
+    <string name="edgego_quick_access_icon_size_title">Cỡ biểu tượng Pie</string>
+    <string name="edgego_quick_access_keep_open_on_action_title">Giữ mở Pie sau khi chọn</string>
+    <string name="edgego_quick_access_opacity_title">Độ mờ đục Pie</string>
+    <string name="edgego_quick_access_open_mode_title">Cách mở Pie</string>
+    <string name="edgego_quick_access_radius_title">Tầm với Pie</string>
+    <string name="edgego_quick_access_show_arc_background_title">Hiện nền cung tròn</string>
+    <string name="edgego_quick_access_show_guide_line_title">Hiện đường hướng dẫn cung</string>
+    <string name="edgego_quick_access_show_icon_background_title">Hiện nền biểu tượng</string>
+    <string name="edgego_quick_access_style_title">Kiểu Pie</string>
+    <string name="edgego_quick_tools_icon_color_rgb_title">Biểu tượng công cụ nhanh</string>
+    <string name="edgego_quick_tools_panel_color_rgb_title">Nền công cụ nhanh</string>
+    <string name="edgego_quick_tools_panel_opacity_title">Độ mờ đục công cụ nhanh</string>
+    <string name="edgego_quick_tools_selected_button_color_rgb_title">Màu công cụ đang chọn</string>
+    <string name="edgego_quick_tools_show_media_progress_title">Tiến trình nhạc trên công cụ nhanh</string>
+    <string name="edgego_quick_tools_slider_color_rgb_title">Thanh trượt công cụ nhanh</string>
+    <string name="edgego_record">Ghi chạm và vuốt</string>
+    <string name="edgego_redraw">Ghi lại</string>
+    <string name="edgego_remote_cursor_base_color_rgb_title">Màu con trỏ và bàn di</string>
+    <string name="edgego_remote_cursor_cursor_size_dp_title">Cỡ con trỏ</string>
+    <string name="edgego_remote_cursor_double_tap_action_title">Chạm đúp con trỏ</string>
+    <string name="edgego_remote_cursor_hold_action_title">Nhấn giữ con trỏ</string>
+    <string name="edgego_remote_cursor_inactivity_timeout_title">Thời gian chờ ẩn con trỏ</string>
+    <string name="edgego_remote_cursor_long_press_delay_ms_title">Độ trễ giữ con trỏ</string>
+    <string name="edgego_remote_cursor_opacity_title">Độ mờ đục con trỏ và bàn di</string>
+    <string name="edgego_remote_cursor_outside_dismiss_title">Đóng con trỏ khi chạm ngoài</string>
+    <string name="edgego_remote_cursor_outside_only_dismiss_title">Giữ mở con trỏ đến khi đóng</string>
+    <string name="edgego_remote_cursor_pad_size_dp_title">Cỡ bàn di ngón cái</string>
+    <string name="edgego_remote_cursor_speed_title">Tốc độ con trỏ</string>
+    <string name="edgego_remote_cursor_throw_dismiss_enabled_title">Hất bàn di để đóng</string>
+    <string name="edgego_remote_cursor_top_edge_shortcut_title">Phím tắt cạnh trên con trỏ</string>
+    <string name="edgego_remote_cursor_triple_tap_reset_title">Chạm ba lần đặt lại con trỏ</string>
+    <string name="edgego_remote_cursor_use_accent_color_title">Con trỏ theo màu nhấn</string>
+    <string name="edgego_rename">Đổi tên</string>
+    <string name="edgego_reply">Trả lời</string>
+    <string name="edgego_reset">Đặt lại</string>
+    <string name="edgego_reset_positions">Đặt lại vị trí bảng</string>
+    <string name="edgego_respect_app_exclusion_title">Tôn trọng loại trừ cử chỉ ứng dụng</string>
+    <string name="edgego_reverse">Đảo chiều</string>
+    <string name="edgego_right">Cạnh phải</string>
+    <string name="edgego_run">Chạy Macro</string>
+    <string name="edgego_save">Lưu</string>
+    <string name="edgego_save_failed">Không thể lưu cài đặt.</string>
+    <string name="edgego_save_preset">Lưu mẫu hiện tại</string>
+    <string name="edgego_scroll_speed">Tốc độ cuộn %1$d / 7</string>
+    <string name="edgego_search">Tìm kiếm</string>
+    <string name="edgego_search_apps">Tìm ứng dụng</string>
+    <string name="edgego_section_animation_title">Hiệu ứng và rung</string>
+    <string name="edgego_section_appearance_title">Giao diện cạnh</string>
+    <string name="edgego_section_controls_title">Hành vi và thời gian</string>
+    <string name="edgego_section_cursor_title">Con trỏ từ xa</string>
+    <string name="edgego_section_dim_title">Giảm sáng thêm và lịch</string>
+    <string name="edgego_section_drawing_title">Bảng vẽ</string>
+    <string name="edgego_section_launcher_title">Trình mở ứng dụng</string>
+    <string name="edgego_section_macros_title">Macro</string>
+    <string name="edgego_section_media_title">Điều khiển nhạc</string>
+    <string name="edgego_section_notch_title">Công cụ vùng khuyết</string>
+    <string name="edgego_section_notifications_title">Băng chuyền thông báo</string>
+    <string name="edgego_section_panels_title">Bảng nổi</string>
+    <string name="edgego_section_pauses_title">Quy tắc tạm dừng ứng dụng</string>
+    <string name="edgego_section_pie_title">Pie control</string>
+    <string name="edgego_section_presets_title">Mẫu và sao lưu</string>
+    <string name="edgego_section_scroll_title">Cuộn trang</string>
+    <string name="edgego_section_sectors_title">Vùng kéo</string>
+    <string name="edgego_section_side_panel_title">Bảng cạnh</string>
+    <string name="edgego_section_sliders_title">Âm lượng và độ sáng</string>
+    <string name="edgego_section_tools_title">Công cụ nhanh</string>
+    <string name="edgego_section_touch_pad_title">Bàn di chuột</string>
+    <string name="edgego_sector_haptics_title">Rung khi đổi hướng</string>
+    <string name="edgego_sector_hint">Kéo các chấm để chỉnh vùng kéo</string>
+    <string name="edgego_send">Gửi</string>
+    <string name="edgego_set_two">Bộ 2</string>
+    <string name="edgego_share">Chia sẻ</string>
+    <string name="edgego_shortcut">Phím tắt</string>
+    <string name="edgego_show_action_label_title">Hiện hành động đã chọn</string>
+    <string name="edgego_show_indicators_title">Hiện chỉ báo cạnh</string>
+    <string name="edgego_show_zone">Hiện chỉ báo này</string>
+    <string name="edgego_side_items">Hành động bảng cạnh</string>
+    <string name="edgego_side_panel_clipboard_history_title">Lịch sử Clipboard</string>
+    <string name="edgego_side_panel_clipboard_limit_title">Giới hạn lịch sử Clipboard</string>
+    <string name="edgego_side_panel_opacity_title">Độ mờ đục bảng cạnh</string>
+    <string name="edgego_side_panel_show_recent_apps_title">Hiện ứng dụng gần đây</string>
+    <string name="edgego_side_panel_theme_title">Chủ đề bảng cạnh</string>
+    <string name="edgego_slider_orientation_title">Hướng thanh trượt</string>
+    <string name="edgego_slider_sensitivity_title">Độ nhạy thanh trượt</string>
+    <string name="edgego_slower">Chậm hơn</string>
+    <string name="edgego_snooze">Tạm ẩn</string>
+    <string name="edgego_split_zones_enabled_title">Hai vùng trên mỗi cạnh</string>
+    <string name="edgego_start">Bắt đầu</string>
+    <string name="edgego_step_error">Nhập tọa độ và thời lượng hợp lệ.</string>
+    <string name="edgego_steps">Các bước Macro</string>
+    <string name="edgego_stop">Dừng</string>
+    <string name="edgego_swipe">Vuốt</string>
+    <string name="edgego_swipe_hint">X đầu, Y đầu, X cuối, Y cuối, thời lượng (ms)</string>
+    <string name="edgego_swipe_threshold_dp_title">Khoảng cách vuốt</string>
+    <string name="edgego_system_icons">Biểu tượng hệ thống</string>
+    <string name="edgego_tap">Chạm</string>
+    <string name="edgego_tap_hint">X phần trăm, Y phần trăm, thời lượng (ms)</string>
+    <string name="edgego_tap_slop_dp_title">Dung sai di chuyển chạm</string>
+    <string name="edgego_tap_through_duration_ms_title">Thời lượng chạm xuyên</string>
+    <string name="edgego_target_app">Ứng dụng mục tiêu</string>
+    <string name="edgego_text_tools">Công cụ văn bản</string>
+    <string name="edgego_thickness">Độ dày</string>
+    <string name="edgego_timer">Hẹn giờ EdgeGo</string>
+    <string name="edgego_timer_finished">Hết giờ</string>
+    <string name="edgego_timer_minutes">Phút</string>
+    <string name="edgego_title">Cử chỉ EdgeGo</string>
+    <string name="edgego_tools_items">Hành động công cụ nhanh</string>
+    <string name="edgego_tools_order">Thứ tự mục công cụ nhanh</string>
+    <string name="edgego_top">Cạnh trên</string>
+    <string name="edgego_touch_pad_cursor_color_rgb_title">Màu con trỏ bàn di chuột</string>
+    <string name="edgego_touch_pad_cursor_sensitivity_title">Tốc độ bàn di chuột</string>
+    <string name="edgego_touch_pad_double_tap_timeout_ms_title">Khoảng chạm đúp bàn di chuột</string>
+    <string name="edgego_touch_pad_hold_delay_ms_title">Độ trễ giữ bàn di chuột</string>
+    <string name="edgego_touch_pad_hold_duration_ms_title">Thời lượng giữ phát lại</string>
+    <string name="edgego_touch_pad_hold_enabled_title">Nhấn giữ trên bàn di chuột</string>
+    <string name="edgego_touch_pad_opacity_title">Độ mờ đục bàn di chuột</string>
+    <string name="edgego_touch_pad_pass_through_outside_taps_title">Chạm ngoài bàn di chuột truyền xuống</string>
+    <string name="edgego_touch_pad_slide_duration_ms_title">Thời lượng vuốt phát lại</string>
+    <string name="edgego_touch_priority_enabled_title">Ưu tiên các vùng cạnh đã bật</string>
+    <string name="edgego_training_collision">Hình vẽ này quá giống một hình đã có.</string>
+    <string name="edgego_training_fingers">Dùng cùng số ngón tay như mẫu đầu tiên.</string>
+    <string name="edgego_training_hint">Vẽ cùng một hình ba lần. Dùng 1–3 ngón cho bảng vẽ, hoặc 1 ngón cho nét vẽ cạnh.</string>
+    <string name="edgego_training_inconsistent">Mẫu đó trông khác. Hãy vẽ lại đúng hình vừa rồi.</string>
+    <string name="edgego_training_progress">Đã lưu mẫu %1$d / 3</string>
+    <string name="edgego_training_too_simple">Vẽ hình lớn hơn có nét rẽ. Hai hoặc ba ngón có thể vẽ nét thẳng.</string>
+    <string name="edgego_translate">Dịch</string>
+    <string name="edgego_ui_accent_dark_rgb_title">Màu nhấn giao diện tối</string>
+    <string name="edgego_ui_accent_light_rgb_title">Màu nhấn giao diện sáng</string>
+    <string name="edgego_ui_theme_mode_title">Chủ đề bảng</string>
+    <string name="edgego_update">Cập nhật bằng cài đặt hiện tại</string>
+    <string name="edgego_volume_slider_color_rgb_title">Màu thanh trượt âm lượng</string>
+    <string name="edgego_volume_slider_follow_active_audio_title">Theo âm lượng cuộc gọi và chuông</string>
+    <string name="edgego_volume_slider_style_title">Kiểu thanh trượt âm lượng</string>
+    <string name="edgego_volume_slider_use_accent_color_title">Thanh trượt âm lượng theo màu nhấn</string>
+    <string name="edgego_wait">Chờ</string>
+    <string name="edgego_wait_hint">Độ trễ (mili giây)</string>
+    <string name="edgego_zone_bottom_navigation_s1_title">Cạnh dưới · phím tắt trái</string>
+    <string name="edgego_zone_bottom_navigation_s2_title">Cạnh dưới · phím tắt giữa</string>
+    <string name="edgego_zone_bottom_navigation_s3_title">Cạnh dưới · phím tắt phải</string>
+    <string name="edgego_zone_bottom_z1_title">Cạnh dưới</string>
+    <string name="edgego_zone_enabled">Bật vùng này</string>
+    <string name="edgego_zone_left_z1_title">Cạnh trái · vùng 1</string>
+    <string name="edgego_zone_left_z2_title">Cạnh trái · vùng 2</string>
+    <string name="edgego_zone_off">Đã tắt</string>
+    <string name="edgego_zone_on">Đã bật</string>
+    <string name="edgego_zone_right_z1_title">Cạnh phải · vùng 1</string>
+    <string name="edgego_zone_right_z2_title">Cạnh phải · vùng 2</string>
+    <string name="edgego_zone_top_z1_title">Cạnh trên</string>
+    <string name="edgego_zone_vibrate">Rung cho vùng này</string>
+    <string name="edgego_zones">Vùng cạnh</string>
+    <string-array name="edgego_action_labels">
+        <item>Không có</item>
+        <item>Quay lại</item>
+        <item>Màn hình chính</item>
+        <item>Ứng dụng gần đây</item>
+        <item>Ứng dụng trước</item>
+        <item>Thông báo</item>
+        <item>Quick Settings</item>
+        <item>Đóng bảng thông báo</item>
+        <item>Menu nguồn</item>
+        <item>Màn hình khóa</item>
+        <item>Chụp màn hình</item>
+        <item>Chụp một phần màn hình</item>
+        <item>Chế độ một tay</item>
+        <item>Trợ lý giọng nói</item>
+        <item>Đèn pin</item>
+        <item>Wi-Fi</item>
+        <item>Bluetooth</item>
+        <item>Dữ liệu di động</item>
+        <item>Vị trí</item>
+        <item>Tự động xoay</item>
+        <item>Không làm phiền</item>
+        <item>Bảng Internet</item>
+        <item>Cài đặt NFC</item>
+        <item>Cài đặt hỗ trợ tiếp cận</item>
+        <item>Thông tin ứng dụng hiện tại</item>
+        <item>Bảng âm lượng</item>
+        <item>Tăng âm lượng phương tiện</item>
+        <item>Giảm âm lượng phương tiện</item>
+        <item>Tăng âm lượng chuông</item>
+        <item>Giảm âm lượng chuông</item>
+        <item>Tăng âm lượng thông báo</item>
+        <item>Giảm âm lượng thông báo</item>
+        <item>Tắt / bật tiếng âm lượng</item>
+        <item>Tắt / bật tiếng phương tiện</item>
+        <item>Tắt / bật tiếng chuông</item>
+        <item>Tắt / bật tiếng thông báo</item>
+        <item>Tắt / bật tiếng tất cả</item>
+        <item>Thanh trượt âm lượng</item>
+        <item>Tăng độ sáng</item>
+        <item>Giảm độ sáng</item>
+        <item>Thanh trượt độ sáng</item>
+        <item>Độ sáng tự động</item>
+        <item>Đổi thời gian chờ màn hình</item>
+        <item>Giảm sáng thêm</item>
+        <item>Tối đen màn hình</item>
+        <item>Phát / tạm dừng</item>
+        <item>Bài tiếp theo</item>
+        <item>Bài trước</item>
+        <item>Dừng nhạc</item>
+        <item>Tua nhạc</item>
+        <item>Trình điều khiển nhạc</item>
+        <item>Nhạc vùng khuyết</item>
+        <item>Tìm bài hát</item>
+        <item>Trình mở ứng dụng</item>
+        <item>Pie control</item>
+        <item>Công cụ nhanh</item>
+        <item>Bảng cạnh</item>
+        <item>Ứng dụng vùng khuyết</item>
+        <item>Băng chuyền thông báo</item>
+        <item>Bộ chọn mẫu</item>
+        <item>Bàn di chuột</item>
+        <item>Con trỏ từ xa</item>
+        <item>Bảng vẽ</item>
+        <item>Cuộn trang</item>
+        <item>Cuộn lên đầu</item>
+        <item>Cuộn xuống cuối</item>
+        <item>Sao chép văn bản đã chọn</item>
+        <item>Dán Clipboard</item>
+        <item>Chọn tất cả văn bản</item>
+        <item>Bộ chọn văn bản</item>
+        <item>Chạm xuyên</item>
+        <item>Hẹn giờ vùng khuyết</item>
+        <item>Máy ảnh</item>
+        <item>Tiết kiệm pin</item>
+        <item>Quay màn hình</item>
+        <item>Chia đôi màn hình</item>
+        <item>Đóng bảng</item>
+        <item>Tạm dừng EdgeGo</item>
+    </string-array>
+    <string name="edgego_app_drawer">Ngăn ứng dụng</string>
+    <string name="edgego_app_launcher_disable_search_title">Ẩn thanh tìm kiếm trình mở ứng dụng</string>
+    <string name="edgego_app_launcher_hide_labels_title">Ẩn nhãn ứng dụng</string>
+    <string name="edgego_app_launcher_keep_open_on_action_title">Giữ mở sau khi chạy hành động</string>
+    <string name="edgego_app_launcher_open_keyboard_on_show_title">Mở bàn phím cùng trình mở ứng dụng</string>
+    <string name="edgego_app_launcher_pass_through_outside_taps_title">Chạm ngoài trình mở ứng dụng truyền xuống</string>
+    <string name="edgego_brightness">Độ sáng</string>
+    <string name="edgego_clear_all">Xóa tất cả</string>
+    <string name="edgego_copy_set_one">Sao chép bộ 1</string>
+    <string name="edgego_draw_hold_hint">Giữ ở cuối nét vẽ này để chạy hành động.</string>
+    <string name="edgego_drawing_details">%1$d ngón · %2$s</string>
+    <string name="edgego_drawing_hold_off">Chạy khi thả tay</string>
+    <string name="edgego_drawing_hold_on">Cần giữ sau khi vẽ</string>
+    <string name="edgego_edit">Chỉnh sửa</string>
+    <string name="edgego_expand">Hiện thêm hoặc thu gọn</string>
+    <string name="edgego_filter_all">Tất cả ứng dụng</string>
+    <string name="edgego_forward_15">Tua tiến 15 giây</string>
+    <string name="edgego_media_controller_artwork_shading_enabled_title">Làm tối ảnh bìa nhạc</string>
+    <string name="edgego_media_controller_pass_through_outside_taps_title">Chạm ngoài bảng nhạc truyền xuống</string>
+    <string name="edgego_minutes_value">%1$d phút</string>
+    <string name="edgego_move_ring">Chuyển sang vòng</string>
+    <string name="edgego_no_apps">Không có ứng dụng nào khớp tìm kiếm.</string>
+    <string name="edgego_notification_carousel_pass_through_outside_taps_title">Chạm ngoài bảng thông báo truyền xuống</string>
+    <string name="edgego_notification_carousel_show_app_filter_title">Hiện bộ lọc ứng dụng thông báo</string>
+    <string name="edgego_notification_carousel_show_ongoing_title">Hiện thông báo liên tục</string>
+    <string name="edgego_notification_carousel_show_scrim_title">Làm tối nền sau thẻ thông báo</string>
+    <string name="edgego_preset_picker_pass_through_outside_taps_title">Chạm ngoài bộ chọn mẫu truyền xuống</string>
+    <string name="edgego_pull_animation_thickness_dp_title">Cỡ bong bóng cử chỉ</string>
+    <string name="edgego_quick_access_arc_background_opacity_title">Độ mờ đục nền cung</string>
+    <string name="edgego_quick_access_arc_degrees_title">Góc cung Pie</string>
+    <string name="edgego_quick_access_blur_background_title">Làm mờ sau Pie</string>
+    <string name="edgego_quick_access_drawer_enabled_title">Thêm nút ngăn ứng dụng</string>
+    <string name="edgego_quick_access_pass_through_outside_taps_title">Chạm ngoài Pie truyền xuống</string>
+    <string name="edgego_quick_access_recents_enabled_title">Thêm nút ứng dụng gần đây</string>
+    <string name="edgego_quick_access_slider_brightness_title">Thêm điều khiển độ sáng</string>
+    <string name="edgego_quick_access_slider_volume_title">Thêm điều khiển âm lượng</string>
+    <string name="edgego_quick_tools_pass_through_outside_taps_title">Chạm ngoài công cụ nhanh truyền xuống</string>
+    <string name="edgego_quick_tools_show_media_controls_title">Điều khiển nhạc trên công cụ nhanh</string>
+    <string name="edgego_recent_apps">Ứng dụng gần đây</string>
+    <string name="edgego_rewind_15">Tua lùi 15 giây</string>
+    <string name="edgego_ring_one">Vòng 1</string>
+    <string name="edgego_ring_three">Vòng 3</string>
+    <string name="edgego_ring_two">Vòng 2</string>
+    <string name="edgego_scroll_drag_hint">Kéo tại đây để cuộn</string>
+    <string name="edgego_scroll_up">Cuộn lên</string>
+    <string name="edgego_side_panel_actions_enabled_title">Hiện tab hành động</string>
+    <string name="edgego_side_panel_clipboard_enabled_title">Hiện tab Clipboard</string>
+    <string name="edgego_side_panel_notes_enabled_title">Hiện tab ghi chú</string>
+    <string name="edgego_side_panel_pass_through_outside_taps_title">Chạm ngoài bảng cạnh truyền xuống</string>
+    <string name="edgego_side_panel_remember_page_title">Nhớ tab bảng cạnh</string>
+    <string name="edgego_side_panel_skip_sensitive_clips_title">Bỏ qua mục Clipboard nhạy cảm</string>
+    <string name="edgego_side_panel_tap_to_paste_title">Chạm mục Clipboard để dán</string>
+    <string name="edgego_touch_pad_size_dp_title">Chiều rộng bàn di chuột</string>
+    <string name="edgego_volume">Âm lượng</string>
+    <string name="edgego_material_you_sync_edges_title">Đồng bộ màu cạnh</string>
+    <string name="edgego_material_you_sync_wave_title">Đồng bộ màu sóng</string>
+    <string name="edgego_material_you_sync_bubble_title">Đồng bộ màu bong bóng</string>
+    <string name="edgego_material_you_sync_quick_access_background_title">Đồng bộ nền Pie</string>
+    <string name="edgego_material_you_sync_quick_tools_title">Đồng bộ màu nhấn Công cụ nhanh</string>
+    <string name="edgego_custom_pull_use_sector_colors_title">Dùng màu vùng khi kéo</string>
+    <string name="edgego_custom_pull_show_sector_number_title">Hiện số vùng khi kéo</string>
+    <string name="edgego_custom_pull_sector_1_color_rgb_title">Màu vùng 1</string>
+    <string name="edgego_custom_pull_sector_2_color_rgb_title">Màu vùng 2</string>
+    <string name="edgego_custom_pull_sector_3_color_rgb_title">Màu vùng 3</string>
+    <string name="edgego_custom_pull_sector_4_color_rgb_title">Màu vùng 4</string>
+    <string name="edgego_custom_pull_sector_5_color_rgb_title">Màu vùng 5</string>
+    <string name="edgego_custom_pull_sector_6_color_rgb_title">Màu vùng 6</string>
+    <string name="edgego_custom_pull_sector_7_color_rgb_title">Màu vùng 7</string>
+</resources>
