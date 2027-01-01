@@ -115,6 +115,13 @@
             android:dependency="status_bar_duo_icons" />
 
         <org.lunaris.settings.preferences.SystemSettingSwitchPreference
+            android:key="status_bar_duo_lunaris_bar_only"
+            android:title="@string/status_bar_duo_lunaris_bar_only_title"
+            android:summary="@string/status_bar_duo_lunaris_bar_only_summary"
+            android:defaultValue="false"
+            android:dependency="status_bar_duo_icons" />
+
+        <org.lunaris.settings.preferences.SystemSettingSwitchPreference
             android:key="bluetooth_show_battery"
             android:title="@string/bluetooth_battery_title"
             android:summary="@string/bluetooth_battery_summary"

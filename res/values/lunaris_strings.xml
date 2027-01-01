@@ -1578,6 +1578,8 @@
     <string name="status_bar_duo_style_title">Duo icon style</string>
     <string name="status_bar_duo_style_ring">Ring</string>
     <string name="status_bar_duo_style_pill">Pill</string>
+    <string name="status_bar_duo_lunaris_bar_only_title">Only with Lunaris Bar</string>
+    <string name="status_bar_duo_lunaris_bar_only_summary">Use the Duo icon only while Lunaris Bar is active in the status bar, and the default icons otherwise</string>
 
     <!-- Netflix Spoof -->
     <string name="netflix_spoof_title">Netflix spoof</string>
