@@ -134,6 +134,12 @@
             android:summary="@string/lunaris_bar_stacked_compact_description" />
 
         <SwitchPreferenceCompat
+            android:key="depth_glass"
+            android:title="@string/lunaris_bar_depth_glass"
+            android:persistent="false"
+            android:summary="@string/lunaris_bar_depth_glass_description" />
+
+        <SwitchPreferenceCompat
             android:key="expanded_depth"
             android:title="@string/lunaris_bar_expanded_depth"
             android:persistent="false"

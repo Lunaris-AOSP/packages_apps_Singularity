@@ -97,6 +97,8 @@
     <string name="lunaris_bar_day">Dia</string>
     <string name="lunaris_bar_delay">Atraso</string>
     <string name="lunaris_bar_delete">Excluir</string>
+    <string name="lunaris_bar_depth_glass">Vidro com profundidade</string>
+    <string name="lunaris_bar_depth_glass_description">Os cartões expandidos passam de preto sólido para um vidro transparente que refrata o que está atrás. Substitui as cores, o desfoque e o contorno do cartão.</string>
     <string name="lunaris_bar_diamond">Diamante</string>
     <string name="lunaris_bar_disable_in_landscape">Desativar no modo paisagem</string>
     <string name="lunaris_bar_dismiss">Dispensar até o próximo evento</string>

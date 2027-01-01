@@ -97,6 +97,8 @@
     <string name="lunaris_bar_day">Sáng</string>
     <string name="lunaris_bar_delay">Độ trễ</string>
     <string name="lunaris_bar_delete">Xóa</string>
+    <string name="lunaris_bar_depth_glass">Kính chiều sâu</string>
+    <string name="lunaris_bar_depth_glass_description">Thẻ mở rộng chuyển dần từ màu đen đặc sang kính trong suốt làm khúc xạ nội dung phía sau. Thay thế màu thẻ, hiệu ứng làm mờ và đường viền.</string>
     <string name="lunaris_bar_diamond">Kim cương</string>
     <string name="lunaris_bar_disable_in_landscape">Tắt khi xoay ngang</string>
     <string name="lunaris_bar_dismiss">Ẩn cho đến sự kiện tiếp theo</string>

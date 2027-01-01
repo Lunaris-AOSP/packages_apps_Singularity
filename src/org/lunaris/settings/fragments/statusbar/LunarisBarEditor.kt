@@ -120,6 +120,7 @@ internal class LunarisBarEditor(val context: Context) {
                     )
         )
             return false
+        if (config.isDepthGlass && key in listOf("capsule_blur", "expanded_depth")) return false
         if (key == "corner_radius" && !config.enabled("custom_radius", true)) return false
         if (key in listOf("collapsed_opacity", "collapsed_border") && !config.isAlwaysVisible)
             return false
